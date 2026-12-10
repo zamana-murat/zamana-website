@@ -19,8 +19,9 @@ const haberler = defineCollection({
     seoTitle: z.string().optional(),
     description: z.string(),
     date: z.string().regex(/^\d{4}-\d{2}-\d{2}$/, 'date must be YYYY-MM-DD'),
-    source: z.string().url(),
-    sourceTitle: z.string(),
+    // Omit both for Zamana's own news (project/case story); Anthropic adaptations must set them.
+    source: z.string().url().optional(),
+    sourceTitle: z.string().optional(),
     image: z.string().optional(),
     imageAlt: z.string().optional(),
     tags: z.array(z.string()).optional(),

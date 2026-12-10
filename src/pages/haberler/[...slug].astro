@@ -37,7 +37,7 @@ const newsSchema = {
   ...(tags && tags.length > 0 ? { keywords: tags.join(', ') } : {}),
   author: ORG_REF,
   publisher: ORG_REF,
-  isBasedOn: { '@type': 'CreativeWork', url: source, name: sourceTitle, publisher: { '@type': 'Organization', name: 'Anthropic' } },
+  ...(source ? { isBasedOn: { '@type': 'CreativeWork', url: source, name: sourceTitle, publisher: { '@type': 'Organization', name: 'Anthropic' } } } : {}),
 };
 
 const breadcrumbSchema = {
@@ -94,11 +94,18 @@ const breadcrumbSchema = {
         <Content />
       </div>
 
-      <aside class="haber-source" aria-label="Kaynak">
-        <span class="haber-source__label">Kaynak</span>
-        <a href={source} target="_blank" rel="noopener">{sourceTitle}</a>
-        <p>Özgün metin: Anthropic. Türkçe uyarlama: Zamana.</p>
-      </aside>
+      {source ? (
+        <aside class="haber-source" aria-label="Kaynak">
+          <span class="haber-source__label">Kaynak</span>
+          <a href={source} target="_blank" rel="noopener">{sourceTitle}</a>
+          <p>Özgün metin: Anthropic. Türkçe uyarlama: Zamana.</p>
+        </aside>
+      ) : (
+        <aside class="haber-source" aria-label="Haber türü">
+          <span class="haber-source__label">Zamana haberi</span>
+          <p>Bu yazı Zamana'nın kendi projesini anlatır, bir Anthropic duyurusunun uyarlaması değildir. Claude, Anthropic'e aittir.</p>
+        </aside>
+      )}
 
       <p class="haber__back">
         <a href="/haberler/">&larr; Tüm haberler</a>
