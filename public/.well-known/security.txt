@@ -1,0 +1,4 @@
+Contact: mailto:info@zamana.com.tr
+Expires: 2027-12-01T00:00:00.000Z
+Preferred-Languages: tr, en
+Canonical: https://zamana.com.tr/.well-known/security.txt

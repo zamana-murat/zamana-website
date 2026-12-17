@@ -1,7 +1,7 @@
 ---
-title: "Zamana ve Saytad Baklava'dan Instagram ajanı: mesajları cevaplıyor, onayla paylaşıyor"
+title: "Zamana'nın Saytad Baklava için kurduğu Instagram ajanı: mesajları cevaplıyor, onayla paylaşıyor"
 seoTitle: "Instagram mesaj ve içerik ajanı: Saytad Baklava örneği"
-description: "Saytad Baklava'nın Instagram hesabında Claude ile çalışan bir ajan müşteri mesajlarını cevaplıyor, story ve gönderi hazırlıyor, onay gelince kendisi yayınlıyor."
+description: "Zamana'nın Saytad Baklava için kurduğu ajan, Instagram hesabında Claude ile müşteri mesajlarını cevaplıyor, story ve gönderi hazırlıyor, onay gelince kendisi yayınlıyor."
 date: "2026-12-10"
 image: "/images/haberler/saytad-instagram-ajani.jpg"
 imageAlt: "Instagram mesajına cevap veren ve yayın onayı bekleyen ajan ekranlarının çizimi, Zamana ve Saytad Baklava"
@@ -10,7 +10,7 @@ tags: ["Zamana projesi", "ajan", "Instagram", "küçük işletme"]
 
 ## Kısaca
 
-İstanbul'da Bahçeşehir ve Yeşilköy'de iki şubesi olan Saytad Baklava'nın Instagram hesabında (@saytadbaklava) artık bir yapay zekâ ajanı çalışıyor. Gelen mesajlara Claude ile cevap yazıyor, Google AI Studio ile story ve gönderi görseli hazırlıyor, bir insan onaylayınca bunları hesaba kendisi yüklüyor. Altyapıyı Zamana ile Saytad birlikte kurdu. İlk yayın 10 Aralık'ta çıktı: Regaip Kandili story'si ve gönderisi.
+İstanbul'da Bahçeşehir ve Yeşilköy'de iki şubesi olan Saytad Baklava'nın Instagram hesabında (@saytadbaklava) artık bir yapay zekâ ajanı çalışıyor. Gelen mesajlara Claude ile cevap yazıyor, Google AI Studio ile story ve gönderi görseli hazırlıyor, bir insan onaylayınca bunları hesaba kendisi yüklüyor. Altyapıyı Zamana, Saytad Baklava için kurdu. İlk yayın 10 Aralık'ta çıktı: Regaip Kandili story'si ve gönderisi.
 
 ## Ajan ne yapıyor?
 
@@ -49,7 +49,7 @@ Claude'un yazdığı bir cevabın maliyeti ölçüldü: sabit talimatlar önbell
 Müşterinin adı ve mesaj metni ajanın veritabanına yazılmıyor. Kayıtta yalnız geri çevrilemeyen bir kimlik özeti, verilen karar, konu ve maliyet duruyor. Kaç mesaja cevap verildiği sayılabiliyor ama kimin ne yazdığı bir yerde birikmiyor.
 Instagram bağlantısı Meta'nın resmi işletme arayüzüyle kuruldu, hesap şifresi kimseyle paylaşılmadı. Erişim anahtarları yalnız sunucuda duruyor.
 
-## Zamana ve Saytad iş birliği
+## Saytad Baklava için ne yaptık?
 
 Saytad tarafı ürünleri, fiyat kaynağını, hangi soruya cevap verilip hangisinin insana kalacağını ve cevapların üslubunu belirledi: kısa, sıcak, abartısız, en fazla bir emoji. Zamana Meta tarafındaki uygulamayı ve Instagram bağlantısını kurdu, ajanı Claude ile yazdı ve canlıya aldı. Ajanın üç modu var: kapalı, taslak ve açık. Taslakta ajan karar veriyor ama hiçbir şey göndermiyor, cevaplar yalnız kayıtta görünüyor. Kurallar değiştiğinde önce bu modda denenebiliyor.
 
