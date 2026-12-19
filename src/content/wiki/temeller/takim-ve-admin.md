@@ -7,7 +7,7 @@ tags:
   - takim
   - admin
   - enterprise
-lastUpdated: "2026-11-26"
+lastUpdated: "2026-12-19"
 ---
 
 Bireysel Pro plan tek kişi içindir. Şirkette Claude'u 3, 6 ya da 20 kişi kullanmaya başlayınca fatura merkezileşir, kullanıcı yönetimi, denetim ve veri politikası ortak olur. Bunun için **Team** ve **Enterprise** planları var.
@@ -25,7 +25,8 @@ Aşağıda Team ve Enterprise farkı, ne zaman geçilmesi gerektiği ve admin pa
 | Kullanıcı yönetimi | Yok | Admin paneli | Gelişmiş admin paneli |
 | Veri eğitime kullanılmaz garantisi | Hesap ayarına bağlı | Varsayılan olarak kullanılmaz | Varsayılan olarak kullanılmaz, sözleşmeli |
 | SSO (tek seferlik giriş) | Yok | ✅ | ✅ |
-| SCIM / JIT (otomatik kullanıcı sağlama) | Yok | ✅ | ✅ |
+| JIT (girişte otomatik hesap açma) | Yok | ✅ | ✅ |
+| SCIM (otomatik kullanıcı sağlama) | Yok | Yok | ✅ |
 | Harcama tavanı | Yok | ✅ | ✅ |
 | Audit log | Yok | Yok | ✅ Tam |
 | Saklama politikası özel | Yok | Yok | ✅ |
@@ -51,7 +52,7 @@ Fiyatlar ve ekip maliyeti örneği tek yerde tutulur: [Claude Planları](/wiki/t
 **20+ kişi veya hassas sektör → Enterprise plan:**
 
 - Hukuk, finans, sağlık gibi düzenleyici denetime tabi sektörler
-- Audit log, RBAC ve özel veri saklama gerektiğinde (SSO ve SCIM Team'de de var)
+- Audit log, RBAC ve özel veri saklama gerektiğinde (SSO ve JIT Team'de de var; SCIM yalnız Enterprise'ta)
 - Standart DPA'nın ötesinde özel sözleşme şartları gerektiğinde (standart DPA Team'de de var)
 - Kullanım bazlı faturayı yönetecek bütçe disiplini varsa (maliyet sabit değil, kullanımla değişir)
 
@@ -75,7 +76,7 @@ Team ve Enterprise planda **admin** rolü olan kullanıcı, claude.ai → **Orga
 - **Kullanıcı ekleme:** E-posta ile davet → kullanıcı kabul ederse hesabı organizasyona bağlanır
 - **Kullanıcı kaldırma:** Çalışan ayrılınca hesabını pasifleştirin; sohbet geçmişine erişimi kesilir
 - **Rol atama:** Admin / üye
-- **SSO ile entegrasyon (Team ve Enterprise):** Çalışan listesinin SAML/SCIM ile otomatik senkron olması
+- **SSO ile entegrasyon (Team ve Enterprise):** SAML SSO ile giriş (Team ve Enterprise); çalışan listesinin SCIM ile otomatik senkronu yalnız Enterprise'ta
 - **Harcama tavanı:** Kullanım kredisi ve kullanıma bağlı kalemler için üst sınır koyma
 
 ### Kullanım İzleme
@@ -106,13 +107,13 @@ Enterprise planda admin şu politikaları organizasyon çapında uygulayabilir:
 
 ### Varsayılan Ayarlar ve Admin Anahtarları
 
-Aşağıdaki varsayılanlar 8 Kasım 2026 itibarıyla geçerlidir; Claude hızlı değiştiği için ayarı kendi panelinizde doğrulayın.
+Aşağıdaki varsayılanlar 19 Aralık 2026 itibarıyla geçerlidir; Claude hızlı değiştiği için ayarı kendi panelinizde doğrulayın.
 
 | Özellik | Team | Enterprise | Admin ne yapar? |
 |---|---|---|---|
 | **Hafıza** (Generate memory from chats) | Varsayılan kapalı | Varsayılan kapalı | Owner kontrolünde; açarsanız sohbet ve Cowork arasında ortak çalışır, [Şirket İçi Politika](/wiki/temeller/sirket-ici-politika/)'ya ekleyin |
 | **Claude Design, Slides, Docs** | Varsayılan açık | Varsayılan açık (15 Ekim 2026'dan beri) | Owner Organization settings > Artifacts'tan kapatabilir; Enterprise'ta özel rollerle gruba sınırlar |
-| **Claude Dashboards, Claude Motion** (beta) | Duyuru varsayılan kapalı demiyor, panelde kontrol edin | Dashboards owner açana kadar kapalı; Motion için panelde kontrol edin | Organization settings > Artifacts; dış paylaşım iznini ayrıca belirler |
+| **Claude Dashboards** (beta), **Claude Motion** (genel kullanımda) | Kuruluşlarda varsayılan kapalı | Kuruluşlarda varsayılan kapalı | Organization settings > Artifacts; dış paylaşım iznini ayrıca belirler |
 | **Kod çalıştırma ve dosya oluşturma** | Açık, owner kapatabilir | Açık, owner kapatabilir | Kod çalıştırmada ağ erişimi varsayılan olarak kapalıdır |
 | **Cowork** | Tüm ücretli planlarda masaüstünde var | Admin etkinleştirmesi gerekebilir | Web ve mobil Cowork'te de admin açar |
 | **Birleşik sohbet ve Cowork arayüzü** | Ayarla açılır | Ayarla açılır (23 Ekim 2026'dan beri genel kullanımda) | "Chat and Cowork unified" ayarı |
@@ -120,7 +121,12 @@ Aşağıdaki varsayılanlar 8 Kasım 2026 itibarıyla geçerlidir; Claude hızl�
 | **Microsoft 365 connector** | Owner açar | Owner açar | Teams mesajı gönderme gibi yazma araçlarını araç bazında açıp kapatır |
 | **Google Docs, Sheets, Slides** (connector ve eklenti) | Owner connector'ları önce açar | Owner connector'ları önce açar | Eklentiyi Google Workspace yöneticisi kuruluşa dağıtır ya da izin listesine alır; Enterprise'ta Compliance API eklentiyi de kapsar |
 | **Model yetkilendirme** | Duyuruda yalnız Enterprise | Var (1 Temmuz 2026) | Hangi modellerin kullanılabileceğini belirler |
-| **Claude Tag** (Slack'te Claude'u etiketleme) | Var | Var | Slack üzerinden Claude etiketlenir |
+| **Claude Tag** (Slack'te Claude'u etiketleme) | Var (Slack'te genel kullanımda; Teams sürümü için bekleme listesi) | Var | Slack üzerinden Claude etiketlenir |
+| **Plugins sayfası** | Kademeli açılıyor (30 Kasım 2026'dan beri) | Genel kullanımda (7 Aralık 2026) | Kuruluşun eklentilerini tek sayfada gösterir |
+| **Explore** (beta) | Duyuruda belirtilmedi | Var (9 Aralık 2026) | İş arkadaşlarının paylaştığı artifact'leri bulma sayfası |
+| **Yeni Projects** (paralel iş parçacıkları, beta) | Var (30 Kasım 2026) | Var (30 Kasım 2026) | Owner Organization settings > Projects'ten açar; eski projeler çalışmaya devam eder |
+| **Auto model yönlendirici** (beta) | Duyuruda belirtilmedi | Var (14 Aralık 2026) | Enterprise yöneticisi yeni sohbet başına açar |
+| **Web arama** | Duyuruda belirtilmedi | Yeni kuruluşlarda varsayılan açık; mevcut kuruluşlarda 15 Ocak 2027'de açılıyor | İstemeyen yönetici Organization settings > Capabilities'te "Keep disabled" seçer; veri koruma politikanız varsa bunu önceden karara bağlayın |
 | **Skill ve eklenti güvenlik taraması** (beta) | Duyuruda yalnız Enterprise | Var (6 Ağustos 2026) | Kurulacak skill ve eklentileri taratır |
 | **Compliance API, audit log, RBAC** | Yok (OpenTelemetry kısmi) | Var | Yalnız Primary Owner Compliance API'yi açar |
 
@@ -131,7 +137,7 @@ Bu tablo, "Ne zaman Team'e geçmeli?" kararını da besler: kod çalıştırma a
 Varsayımsal örnek; kendi durumunuza uyarlayın. 25 kişi (yönetim, satış, ihracat, muhasebe, üretim planlama) Claude kullanacak, bir kişisel veri ve müşteri sözleşmesi akışı var.
 
 1. **Plan:** 25 koltuk Team'in sınırları içinde (en çok 150), Enterprise'ın self-serve alt sınırının (20 koltuk) da üstünde. Audit log, RBAC ya da özel saklama gerekmiyorsa Team yeter; gerekiyorsa Enterprise. Enterprise'ta kullanım API fiyatıyla ayrıca faturalandığı için aylık tutar sabit olmaz. Rakam örneği için [Claude Planları](/wiki/temeller/planlar/).
-2. **Kimlik:** SSO ve SCIM ile kurumsal e-postayla giriş, çalışan ayrılınca erişim otomatik kapanır.
+2. **Kimlik:** SSO ve JIT ile kurumsal e-postayla giriş; çalışan ayrılınca erişimi SSO tarafından kapatılır.
 3. **Ayarlar:** Hafıza kapalı bırakılır (ihtiyaç doğarsa bilinçli açılır), kod çalıştırmada ağ kapalı kalır, M365 connector'ında Teams mesajı gönderme yetkisi gerekmedikçe kapalı tutulur.
 4. **Hukuk:** DPA ticari şartlara dahildir; kişisel veri girilecekse KVKK m.9 dayanağı ayrıca kurulur ([Gizlilik ve KVKK](/wiki/temeller/gizlilik-kvkk/)).
 5. **Politika:** [Şirket İçi Politika](/wiki/temeller/sirket-ici-politika/) imzalatılır, ilk hafta [İlk 7 Gün](/wiki/temeller/ilk-7-gun/) ile başlanır.
@@ -152,7 +158,7 @@ Team ve Enterprise planlarında **SAML 2.0** üzerinden SSO entegrasyonu var. Bu
 
 SCIM (System for Cross-domain Identity Management), kurumsal kimlik sistemindeki (Microsoft Entra ID, Okta) kullanıcı ekleme ve silme işlemlerinin Claude'a otomatik yansımasını sağlar. Yeni çalışan İK sistemine eklendiğinde otomatik Claude hesabı açılır; ayrılınca otomatik kapanır.
 
-Kalabalık organizasyonlarda bu özellik yönetimi çok kolaylaştırır. SCIM/JIT hem Team'de hem Enterprise'ta mevcuttur.
+Kalabalık organizasyonlarda bu özellik yönetimi çok kolaylaştırır. SCIM yalnız Enterprise'ta vardır; Team'de SSO ve JIT bulunur.
 
 ## Audit Log
 
@@ -167,14 +173,14 @@ Bu log düzenli olarak SIEM (kurumsal güvenlik bilgi yönetim sistemi) sistemin
 
 ## Enterprise Güvenlik Araçları (Kasım 2026)
 
-5 Kasım 2026'da Enterprise için yeni güvenlik ve yönetim araçları geldi; çoğu **beta**. BT ve bilgi güvenliği ekibinin sorduğu "kendi DLP'miz araya girebilir mi, gölge kullanım nasıl engellenir" sorularının cevabı buradadır.
+5 Kasım 2026'da Enterprise için yeni güvenlik ve yönetim araçları geldi; bir kısmı Aralık'ta genel kullanıma açıldı, kalanı **beta**. Aralık'ta ayrıca müşteri yönetimli şifreleme anahtarı (CMEK) birleşik Claude'da (9 Aralık) ve MCP tunnels (16 Aralık) Enterprise'ta genel kullanıma açıldı; MCP tunnels, Claude'u şirket içi ağınızdaki araçlara bağlamak isteyen BT ekibinin işine yarar. BT ve bilgi güvenliği ekibinin sorduğu "kendi DLP'miz araya girebilir mi, gölge kullanım nasıl engellenir" sorularının cevabı buradadır.
 
 | Araç | Ne yapar? | Durum |
 |---|---|---|
-| **Güvenlik merkezi** (security center) | Sohbet, Cowork ve Claude Code ayarlarınızı Anthropic'in önerdiği yapılandırmayla karşılaştırır; denetçi için rapor indirilir. Uyum sertifikası ya da garantisi değildir | Beta |
+| **Güvenlik merkezi** (security center) | Sohbet, Cowork ve Claude Code ayarlarınızı Anthropic'in önerdiği yapılandırmayla karşılaştırır; denetçi için rapor indirilir. Uyum sertifikası ya da garantisi değildir | Genel kullanımda (9 Aralık 2026) |
 | **Prompt hook'ları** | Desteklenen Claude ürünlerinden giden istemleri kendi güvenlik aracınıza kontrole gönderir; mevcut DLP (veri sızıntısı önleme) kurallarınız Claude'a da uygulanır | Genel kullanımda |
 | **Araç çağrısı öncesi hook'lar** | Claude'un bir aracı çalıştırmasından önce çağrıyı kontrol ettirir | Genel kullanımda |
-| **Merkezi yönetim** | Birden çok Claude organizasyonu olan şirkete admin.claude.com'da tek konsol: SSO, SCIM, alan adı doğrulama, gruplar, Compliance API anahtarları; üst organizasyon owner ve admin rolleri; birden fazla kimlik sağlayıcı | Beta |
+| **Merkezi yönetim** | Birden çok Claude organizasyonu olan şirkete admin.claude.com'da tek konsol: SSO, SCIM, alan adı doğrulama, gruplar, Compliance API anahtarları; üst organizasyon owner ve admin rolleri; birden fazla kimlik sağlayıcı (8 Aralık 2026'dan beri genel kullanımda) | Beta |
 | **Üyeyi tüm cihazlardan çıkarma** | Admin API ile tek çağrıda üyenin tüm tarayıcı ve cihaz oturumlarını kapatır, organizasyondan silmez (API anahtarlarını ve zamanlanmış rutinleri durdurmaz) | Beta |
 | **Self-serve IP izin listesi** | Yönetici IP izin listesini Anthropic'e başvurmadan kendisi kurar | Beta |
 | **Claude Desktop ayar yönetimi** | Sık kullanılan masaüstü ayarlarını cihaz yönetimi (MDM) dağıtımı gerekmeden panelden belirler | Beta |
@@ -186,9 +192,9 @@ Bu log düzenli olarak SIEM (kurumsal güvenlik bilgi yönetim sistemi) sistemin
 
 Kaynak: [More visibility and control over Claude Enterprise for security teams](https://claude.com/resources/articles/claude-enterprise-security-updates) (Anthropic, 5 Kasım 2026). Beta dönemindeki istisnalar Anthropic yardım merkezinde listelenir.
 
-### Proje Etiketiyle Maliyet Takibi (beta)
+### Proje Etiketiyle Maliyet Takibi
 
-6 Kasım 2026'dan beri uygun Enterprise kuruluşları projelere zaten kullandıkları kodlarla **etiket** verir (masraf merkezi, müşteri-dosya numarası gibi) ve harcamayı etikete göre görür. Danışmanlık, hukuk ve muhasebe bürolarında "bu müşteri dosyasına ne kadar Claude kullanımı gitti" sorusunun cevabıdır.
+Proje etiketleri Enterprise'ta genel kullanımda (18 Aralık 2026); maliyet kodu etiketi ve Admin API kısmı beta. 6 Kasım 2026'dan beri uygun Enterprise kuruluşları projelere zaten kullandıkları kodlarla **etiket** verir (masraf merkezi, müşteri-dosya numarası gibi) ve harcamayı etikete göre görür. Danışmanlık, hukuk ve muhasebe bürolarında "bu müşteri dosyasına ne kadar Claude kullanımı gitti" sorusunun cevabıdır.
 
 - **Kurulum:** Organization settings > Organization > Project tags > "Create tag". Etiket adı küçük harf, boşluksuz ve sonradan değiştirilemez; değerler elle ya da CSV ile girilir, isteğe "Required" yapılır. Projeye etiketi, projede düzenleme yetkisi olan kişi verir; harcamayı Owner ya da Analytics ve Billing görme yetkili özel rol görür.
 - **Sayılan kullanım:** proje içindeki sohbet ve Cowork, proje seçili masaüstü Cowork görevleri, proje kimliği ayarlanmış Claude Code.
@@ -246,7 +252,7 @@ Yeni bir çalışan organizasyona katıldığında:
 2. **İlk giriş:** Çalışan hesabı kabul eder, Claude'a girer
 3. **Bireysel talimat:** Kendi rol ve sorumluluklarını tanımlayan kısa bir profil talimatı (Settings > General > "Instructions for Claude") yazsın; masaüstünde klasörle çalışacaksa aynı metnin ayrıntılı hâlini [CLAUDE.md](/wiki/claude-md/nedir/) olarak klasörüne koysun
 4. **Şirket kural seti (varsa):** Şirket genelinde paylaşılan kurallar Team/Enterprise'ta paylaşılan proje talimatı ve (cihaz yönetimiyle yapılandırılan) kuruluş talimatı olarak verilir; kuruluş talimatı en çok 3.000 karakterdir (27 Ağustos 2026'dan beri), sohbet, Cowork ve Code oturumlarında geçerlidir ve zorlayıcı değil, modele yol gösterir. Ayrıntı: [Takım Kural Seti](/wiki/claude-md/takim-claude-md/), [Talimat ve Hafıza Yerleri](/wiki/claude-md/memory-yonetimi/)
-5. **Eğitim:** [İlk 7 Gün](/wiki/temeller/ilk-7-gun/) rehberini takip etsin. Telefondan görev atma (Team'de otomatik açık) için [mobil Cowork](/wiki/araclar/claude-mobil/#telefondan-görev-mobil-cowork-ve-dispatch), Docs/Sheets/Slides eklentisi için [Office ve Chrome](/wiki/araclar/office-ve-chrome/#google-docs-sheets-ve-slides-eklentisi) sayfasına bakın
+5. **Eğitim:** [İlk 7 Gün](/wiki/temeller/ilk-7-gun/) rehberini takip etsin. Telefondan görev atma (Team'de otomatik açık) için [mobil Cowork](/wiki/araclar/claude-mobil/#telefondan-görev-mobil-cowork), Docs/Sheets/Slides eklentisi için [Office ve Chrome](/wiki/araclar/office-ve-chrome/#google-docs-sheets-ve-slides-eklentisi) sayfasına bakın
 6. **Politika imzası:** [Şirket İçi Politika](/wiki/temeller/sirket-ici-politika/) belgesini okusun ve onaylasın
 
 ## İlgili Sayfalar

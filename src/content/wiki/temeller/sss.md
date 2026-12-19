@@ -6,7 +6,7 @@ tags:
   - temeller
   - sss
   - faq
-lastUpdated: "2026-11-26"
+lastUpdated: "2026-12-19"
 ---
 
 Claude'u kullanmayı düşünenlerden en sık gelen sorular ve cevapları. Kendiniz için okuyabilir, şirket içinde Claude'u savunurken kaynak olarak kullanabilirsiniz.
@@ -155,7 +155,7 @@ Türkçe karakterler (ş, ç, ı, ğ, ü, ö, İ) ve büyük-küçük harf dön�
 Model, statik bir "bilgi kesim tarihiyle" çalışır (güncel modellerde Haziran 2026, legacy Haiku 4.5'te Şubat 2025). Bu tarihten sonraki olayları, son haberleri, bugünün döviz kurunu, anlık hisse fiyatını veya yeni mevzuat değişikliklerini kendiliğinden bilmez. **Web arama** claude.ai arayüzünde ve Cowork'te vardır; açıkken Claude gerçek zamanlı arama yapar, sonuçları özetler ve kaynak linki gösterir ([Web Arama](/wiki/araclar/web-arama/)).
 
 - **Web arama gerekmez:** Rapor yazma, sözleşme analizi, prompt geliştirme, kod inceleme gibi anlık bilgi gerektirmeyen işler. Çıktı daha hızlı gelir.
-- **Web arama gerekir:** Güncel sektör haberi, son mevzuat, fiyat araştırması, rakip analizi. Aramayı açın veya bilgiyi prompt'a kendiniz yapıştırın.
+- **Web arama gerekir:** Güncel sektör haberi, son mevzuat, fiyat araştırması, rakip analizi. Arama genelde açık gelir; kapalıysa açın (Enterprise'ta yönetici kapatmış olabilir) ya da bilgiyi prompt'a kendiniz yapıştırın.
 - **Güvenlik:** Arama sorgusu dışarı gider, o yüzden gizli bilgiyi sorgunun içine koymayın.
 
 ### Claude kod yazabilir mi?
@@ -168,7 +168,7 @@ Model, statik bir "bilgi kesim tarihiyle" çalışır (güncel modellerde Hazira
 
 ### Telefondan Claude'a iş verebilir miyim?
 
-**Evet.** Pro, Max, Ultra ve Team'de Cowork'ün "telefondan görev" özelliği otomatik açıktır; mobil uygulamadan görev atarsınız, yeni görevler bulutta çalışır. Enterprise'ta kurum isterse açılır. Bilgisayardaki yerel dosyalara ulaşmak için masaüstü uygulamasının açık olması gerekir. Eski Dispatch özelliği yeni kullanıcıya kapalıdır. Adımlar: [Claude Mobil](/wiki/araclar/claude-mobil/#telefondan-görev-mobil-cowork-ve-dispatch). Uygulamayı [resmi kaynaklardan indirme rehberinden](/claude-indir/) edinebilirsiniz.
+**Evet.** Pro, Max, Ultra ve Team'de Cowork'ün "telefondan görev" özelliği otomatik açıktır; mobil uygulamadan görev atarsınız, yeni görevler bulutta çalışır. Enterprise'ta kurum isterse açılır. Bilgisayardaki yerel dosyalara ulaşmak için masaüstü uygulamasının açık olması gerekir. Eski Dispatch özelliği 11 Aralık 2026'da kapandı, telefondan görev artık Cowork ile veriliyor. Adımlar: [Claude Mobil](/wiki/araclar/claude-mobil/#telefondan-görev-mobil-cowork). Uygulamayı [resmi kaynaklardan indirme rehberinden](/claude-indir/) edinebilirsiniz.
 
 ### Word, Excel veya Google Docs içinde çalışır mı?
 

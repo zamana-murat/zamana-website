@@ -6,7 +6,7 @@ tags:
   - temeller
   - anthropic
   - tarihce
-lastUpdated: "2026-11-26"
+lastUpdated: "2026-12-19"
 ---
 
 Anthropic, Claude'u yapan şirkettir. Kurumsal bir aracı sözleşmeye bağlamadan önce arkasındaki şirketi tanımak doğaldır. Aşağıda şirketin kuruluşu, değerleri ve Claude'un model tarihçesi var.
@@ -68,11 +68,12 @@ Kurumsal alıcı açısından bu, denetlenebilir bir taahhüttür.
 
 2026'nın başlıca gelişmeleri:
 
-- **Halka arz yolu (SEC S-1):** Anthropic, 1 Haziran 2026'da ABD menkul kıymet düzenleyicisine (SEC) **gizli taslak kayıt beyanı (S-1)** sundu. Bu, ileride halka açılma (IPO) ihtimalinin ilk resmî adımıdır. Kurumsal alıcı için anlamı: şeffaflık ve mali denetim yükümlülüğü artan, kurumsallaşan bir tedarikçi.
+- **Halka arz:** Anthropic, 1 Haziran 2026'da ABD menkul kıymet düzenleyicisine (SEC) gizli taslak kayıt beyanı (S-1) sundu ve halka arzı 20 Kasım 2026'da tamamladı; hisse başına fiyat 83 dolar. Kurumsal alıcı için anlamı: kamuya açık bir şirket olarak denetim ve açık raporlama yükümlülüğü olan bir tedarikçi.
 - **Project Glasswing:** Anthropic'in, en yetenekli modelinin erişimini kontrollü bir katılımcı grubuyla sınırladığı program. Mythos 5.1 bu programla sunulmuştu; Mythos 5.2 için Anthropic Glasswing'i anmıyor, erişim doğrulama programlarıyla (Cyber Verification, Life Sciences Verification) veriliyor. Güvenlik tarafındaki ürünler için [Claude Security](/claude/security/) sayfasına bakın.
 - **Avrupa yayılımı:** 27 Mayıs 2026'da **Milano ofisinin** açılacağı duyuruldu (Avrupa'da Londra, Dublin, Paris, Zürih ve Münih'ten sonra altıncı ofis). Anthropic'in uluslararası kurumsal varlığı büyüyor.
 - **Ürün tarafı (Haziran-Eylül 2026):** Claude Tag (Slack, 23 Haziran), Cowork'ün web ve mobilde açılması (7 Temmuz), Claude in Chrome'un genel kullanıma açılması (26 Ağustos) ve 16 Eylül'de Cowork ile sohbetin tek Claude'da birleşmesi.
 - **Ürün tarafı (Ekim-Kasım 2026):** Google Dokümanlar, E-Tablolar ve Slaytlar eklentisi (6 Ekim, genel beta), Design, Slides ve Docs'un betadan çıkıp Free dahil tüm planlara açılması (8 Ekim), Enterprise'ta birleşik Cowork ve sohbet arayüzünün genel kullanıma açılması (23 Ekim), Max 20x'in Ultra adını alması (30 Ekim dolayı) ve Enterprise güvenlik merkezi (5 Kasım). Model tarafı için aşağıdaki tabloya bakın.
+- **Ürün tarafı (Aralık 2026):** Apple Watch uygulaması (1 Aralık), Claude Tag'in Slack'te genel kullanıma açılması (8 Aralık), eski Dispatch'in emekli olması (11 Aralık), Claude Design'ın her konuşmanın içine taşınıp ayrı claude.ai/design sitesinin kapanması (14 Aralık) ve Sheets, Whiteboards ile Motion'ın genel kullanıma açılması (17 Aralık).
 
 
 ## Claude Model Tarihçesi
@@ -91,7 +92,7 @@ Claude'un model tarihçesinde ana noktalar:
 | Ekim 2025 | **Claude Haiku 4.5** | En hızlı ve en ucuz model; Ekim 2026'da yerini Haiku 5.5 aldı, 4.5 legacy kaldı |
 | Şubat 2026 | **Claude Sonnet 4.6** (17 Şubat) | Sonnet'in 4.x serisinde güncel sürüm |
 | Nisan 2026 | **Claude Opus 4.7** (16 Nisan) | `xhigh` çaba düzeyi, task budgets (beta), yüksek çözünürlüklü görsel |
-| Mayıs 2026 | **Claude Opus 4.8** (28 Mayıs) | Daha güçlü agentic muhakeme, varsayılan yüksek çaba, dynamic workflows; üç kat ucuz Fast mode |
+| Mayıs 2026 | **Claude Opus 4.8** (28 Mayıs) | Daha güçlü agentic muhakeme, varsayılan yüksek çaba, dynamic workflows; üç kat ucuz Fast mode (30 Kasım 2026'da kaldırıldı) |
 | Haziran 2026 | **Claude Fable 5** ve **Mythos 5** (9 Haziran) | Yeni üst model katmanı. Erişim 12 Haziran ile 1 Temmuz arası askıya alındı, 1 Temmuz'da geri geldi |
 | Haziran 2026 | **Claude Sonnet 5** (30 Haziran) | Yeni kuşak Sonnet |
 | Temmuz 2026 | **Claude Opus 5** (24 Temmuz) | Yeni kuşak Opus |

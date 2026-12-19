@@ -6,12 +6,12 @@ tags:
   - araclar
   - web-arama
   - guncel-bilgi
-lastUpdated: "2026-11-26"
+lastUpdated: "2026-12-19"
 ---
 
 Claude, bir sorunun cevabı eğitim verisinde olmadığında ya da güncel veri gerektiğinde web'de arama yapar. Ne zaman arayacağına kendisi karar verir, sonuçları okur ve cevabını kaynaklarla birlikte sunar.
 
-Açık mı, kapalı mı? Birleşik Claude arayüzünde ayrı bir anahtar yoktur, Claude gerektiğinde arar. Klasik arayüzde sohbet kutusunun sol altındaki "+" menüsünden "Web search" seçilir (işaret görünür), tekrar tıklayınca kapanır. Team ve Enterprise'ta önce owner, Organization settings → Capabilities'ten web aramayı kuruluş için açar; açılmadıysa üyeler göremez.
+Açık mı, kapalı mı? Birleşik Claude arayüzünde ayrı bir anahtar yoktur, Claude gerektiğinde arar. Klasik arayüzde sohbet kutusunun sol altındaki "+" menüsünden "Web search" seçilir (işaret görünür), tekrar tıklayınca kapanır. Enterprise'ta yeni kuruluşlarda web arama varsayılan olarak açıktır; mevcut kuruluşlarda 15 Ocak 2027'de açılır. İstemeyen yönetici Organization settings → Capabilities'te "Keep disabled" seçer. Kapalıysa üyeler göremez; Team'de de yönetici bu ayarı aynı yerden denetler.
 
 ## Ne Zaman Devreye Girer?
 

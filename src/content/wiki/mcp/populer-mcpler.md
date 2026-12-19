@@ -6,7 +6,7 @@ tags:
   - mcp
   - populer
   - kurumsal
-lastUpdated: "2026-11-26"
+lastUpdated: "2026-12-19"
 ---
 
 **MCP ekosisteminde yüzlerce sunucu var, ama kurumsal kullanım için olgun olanlar sınırlı.** Claude'daki [connector](/wiki/sozluk/#connector)'lar da birer MCP sunucusudur; sayfadaki bazı sunucuların dizinde hazır connector karşılığı vardır.
@@ -162,7 +162,7 @@ Aşağıdaki server'lar topluluk üretimi, ama yaygın kullanılıyor ve test ed
 ### Finans / Muhasebe
 
 - **Paraşüt / Logo / Mikro / Netsis:** Türkiye'nin yerli muhasebe ve ERP sistemleri için Claude dizininde connector yok ve sağlayıcı yayımlı resmî MCP sunucusu bulunamadı (Ekim 2026 araması). Özel connector (herkese açık HTTPS adresli bir MCP sunucusu gerekir) ya da sağlayıcının REST API'si ile kurulur; özel geliştirme ister. Paraşüt için tek bulunan sunucu resmî olmayan topluluk işidir (Paraşüt ile bağı yok); müşteri verisi için önerilmez, en fazla deneme içindir. Logo, Mikro ve Netsis için topluluk sunucusu da bulunamadı. Çoğu zaman dışa aktarılan dosyayla çalışmak daha güvenlidir: [Türk İş Araçları](/wiki/temeller/turk-is-araclari/)
-- **QuickBooks / Xero:** İkisinin de sağlayıcı yapımı connector'ı dizinde (QuickBooks Intuit'ten, Xero Xero Limited'den ve salt okunur). Bu yazılımları kullanıyorsanız (örneğin yurt dışı iştirakinizde) işe yarar; Türk muhasebe yazılımlarının karşılığı değildir
+- **QuickBooks / Xero:** QuickBooks için Intuit'in plugin'i (genel kullanımda, eski connector Ocak 2027'de durur), Xero için Xero Limited'in salt okunur connector'ı dizinde. Bu yazılımları kullanıyorsanız (örneğin yurt dışı iştirakinizde) işe yarar; Türk muhasebe yazılımlarının karşılığı değildir
 
 [Finans departmanı](/wiki/departmanlar/finans/) sayfasında ek bağlam.
 

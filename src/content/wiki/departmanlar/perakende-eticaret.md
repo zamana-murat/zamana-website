@@ -7,7 +7,7 @@ tags:
   - perakende
   - eticaret
   - urun-aciklamasi
-lastUpdated: "2026-11-26"
+lastUpdated: "2026-12-19"
 ---
 
 Türkiye'de perakende ve e-ticaret hızla büyüyor: Trendyol, Hepsiburada, Amazon TR, kendi siteleri, fiziksel mağaza zincirleri. Her gün binlerce ürün açıklaması, müşteri yorumu ve kampanya metni gerekir. Claude bu içerik üretimini ölçeklendirir, üstüne veri analizi de yapar.
@@ -107,7 +107,7 @@ Maliyet, rakip fiyatı ve pazar konumundan Claude bir fiyat aralığı önerir. 
 
 ### Sepet Terk Analizi
 
-Sepet terk verilerini Claude'a verip sorun: hangi ürünlerde, hangi adımda, hangi sebeple? [Code Execution](/wiki/yetenekler/code-execution/) ile hesaplar gerçekten çalıştırılır. Veri bir platforma (Snowflake, BigQuery, Salesforce gibi) bağlıysa [Claude Dashboards](/wiki/yetenekler/claude-design/#claude-dashboards-ve-claude-motion-beta) (beta, ücretli planlar) aynı soruyu canlı panoya çevirebilir; yerli pazar yeri panelleri için hazır bağlantı yoktur, dışa aktarılan dosya kullanılır.
+Sepet terk verilerini Claude'a verip sorun: hangi ürünlerde, hangi adımda, hangi sebeple? [Code Execution](/wiki/yetenekler/code-execution/) ile hesaplar gerçekten çalıştırılır. Veri bir platforma (Snowflake, BigQuery, Salesforce gibi) bağlıysa [Claude Dashboards](/wiki/yetenekler/claude-design/#claude-dashboards-ve-claude-motion) (beta, ücretli planlar) aynı soruyu canlı panoya çevirebilir; yerli pazar yeri panelleri için hazır bağlantı yoktur, dışa aktarılan dosya kullanılır.
 
 ## Bölüm 5: Müşteri Hizmetleri
 
@@ -141,7 +141,7 @@ E-ticaret SEO'sunda blog önemli bir yer tutar. "Hangi ayakkabı hangi mevsimde"
 
 ### Video Senaryosu
 
-Ürün tanıtım videolarınızın senaryoları: 30 saniyelik TikTok, 1 dakikalık Reels, 5 dakikalık YouTube, formata göre. Team ve Enterprise'ta Claude Motion (beta) satış verisinden ya da kampanya özetinden kısa animasyonlu anlatım üretip MP4 olarak verir; ürün çekiminin yerini tutmaz.
+Ürün tanıtım videolarınızın senaryoları: 30 saniyelik TikTok, 1 dakikalık Reels, 5 dakikalık YouTube, formata göre. Team ve Enterprise'ta Claude Motion satış verisinden ya da kampanya özetinden kısa animasyonlu anlatım üretip MP4 olarak verir; ürün çekiminin yerini tutmaz.
 
 ## Pratik Kullanım Senaryoları
 

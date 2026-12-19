@@ -1,7 +1,7 @@
 ---
 title: "Finansal hizmetler için Claude"
 seoTitle: "Bankacılık, Sigorta ve Yatırımda Claude Rehberi"
-description: "Banka, katılım bankası, sigorta ve aracı kurumlar Claude'u nerede kullanır? Excel eklentisi, veri connector'ları, BDDK ve KVKK açısından dikkat edilecekler."
+description: "Banka, katılım bankası, sigorta ve aracı kurumlar Claude'u nerede kullanır? Excel eklentisi, veri connector'ları, BDDK ve KVKK notları."
 eyebrow: "Sektör"
 lead: "Claude, kredi analizinden sunum hazırlığına, aktüerya kontrolünden uyum taramasına kadar finans ekiplerinin metin ve tabloyla geçen işini hızlandırır. Karar ve sorumluluk kurumda kalır; veriyi hangi koşulda Claude'a vereceğinize ise uyum biriminiz karar verir."
 heroImage: "/images/kurumsal/finansal-hizmetler/hero.webp"
@@ -18,7 +18,7 @@ related:
   - { label: "Hukuk ekipleri için Claude", href: "/kurumsal/hukuk/" }
   - { label: "Kurumsal program", href: "/programlar/kurumsal/" }
 order: 100
-lastUpdated: "2026-11-26"
+lastUpdated: "2026-12-19"
 ---
 
 ## Finans ekibinde Claude ne yapar?
@@ -38,7 +38,7 @@ Finans ekiplerinin günü Excel ve PowerPoint'te geçer. Claude bu programların
 
 ![Tablo programında kurgusal bir firmanın mali tablosu ve yan panelde Claude: analist "FAVÖK yüzde 15 düşerse borç oranı ne olur?" diye soruyor, Claude yeni bir senaryo sütunu ekleyip sonucu hücre kaynaklarıyla açıklıyor](/images/kurumsal/finansal-hizmetler/excel-senaryo.webp)
 
-Eklentiler tüm ücretli planlarda var, sektöre özel ayrı bir paket gerekmiyor; Outlook eklentisi henüz beta. Ayrıntı: [Microsoft 365 için Claude](/claude/microsoft-365/). Kurumunuz Google kullanıyorsa aynı iş Google Sheets, Docs ve Slides içinde de yapılabiliyor (beta): [Google Workspace için Claude](/claude/google-workspace/).
+Eklentiler tüm ücretli planlarda var, sektöre özel ayrı bir paket gerekmiyor. Ayrıntı: [Microsoft 365 için Claude](/claude/microsoft-365/). Kurumunuz Google kullanıyorsa aynı iş Google Sheets, Docs ve Slides içinde de yapılabiliyor (beta): [Google Workspace için Claude](/claude/google-workspace/).
 
 Kaynak sayfa ayrıca pitch book, kredi memosu, KYC (müşterini tanı) taraması ve fon muhasebesi için hazır **ajan şablonları** duyuruyor. Bunlar Claude ve Claude Code içinde plugin olarak, kendi ajanını kuran yazılım ekipleri için de Managed Agents tarifi olarak geliyor. Şablonlar ABD ve küresel piyasa pratiğine göre yazıldığı için MASAK ve BDDK gereklerine göre uyarlanmadan kullanılmamalı.
 

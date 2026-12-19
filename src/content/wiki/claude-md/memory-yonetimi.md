@@ -8,7 +8,7 @@ tags:
   - hafiza
   - kalici-talimat
   - bilgi-tabani
-lastUpdated: "2026-11-26"
+lastUpdated: "2026-12-19"
 ---
 
 Claude'a "beni bir kez tanı" demenin birden fazla yolu var. Her konuşma kendi bağlamıyla başlar; neyin sonraki konuşmaya taşınacağı talimatı nereye yazdığınıza bağlıdır. Aşağıdaki tabloda kalıcı talimat ve hafıza yerlerinin hepsi var: hangisi nerede ayarlanır, nerede geçerli, kim yönetir. Prompting sayfalarında geçen "kalıcı talimat yerlerinin karşılaştırması" da bu tablodur.
@@ -77,7 +77,7 @@ En geniş ve en kolay yerdir; hangi uygulamada olursanız olun sohbetlerinizde g
 
 Bir projeye girdiğinizde proje talimatı ve dosyaları o projedeki her sohbette hazırdır. "XYZ Gıda ile 3 yıldır çalışıyoruz, karar verici Ahmet Bey, bütçe dar" gibi bilgiler profil talimatına değil, o müşterinin projesine aittir. Profil talimatı genel tarzınızı, proje ise o işin ayrıntısını taşır; Claude ikisini birleştirir.
 
-> Güncel durum: Projects 17 Eylül 2026'da yeniden tasarlandı (beta, kademeli açılıyor). Yeni yapıda proje, paralel çalışan konuşmalardan ve bir koordinatörden oluşuyor; her konuşma projenin ortak hafızasına katkı yapıyor. Pro, Max ve Ultra'daki mevcut projeler olduğu gibi çalışmaya devam ediyor. Ayrıntı: [Projects yeniden tasarlandı](/haberler/2026-09-17-projects-yeniden-tasarlandi/).
+> Güncel durum: Projects 17 Eylül 2026'da yeniden tasarlandı (Pro ve Max'te Eylül'den beri, Team ve Enterprise'ta 30 Kasım'dan beri beta; owner Organization settings > Projects'ten açar). Yeni yapıda proje, paralel çalışan konuşmalardan ve bir koordinatörden oluşuyor; her konuşma projenin ortak hafızasına katkı yapıyor. Eski projeler olduğu gibi çalışmaya devam ediyor. Ayrıntı: [Projects yeniden tasarlandı](/haberler/2026-09-17-projects-yeniden-tasarlandi/).
 
 Klasik projede bilgi tabanını siz güncellersiniz. Her oturumun sonunda Claude'a "bugün neyi öğrendik, özetle" deyip çıkan özeti proje talimatına eklemeye alışın.
 

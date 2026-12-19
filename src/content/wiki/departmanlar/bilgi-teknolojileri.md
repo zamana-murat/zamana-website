@@ -8,7 +8,7 @@ tags:
   - bilgi-teknolojileri
   - powershell
   - kvkk
-lastUpdated: "2026-11-26"
+lastUpdated: "2026-12-19"
 ---
 
 IT departmanının Claude'a iki açıdan bakması gerekir:
@@ -161,7 +161,7 @@ BT ekibinde güvenlik ve veri kurallarını baştan konuşun; [kurumsal yapay ze
 
 - [Cowork](/wiki/araclar/cowork-modu/): dosya ve görev otomasyonu
 - [Scheduled Tasks](/wiki/araclar/scheduled-tasks/): Script'lerin otomasyonu
-- [Computer Use](/wiki/yetenekler/computer-use/): API olmayan sistemlerde (beta, yalnız Pro, Max ve Ultra; Team ve Enterprise'ta yok)
+- [Computer Use](/wiki/yetenekler/computer-use/): API olmayan sistemlerde (beta; Pro, Max ve Ultra'da masaüstünde, ayrıca Claude Code içinde Team ve Enterprise'ta)
 - [Office, Google ve Chrome Eklentileri](/wiki/araclar/office-ve-chrome/): Tarayıcı ve Microsoft 365 içinde Claude
 - [Gizlilik ve KVKK](/wiki/temeller/gizlilik-kvkk/): KVKK genel çerçevesi
 - [KVKK m.9 Yurt Dışı Aktarım](/wiki/temeller/yurt-disi-aktarim/): Claude'a kişisel veri girmeden önce

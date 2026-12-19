@@ -1,19 +1,19 @@
 ---
 title: "Departmanlar: 12 İş Alanı, KOBİ ve 7 Sektör"
 seoTitle: "Claude ile Departman ve Sektör İş Akışları"
-description: "Satış, pazarlama, finans, İK dahil 12 departman, KOBİ ve 7 sektör için Claude iş akışları: hazır prompt'lar, kullanılacak araçlar, gerçek örnekler."
+description: "Satış, pazarlama, finans, İK dahil 12 departman, KOBİ ve 8 sektör için Claude iş akışları: hazır prompt'lar, kullanılacak araçlar, gerçek örnekler."
 tags:
   - departmanlar
   - giris
   - rol-bazli
-lastUpdated: "2026-11-26"
+lastUpdated: "2026-12-19"
 ---
 
 Claude her departmanda farklı çalışır. Aynı araç farklı rollerde farklı değer üretir, çünkü iş akışları, çıktılar ve hukuki hassasiyetler farklıdır.
 
-Bu bölümde 12 departman, küçük işletmeler (KOBİ) ve 7 sektör için gerçek iş akışlarına dayanan Claude kullanım senaryoları var: toplam 20 sayfa.
+Bu bölümde 12 departman, küçük işletmeler (KOBİ) ve 8 sektör için gerçek iş akışlarına dayanan Claude kullanım senaryoları var: toplam 21 sayfa.
 
-![Departman ve sektör çarkı: merkezde Claude ve ekip, üstte 12 departman, altta 7 sektör ve Küçük İşletme (KOBİ)](/images/wiki/departmanlar-cark.svg)
+![Departman ve sektör çarkı: merkezde Claude ve ekip, üstte 12 departman, altta 8 sektör ve Küçük İşletme (KOBİ)](/images/wiki/departmanlar-cark.svg)
 
 ## 12 Departman
 

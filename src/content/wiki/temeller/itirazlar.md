@@ -5,7 +5,7 @@ description: "Claude'u kullanmaya başlarken yönetimden, IT'den, hukuktan, fina
 tags:
   - temeller
   - itirazlar
-lastUpdated: "2026-11-26"
+lastUpdated: "2026-12-19"
 ---
 
 Claude'u profesyonel hayatınıza getirirken karşılaşılan tipik itirazlar ve dürüst cevapları. Şirket içinde bir karar oturumundan önce, ya da kendi kendinize "değer mi, riski ne, başarabilir miyim" diye sorarken bu sayfa kaynak olabilir.
@@ -271,7 +271,7 @@ Fatura ve destek şöyle işliyor:
 
 - **Satın alma doğrudan Anthropic'ten yapılır.** Fiyatlar USD'dir; fatura adresine göre vergi eklenir. Güncel durum ve muhasebe tarafı için [Fatura ve KDV](/wiki/temeller/fatura-ve-kdv/) sayfasına, mali müşavirinize ve ilk faturanıza bakın
 - **Anthropic'in Türkiye'de ofisi ve resmî temsilcisi yoktur**, yerel destek sunulmaz. Erişim, ödeme ve destek soruları için [Türkiye'de Claude](/wiki/temeller/turkiyede-claude/)
-- **Tedarikçi sürekliliği:** Anthropic 2026'da büyük finansman turları kapattı ve SEC'e gizli taslak halka arz belgesi sundu; bu, kısa vadede kapanma riski olan bir startup olmadığını gösterir. Ayrıntı: [Anthropic ve Tarihçe](/wiki/temeller/anthropic-ve-tarihce/)
+- **Tedarikçi sürekliliği:** Anthropic 2026'da büyük finansman turları kapattı ve Kasım 2026'da halka açıldı; kısa vadede kapanma riski olan bir startup değildir. Ayrıntı: [Anthropic ve Tarihçe](/wiki/temeller/anthropic-ve-tarihce/)
 
 Bağımlılığı azaltmak için becerinizi taşınabilir tutun: prompting disiplini, kalıcı talimat dosyaları ve iş akışı tasarımı modelden bağımsızdır. Zamana bayi değildir, abonelik satmaz; bu çerçeveyi kurmanıza yardım eder.
 

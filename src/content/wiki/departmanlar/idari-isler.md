@@ -7,7 +7,7 @@ tags:
   - idari-isler
   - yonetici-asistani
   - toplanti
-lastUpdated: "2026-11-26"
+lastUpdated: "2026-12-19"
 ---
 
 Yönetici asistanı ve idari personel, Claude ile haftada saatlerce zaman kazanabilir. Kazanılan zaman, yapılması gereken ama vakit bulunamayan, değeri yüksek işlere gider.
@@ -102,7 +102,7 @@ Claude paketi yapılandırır, kapak özetlerini yazar ve eksik belge olup olmad
 ## İş Akışı Yeniden Tasarımı Adayları
 
 - Sabah e-posta yönetim seansı: gelen kutusu → öncelikleme → taslak yanıtlar
-- Yoldayken iş atama: toplantıdan çıkarken telefondan "şu notları tutanağa çevir" diyebilirsiniz. Cowork'ün telefondan görev özelliği Pro, Max, Ultra ve Team'de otomatik açıktır; görev bulutta çalışır, bilgisayarınızdaki dosyalar gerekiyorsa Desktop'ın açık ve bağlı olması gerekir ([Claude Mobil](/wiki/araclar/claude-mobil/#telefondan-görev-mobil-cowork-ve-dispatch))
+- Yoldayken iş atama: toplantıdan çıkarken telefondan "şu notları tutanağa çevir" diyebilirsiniz. Cowork'ün telefondan görev özelliği Pro, Max, Ultra ve Team'de otomatik açıktır; görev bulutta çalışır, bilgisayarınızdaki dosyalar gerekiyorsa Desktop'ın açık ve bağlı olması gerekir ([Claude Mobil](/wiki/araclar/claude-mobil/#telefondan-görev-mobil-cowork))
 - Toplantı hazırlık → tutanak → takip döngüsü: her toplantının tam döngüsü
 - Seyahat koordinasyon iş akışı: rezervasyon → seyahat programı → dönüş sonrası gider raporu
 - Yönetim kurulu hazırlık döngüsü: çeyreklik tam paket üretimi

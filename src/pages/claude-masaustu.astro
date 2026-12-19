@@ -31,7 +31,7 @@ const faqs = [
   },
   {
     q: "Claude masaüstünde Türkçe sesli komut çalışır mı?",
-    a: "Claude yazılı olarak Türkçeyi rahatça anlar ve yanıtlar. Sesli konuşmada Türkçe desteğini resmi kaynaklarda doğrulayamadık; Anthropic güncel bir dil listesi yayımlamıyor. İngilizce dışındaki diller beta olarak geçiyor.",
+    a: "Claude yazılı olarak Türkçeyi rahatça anlar ve yanıtlar. Sesli mod 50 dili destekliyor ve Türkçe bu listede; İngilizce dışındaki diller beta. Dikte ise 60 dilde çalışıyor.",
   },
   {
     q: "Şirket bilgisayarına kurmak için IT onayı gerekir mi?",
@@ -204,7 +204,7 @@ const breadcrumbSchema = {
             <span>Örnek</span> Bir muhasebe ofisi, web arayüzü olmayan eski bir programdan aylık raporu dışa aktarma adımlarını Claude'a yaptırır,
             sonucu Cowork klasörüne alır. İlk denemeyi önemsiz bir veriyle yapmak akıllıcadır.
           </p>
-          <p class="plan-line">Yalnız Pro, Max ve Ultra; Team ve Enterprise'ta yok. macOS 15+ veya Windows. Bkz. <a href="/wiki/yetenekler/computer-use/">Computer Use</a>.</p>
+          <p class="plan-line">Yalnız Pro, Max ve Ultra; Cowork ve masaüstünde Team ve Enterprise'ta yok (Claude Code içinde bu planlarda beta). macOS 15+ veya Windows. Bkz. <a href="/wiki/yetenekler/computer-use/">Computer Use</a>.</p>
         </div>
 
         <div class="feature">
@@ -259,7 +259,11 @@ const breadcrumbSchema = {
           <h3>Sesli kullanım ve Quick Entry</h3>
           <p>
             <strong>Sesli konuşma</strong> (beta) masaüstünde de çalışır; Cowork ve Claude Code bölümlerinde yalnız dikte vardır.
-            Türkçe ses desteğini resmi kaynaklarda doğrulayamadık.
+            Sesli mod 50 dili destekler ve Türkçe listededir (İngilizce dışı diller beta).
+          </p>
+          <p>
+            <strong>Quick write</strong> (beta) Mac, Windows ve Linux'ta (X11) diğer uygulamalarda hızlı yazma diktesi sunar.
+            Free, Pro, Max ve Ultra'da vardır; Team ve Enterprise'ta yok.
           </p>
           <p>
             <strong>Quick Entry</strong> Mac'te Option tuşuna iki kez basınca her uygulamanın üstünde açılan küçük Claude penceresidir.
@@ -294,7 +298,7 @@ const breadcrumbSchema = {
               <tr><td>Cowork ve zamanlanmış görev</td><td>Yok</td><td>Var</td><td>Var</td><td>Var</td><td>Var, yönetici açması gerekebilir</td></tr>
               <tr><td>Yerleşik tarayıcı</td><td>Yok</td><td>Var</td><td>Var</td><td>Var</td><td>Yönetici ayarıyla</td></tr>
               <tr><td>Telefondan görev</td><td>Yok</td><td>Var</td><td>Var</td><td>Var</td><td>Kurum açarsa</td></tr>
-              <tr><td>Computer use (beta)</td><td>Yok</td><td>Var</td><td>Var</td><td>Yok</td><td>Yok</td></tr>
+              <tr><td>Computer use (beta)</td><td>Yok</td><td>Var</td><td>Var</td><td>Yok (yalnız Claude Code'da beta)</td><td>Yok (yalnız Claude Code'da beta)</td></tr>
               <tr><td>Research (derin araştırma)</td><td>Yok</td><td>Var</td><td>Var</td><td>Var</td><td>Var</td></tr>
               <tr><td>Claude Code</td><td>Yok</td><td>Var</td><td>Var</td><td>Var</td><td>Var</td></tr>
             </tbody>

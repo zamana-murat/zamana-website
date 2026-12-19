@@ -7,7 +7,7 @@ tags:
   - musteri-hizmetleri
   - sikayet-yonetimi
   - sosyal-medya
-lastUpdated: "2026-11-26"
+lastUpdated: "2026-12-19"
 ---
 
 Müşteri hizmetleri duygusal yükü yüksek departmanlardan biridir: stres ve zaman baskısı altında doğru şeyi söylemek gerekir. Claude buraya en çok, temsilcinin zor anlarda doğru kelimeleri bulmasına yardım ederek katkı verir.
@@ -109,7 +109,7 @@ Uluslararası müşterilere hizmet veren şirketlerde Claude, İngilizce (veya b
 2. **Slack / Teams**: iç iletişim
 3. **Gmail / Outlook**: müşteri yazışmaları
 4. (opsiyonel) **web search**: güncel durum kontrolü
-5. (opsiyonel) **Claude Dashboards** (beta, ücretli planlar; Enterprise'ta yönetici açar): bağlı destek verisinden talep hacmi ve şikayet temaları panosu. Yönetime giden rakamı kaynak sistemde doğrulayın ([Claude Dashboards](/wiki/yetenekler/claude-design/#claude-dashboards-ve-claude-motion-beta))
+5. (opsiyonel) **Claude Dashboards** (beta, ücretli planlar; Enterprise'ta yönetici açar): bağlı destek verisinden talep hacmi ve şikayet temaları panosu. Yönetime giden rakamı kaynak sistemde doğrulayın ([Claude Dashboards](/wiki/yetenekler/claude-design/#claude-dashboards-ve-claude-motion))
 
 ## İş Akışı Yeniden Tasarımı Adayları
 

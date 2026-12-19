@@ -7,12 +7,21 @@ tags:
   - projects
   - claude-chat
   - bilgi-tabani
-lastUpdated: "2026-11-26"
+lastUpdated: "2026-12-19"
 ---
 
 Projects, claude.ai'de kalıcı çalışma alanları açan özelliktir. Normal bir konuşma her seferinde sıfırdan başlar; bir Project ise bilgi tabanı ve özel talimatlar sayesinde her sohbete aynı bağlamla başlar.
 
-> **Yeni yapı duyuruldu (17 Eylül 2026):** Anthropic Projects'in baştan tasarlandığını duyurdu: yeni projelerde birden fazla konuşmanın paralel çalışması ve ortak hafıza anlatılıyor. Erişimin kademeli açıldığı ve mevcut projelerin çalışmaya devam ettiği bildirildi; kendi hesabınızda hangi yapıyı gördüğünüzü kontrol edin. Bu sayfa mevcut (klasör mantığındaki) yapıyı anlatıyor. Ayrıntı ve kaynak: [Projects yeniden tasarlandı](/haberler/2026-09-17-projects-yeniden-tasarlandi/).
+## Eski ve Yeni Projects
+
+Projects'in iki yapısı yan yana yaşıyor.
+
+- **Eski projeler** klasör mantığındadır: dosya ve talimat toplarsınız, her sohbeti kendiniz başlatırsınız. Aşağıdaki sayfa bu yapıyı anlatıyor ve eski projeler çalışmaya devam ediyor.
+- **Yeni projeler** hedefle başlar. Projenin bir ana sohbeti (koordinatör) vardır; işi orada anlatırsınız, Claude her görev için ayrı bir iş parçacığı açıp bunları paralel yürütür. Talimatları bir kez yazarsınız, her iş parçacığı onlarla başlar. Bulutta çalışan iş parçacıkları proje hafızasını kullanır ve bilgisayarınızı kapattıktan sonra da sürer.
+
+Yeni yapı Pro ve Max'te Eylül 2026'dan beri var. Team ve Enterprise'ta 30 Kasım 2026'dan beri beta: kuruluşun owner'ı Organization settings > Projects bölümünden açar, üyeler kenar çubuğundan New project der. Yeni projeler diğer üyelerle paylaşılmaz. Eski projeyi yeni yapıya yükseltmek isteğe bağlıdır ve yalnız projeyi oluşturan yapabilir; yükseltince asıl proje arşivlenir, yeni projede yapılan iş geri taşınmaz. Yeni projeler tek sohbetten daha hızlı plan limiti tüketir. HIPAA uyumlu yapılandırma, sıfır veri saklama ya da müşteri yönetimli anahtar kullanan kuruluşlar şimdilik yeni yapıyı kullanamaz. Ayrıntı: [Yeni Projects, Team ve Enterprise'ta beta oldu](/haberler/2026-11-30-projects-team-enterprise-beta/).
+
+Pro, Max ve Ultra'da sohbetleri var olan bir projeye taşımak da mümkün (beta).
 
 ## Bir Project Nelerden Oluşur?
 
@@ -142,7 +151,7 @@ Sonuç: Her içerik taslağı marka standartlarına uygun gelir ve genel pazarla
 | Free | 5 projeye kadar; standart bilgi tabanı boyutu |
 | Pro / Max / Ultra | Proje sayısı için yayımlanmış üst sınır yok; bilgi tabanı bağlam sınırına yaklaşınca Claude RAG moduna geçer ve kapasiteyi 10 kata kadar artırır |
 | Team | Pro / Max / Ultra'daki RAG ve izin kontrollü paylaşılan projeler |
-| Enterprise | Team özellikleri + kurum çapında görünürlük, SSO, yönetici kontrolleri; 6 Kasım 2026'dan beri projelere etiket verip harcamayı proje bazında izleme (beta) |
+| Enterprise | Team özellikleri + kurum çapında görünürlük, SSO, yönetici kontrolleri; projelere etiket verip harcamayı proje bazında izleme (proje etiketleri 18 Aralık 2026'dan beri genel kullanımda) |
 
 Yeni kullanıcılara ilk ay Max (eski adı Max 5x) öneriyoruz, zorunlu değil. Pro ile başlayıp gerektiğinde yükseltebilirsiniz; ikinci aydan itibaren kullanım ritmine göre Pro'ya da inebilirsiniz, Projects Pro'da tam çalışır.
 

@@ -7,7 +7,7 @@ tags:
   - scheduled-tasks
   - otomasyon
   - cowork
-lastUpdated: "2026-11-26"
+lastUpdated: "2026-12-19"
 ---
 
 Cowork, belirli aralıklarla otomatik çalışan görevler kurmanıza izin verir. Bir kere kurarsınız, sonra dokunmanız gerekmez.
@@ -67,7 +67,7 @@ Zamanlanmış görevler mobil ve web Cowork betasında da var (Pro, Max, Ultra, 
 - Rapor bulut görevinde ya da bağlı Drive klasöründe hazır olur
 - Telefonunuzdan görevin bittiğini görüp özete bakarsınız
 
-Masaya oturduğunuzda rapor hazırdır. Eski Dispatch'i kullanan hesaplarda görev çıktıları Dispatch konuşmasına da düşer; Dispatch yeni kullanıcılara kapalıdır.
+Masaya oturduğunuzda rapor hazırdır.
 
 ## Neden Önemli?
 
@@ -127,7 +127,7 @@ Skill her hafta biraz daha iyileşir. Veri toplamayı otomasyon üstlenir, siz y
 ## İlgili Sayfalar
 
 - [Cowork Modu](/wiki/araclar/cowork-modu/): Scheduled Tasks'in yaşadığı yer
-- [Claude Mobil](/wiki/araclar/claude-mobil/): Zamanlanmış çıktıları telefonda almak, mobil Cowork ve Dispatch
+- [Claude Mobil](/wiki/araclar/claude-mobil/): Zamanlanmış çıktıları telefonda almak, mobil Cowork
 - [Claude Desktop](/wiki/araclar/claude-desktop/): Görevlerin çalıştığı ortam
 - [Claude'un Sınırları](/wiki/temeller/sinirlamalar/): Claude'un genel sınırları
 - [Cowork ve sohbet tek Claude oldu](/haberler/2026-09-16-cowork-ve-sohbet-tek-claude-oldu/): Cowork'ün sohbetle birleşmesi ve web ile mobilde yayılımı

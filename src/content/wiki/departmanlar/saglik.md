@@ -7,7 +7,7 @@ tags:
   - saglik
   - kvkk
   - hassas
-lastUpdated: "2026-11-26"
+lastUpdated: "2026-12-19"
 ---
 
 Sağlık sektörü Türkiye'de özel bir yasal rejime tabidir: KVKK kapsamında özel nitelikli kişisel veri, mesleki gizlilik ve Sağlık Bakanlığı yönetmelikleri. Claude sağlıkta kullanılabilir ama dikkat ister. Aşağıda hangi alanlarda güvenle kullanılabileceği, neyin kesinlikle yapılmaması gerektiği ve kurumsal politika çerçevesi var.
@@ -49,7 +49,7 @@ Genel kural: Claude klinik karar vermez; idari ve eğitsel işlerde yardımcı o
 
 ### Hekim Notu Ön Taslak
 
-Hekim hasta görüşmesinden çıkar. Notlarını sözle dikte eder (cihazın kendi dikte özelliğiyle; Claude'un [Voice Mode](/wiki/araclar/voice-mode/) özelliğinde Türkçe desteği doğrulanmadı) veya kısa yazılı not bırakır. Claude bunu yapılandırılmış hekim notuna çevirir:
+Hekim hasta görüşmesinden çıkar. Notlarını sözle dikte eder (cihazın kendi dikte özelliğiyle ya da Claude'un [Voice Mode](/wiki/araclar/voice-mode/) özelliğiyle; Türkçe listede, İngilizce dışı diller beta) veya kısa yazılı not bırakır. Claude bunu yapılandırılmış hekim notuna çevirir:
 
 - Şikayet
 - Anamnez

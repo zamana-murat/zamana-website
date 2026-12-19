@@ -7,7 +7,7 @@ tags:
   - pazarlama
   - iletisim
   - icerik-uretimi
-lastUpdated: "2026-11-26"
+lastUpdated: "2026-12-19"
 ---
 
 Pazarlama ekibi Claude'u doğru kurduğunda içerik üretimi hızlanır ve ton tutarlı kalır.
@@ -102,7 +102,7 @@ Ana mesaj üzerinde gerçekten farklı açılardan 2-3 varyant: her biri farklı
 - `docx`, `pdf`, `pptx`: içerik belgeleri (PowerPoint içinde çalışan Claude eklentisi genel kullanımda, bkz. [Office, Google ve Chrome Eklentileri](/wiki/araclar/office-ve-chrome/))
 - `canvas-design`: görsel tasarım (poster, banner, sosyal post)
 - [Claude Design ve Slides](/wiki/yetenekler/claude-design/): konuşma içinden sosyal medya görseli, afiş ve sunum; 8 Ekim 2026'dan beri beta değil, Free dahil tüm planlarda
-- **Claude Motion** (beta, yalnız Team ve Enterprise): rapordan ya da veriden kısa animasyonlu anlatım, MP4 olarak indirilir; video üretim modeli değil, kodla animasyondur
+- **Claude Motion** (yalnız Team ve Enterprise): rapordan ya da veriden kısa animasyonlu anlatım, MP4 olarak indirilir; video üretim modeli değil, kodla animasyondur
 - Artifacts: basit landing page taslağı (bkz: [Artifacts](/wiki/yetenekler/artifacts/))
 - `marketing:content-creation`: çok formatlı içerik üretimi
 - `marketing:campaign-plan`: tam kampanya brief'i
@@ -151,6 +151,6 @@ Pazarlama ekibiniz için ortak ses ve prompt düzeni kurmak istiyorsanız [ekibi
 
 - [CLAUDE.md Nedir?](/wiki/claude-md/nedir/): Marka sesi buradadır
 - [Skills](/wiki/yetenekler/skills/): Marketing plugin skill'leri
-- [Artifacts](/wiki/yetenekler/artifacts/): İçerik panoları; bağlı veri kaynağından canlı pano için [Claude Dashboards](/wiki/yetenekler/claude-design/#claude-dashboards-ve-claude-motion-beta) (beta, ücretli planlar)
+- [Artifacts](/wiki/yetenekler/artifacts/): İçerik panoları; bağlı veri kaynağından canlı pano için [Claude Dashboards](/wiki/yetenekler/claude-design/#claude-dashboards-ve-claude-motion) (beta, ücretli planlar)
 - [MCP Bağlantı Listesi](/wiki/mcp/baglanti-listesi/): Canva, Figma, Slack connector'ları
 

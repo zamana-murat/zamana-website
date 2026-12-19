@@ -7,7 +7,7 @@ tags:
   - finans
   - muhasebe
   - raporlama
-lastUpdated: "2026-11-26"
+lastUpdated: "2026-12-19"
 ---
 
 Finans ekibi Claude'u doğru konumlandırdığında her ay saatlerce zaman kazanır. Ama önce bir çerçeve gerekiyor:
@@ -123,7 +123,7 @@ USD veya EUR alacağı ya da borcu yüksek şirketlerde Claude FX risk bölümü
 1. **Google Workspace / Microsoft 365** (özellikle Sheets / Excel)
 2. **Outlook / Gmail**: paydaş iletişimi
 3. (opsiyonel) **DocuSign**: resmi dokümanların imzası
-4. (opsiyonel) **Claude Dashboards** (beta, ücretli planlar; Enterprise'ta yönetici açar): Snowflake, BigQuery gibi bağlı bir veri kaynağından sade bir soruyla canlı pano (ör. bölge bazında ciro ve tahsilat gecikmesi). Onaylı raporlama sisteminizin yerine geçmez; yönetime giden rakamı kaynağında doğrulayın ([Claude Dashboards](/wiki/yetenekler/claude-design/#claude-dashboards-ve-claude-motion-beta)).
+4. (opsiyonel) **Claude Dashboards** (beta, ücretli planlar; Enterprise'ta yönetici açar): Snowflake, BigQuery gibi bağlı bir veri kaynağından sade bir soruyla canlı pano (ör. bölge bazında ciro ve tahsilat gecikmesi). Onaylı raporlama sisteminizin yerine geçmez; yönetime giden rakamı kaynağında doğrulayın ([Claude Dashboards](/wiki/yetenekler/claude-design/#claude-dashboards-ve-claude-motion)).
 
 **Muhasebe programı (Logo, Mikro, Paraşüt):** Bu programlar için Claude'un resmi bir connector'ı yok. Pratik yol: mizanı, cari ekstreyi ya da fatura listesini programdan Excel/CSV olarak dışa aktarıp Claude'a yüklemek; ayrıntı ve riskler [Türk İş Araçlarıyla Claude](/wiki/temeller/turk-is-araclari/) sayfasında.
 

@@ -15,7 +15,7 @@ related:
   - { label: "Effort Kontrolü (wiki)", href: "/wiki/yetenekler/effort-control/" }
   - { label: "Gizlilik ve KVKK (wiki)", href: "/wiki/temeller/gizlilik-kvkk/" }
 order: 60
-lastUpdated: "2026-11-26"
+lastUpdated: "2026-12-19"
 ---
 
 ## Nedir?
@@ -86,6 +86,10 @@ Free dahil herkes claude.ai'de (web, iOS, Android) Sonnet ile sohbet edebilir; F
 Haiku 5.5, ailenin **en hızlı ve en hafif** modelidir (7 Ekim 2026'da çıktı; önceki Haiku 4.5 hâlâ kullanılabiliyor). Bağlam penceresi 1M, çıktı sınırı 128K. Anthropic'in claude.ai effort ayarı sayfası Haiku 5.5'i de listeliyor. Hız kritik olan, hacmin yüksek olduğu işlerde öne çıkar: canlı müşteri sohbetleri, çok sayıda kaydı tek tek sınıflandırma, alt ajanlar. Free planda da kullanılabilir.
 
 **Ne zaman:** Basit bir soru, kısa çeviri ya da hızlı bir özet için yeter. Derin analiz, uzun belge ya da hata kaldırmayan bir iş için Sonnet ya da Opus tercih edin. Not: Haiku 5.5 API'de en erken 7 Ekim 2027'de emekliye ayrılabilir.
+
+## Eski sürümler ve emeklilik
+
+Sonnet 4.6, bireysel planlarda claude.ai, Cowork ve Claude Code'dan kalktı; Team, Enterprise ve API'de duruyor. Sonnet 4.5 API'de emekli oldu. Opus 4.5 kullanımdan kaldırıldı ve API emekliliği 22 Ocak 2027'de. Opus 4.8'in hızlı modu kalktı; hızlı mod artık Opus 5.5 ve Fable 5.2'de, abonelikte yalnız usage credits ile. API'de eski bir model kimliği kullanan bir ekibiniz varsa bu tarihlere göre geçişi planlayın.
 
 ## Hangi planda, nelere dikkat?
 

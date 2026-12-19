@@ -7,7 +7,7 @@ tags:
   - connector
   - entegrasyon
   - liste
-lastUpdated: "2026-11-26"
+lastUpdated: "2026-12-19"
 ---
 
 Kasım 2026 itibarıyla Claude'un resmî dizininde 1.000'den fazla bağlayıcı ([connector](/wiki/sozluk/#connector)) bulunur (8 Kasım 2026 sayımı: 1.094 connector ve 529 plugin). Connector, bir [MCP](/wiki/sozluk/#mcp) sunucusudur ([MCP Nedir?](/wiki/mcp/nedir/)). Sayfada hepsi değil, iş dünyasında en yaygın olanlar kategoriye göre listeleniyor; her kategoride hangi rolün o connector'a ihtiyaç duyduğu da yazıyor.
@@ -79,7 +79,7 @@ Kasım 2026 itibarıyla Claude'un resmî dizininde 1.000'den fazla bağlayıcı 
 
 | Connector | Claude Ne Yapabilir |
 |---|---|
-| **QuickBooks** | Intuit'in kendi connector'ı, resmi dizinde. Muhasebe verisine erişir |
+| **QuickBooks** | Intuit'in plugin'i (8 Aralık'ta genel kullanıma açıldı); eski connector Ocak 2027'de durur. Muhasebe verisine erişir |
 | **Xero** | Xero'nun kendi connector'ı, resmi dizinde, salt okunur |
 
 **Türkiye'de yaygın muhasebe yazılımları:** Logo, Mikro ve Netsis için resmi dizinde connector yok; Ekim 2026 taramamızda yazılım sağlayıcılarının yayımladığı resmi bir MCP sunucusu da bulamadık. Paraşüt için yalnızca resmi olmayan, topluluk yapımı bir sunucu var; onu iş verisi için önermiyoruz ([MCP Güvenliği](/wiki/mcp/guvenlik/)). Bu araçlarla Claude'u nasıl kullanacağınız [Türk İş Araçlarıyla Claude](/wiki/temeller/turk-is-araclari/) sayfasında. Kendi sisteminizi bağlamayı düşünüyorsanız [Şirket Sistemini Claude'a Bağlamak](/wiki/mcp/sirket-sistemini-baglamak/) sayfasına bakın.
@@ -140,7 +140,7 @@ Anthropic'in sektörel plugin paketleri de var. Plugin kurunca içindeki [skill]
 
 | Plugin | İçerdiği |
 |---|---|
-| **Sales** | call-prep, account-research, draft-outreach + CRM connector. Salesforce için ayrıca [Salesforce in Claude](/haberler/2026-09-15-salesforce-claude-icinde/) eklentisi (beta, 37 satış skill'i) |
+| **Sales** | call-prep, account-research, draft-outreach + CRM connector. Salesforce için ayrıca [Salesforce in Claude](/haberler/2026-09-15-salesforce-claude-icinde/) eklentisi (genel kullanımda, 37 satış skill'i) |
 | **Marketing** | content-creation, campaign-plan |
 | **Operations** | process-doc, runbook |
 | **Legal** | review-contract, triage-nda |
@@ -155,7 +155,7 @@ Dizinde olmayan bir sistemi (iç CRM, müşteri portalı, özel veritabanı, yer
 
 İkisi de bir MCP sunucusunun hazır olmasını gerektirir. Bunu BT ekibiniz, yazılım sağlayıcınız ya da bir entegrasyon ortağı kurar; iş kullanıcısının kendi başına yapacağı bir iş değildir. Nereden başlanacağı, kimden ne isteneceği ve pilotun nasıl kurulacağı [Şirket Sistemini Claude'a Bağlamak](/wiki/mcp/sirket-sistemini-baglamak/) sayfasında.
 
-Alternatif: [Computer Use](/wiki/yetenekler/computer-use/) ile API olmayan sistemleri Claude'un ekrandan kontrol etmesini denemek (beta, yalnızca Pro, Max ve Ultra, masaüstü uygulamasında; Team ve Enterprise'ta yok).
+Alternatif: [Computer Use](/wiki/yetenekler/computer-use/) ile API olmayan sistemleri Claude'un ekrandan kontrol etmesini denemek (beta; Pro, Max ve Ultra'da masaüstü uygulamasında, Team ve Enterprise'ta yalnız Claude Code içinde).
 
 ## Kurulum İpuçları
 

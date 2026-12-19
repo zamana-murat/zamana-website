@@ -8,7 +8,7 @@ tags:
   - teams
   - claude-tag
   - entegrasyon
-lastUpdated: "2026-11-26"
+lastUpdated: "2026-12-19"
 ---
 
 Kurumsal ekiplerin yazışmaları çoğunlukla Slack ya da Microsoft Teams'te geçer. Claude'u bu platformlara bağlarsanız geçmiş mesajları okuyabilir, kanalları özetleyebilir ve akışın içinde çalışabilir. Türk kurumlarında Teams yaygın olduğu için önce onun durumuna bakıyoruz. Claude Tag'in ürün tanıtımı ve plan kapsamı için [@Claude: Slack'te Claude](/claude/tag/), Microsoft tarafı için [Claude for Microsoft 365](/claude/microsoft-365/) sayfasına bakın.
@@ -35,7 +35,7 @@ Tipik kullanım:
 
 ### Model 2: Slack'in İçine Claude Eklemek (Claude Tag)
 
-Slack'te Claude'u kanala getiren yol Claude Tag'dir (23 Haziran 2026'dan beri; haber metnine göre şu an beta). Kanalda `@Claude bana ...` diye etiketlersiniz, cevap kanalın içinde gelir. Claude Tag yalnızca Team ve Enterprise planlarında vardır; Free, Pro, Max ve Ultra'da yoktur.
+Slack'te Claude'u kanala getiren yol Claude Tag'dir (23 Haziran 2026'dan beri; 8 Aralık 2026'da genel kullanıma açıldı). Kanalda `@Claude bana ...` diye etiketlersiniz, cevap kanalın içinde gelir. Claude Tag yalnızca Team ve Enterprise planlarında vardır; Free, Pro, Max ve Ultra'da yoktur.
 
 Tipik kullanım:
 
@@ -72,7 +72,7 @@ Kurumsal Slack/Teams'te OAuth onayını workspace yöneticisi verir, çalışan 
 
 ## Kurulum: Slack'te Claude Tag
 
-Claude Tag'i workspace yöneticisi etkinleştirir. Ürün hâlâ beta ve değiştiği için güncel menü adımlarına Anthropic'in yardım merkezinden ve yönetim ekranından bakın. Genel akış:
+Claude Tag'i workspace yöneticisi etkinleştirir. Menü adları değişebildiği için güncel adımlara Anthropic'in yardım merkezinden ve yönetim ekranından bakın. Genel akış:
 
 1. Planınızın Team veya Enterprise olduğunu doğrulayın
 2. Workspace yöneticisi Claude'u Slack workspace'ine ekler ve izinleri verir

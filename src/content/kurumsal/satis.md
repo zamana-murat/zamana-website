@@ -7,7 +7,7 @@ lead: "Satış temsilcisi haftada saatlerce hazırlık yapar: araştırma, not t
 heroImage: "/images/kurumsal/satis/hero.webp"
 heroAnimation: "satis"
 heroAlt: "Kurgusal bir endüstriyel tedarikçinin satış temsilcisi görüşme hazırlığı komutunu yazıyor; Claude CRM kaydını, son e-postaları ve şirket haberlerini tarıyor, açık fırsat, son 90 gün, risk ve konuşma noktalarını içeren görüşme özetini hazırlıyor ve onayla CRM'e not ekliyor."
-availability: "Satış skill'leri ve Salesforce eklentisi (beta) tüm ücretli planlarda. Slack'te @Claude Team ve Enterprise'da; denetim kayıtları ve Compliance API yalnız Enterprise'da"
+availability: "Salesforce eklentisi Team ve Enterprise'ta genel kullanımda. Slack'te @Claude Team ve Enterprise'da; denetim kayıtları ve Compliance API yalnız Enterprise'da"
 sourceUrl: "https://claude.com/solutions/sales"
 sourceTitle: "Claude for Sales | Claude by Anthropic"
 related:
@@ -18,14 +18,14 @@ related:
   - { label: "Microsoft 365 eklentileri", href: "/claude/microsoft-365/" }
   - { label: "Kurumsal program", href: "/programlar/kurumsal/" }
 order: 90
-lastUpdated: "2026-11-26"
+lastUpdated: "2026-12-19"
 ---
 
 ## Nedir?
 
 Anthropic'in satış sayfasının özeti tek cümle: daha çok satış hattı, daha az hazırlık işi. Temsilci haftada saatlerce sürdüğü hesap araştırmasını, görüşme hazırlığını ve CRM girişini Claude'a devreder; yönetici ise kaynakları gösterilmiş, savunulabilir bir satış tahmini alır.
 
-Claude bu işi bağlı araçlarınızla yapar. Kaynak sayfa CRM, görüşme kaydı, potansiyel müşteri verisi ve e-imza alanlarında bir dizi entegrasyon sayıyor; en yaygın örnekler Salesforce ve HubSpot. Eylül 2026'da beta olarak çıkan **Salesforce in Claude** eklentisi, yenileme hazırlığından görüşme sonrası takibe kadar 37 hazır satış skill'i getiriyor ve tüm ücretli planlarda sunuluyor; Claude'un Salesforce'taki işlemleri temsilcinin kendi yetkileriyle kaydediliyor. Kaynak sayfadaki müşteri görüşlerinden birinde, bir hukuk teknolojisi şirketinin finans direktörü bu eklentiyle görüşme özetlerinin "saatler yerine saniyeler içinde" hazırlandığını söylüyor.
+Claude bu işi bağlı araçlarınızla yapar. Kaynak sayfa CRM, görüşme kaydı, potansiyel müşteri verisi ve e-imza alanlarında bir dizi entegrasyon sayıyor; en yaygın örnekler Salesforce ve HubSpot. **Salesforce in Claude** eklentisi, yenileme hazırlığından görüşme sonrası takibe kadar hazır satış skill'leri getiriyor; Marketing, Revenue Cloud ve B2B Commerce için de skill'ler var. Team ve Enterprise planlarında genel kullanımda; Claude'un Salesforce'taki işlemleri temsilcinin kendi yetkileriyle kaydediliyor. Kaynak sayfadaki müşteri görüşlerinden birinde, bir hukuk teknolojisi şirketinin finans direktörü bu eklentiyle görüşme özetlerinin "saatler yerine saniyeler içinde" hazırlandığını söylüyor.
 
 ## Satış ekibi Claude'a neleri devreder?
 

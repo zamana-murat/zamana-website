@@ -102,6 +102,7 @@
   color: var(--c-navy);
   padding: 0.1em 0.35em;
   border-radius: 4px;
+  overflow-wrap: anywhere;
 }
 .wiki-prose pre {
   background: #f7f6f1;
@@ -138,6 +139,14 @@
   color: var(--c-navy);
 }
 .wiki-prose tr:nth-child(even) td { background: rgba(15, 40, 85, 0.02); }
+/* body clips horizontal overflow, so wide tables must scroll inside themselves on phones. */
+@media (max-width: 720px) {
+  .wiki-prose table {
+    display: block;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+}
 
 .wiki-prose hr {
   border: 0;

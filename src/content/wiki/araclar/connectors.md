@@ -6,12 +6,14 @@ tags:
   - araclar
   - connectors
   - entegrasyon
-lastUpdated: "2026-11-26"
+lastUpdated: "2026-12-19"
 ---
 
 Connector'lar, Claude'u Gmail, Google Drive, Calendar, Notion, GitHub gibi iş sistemlerinize tek tıkla bağlayan resmi entegrasyonlardır. Bu sistemleri zaten kullanıyorsanız, Claude'un onlarla çalışması için kod yazmanız ya da ayrı bir kurulum yapmanız gerekmez.
 
 Ürün tanıtımı, kimler için olduğu ve plan kapsamı için [Claude Connectors](/claude/connectors/) sayfasına bakın.
+
+Birden çok Google hesabını (örneğin iş ve kişisel) aynı Claude hesabına bağlamak mümkün (beta; Free, Pro ve Max). İş verisini kişisel hesapla karıştırmamaya dikkat edin.
 
 ## Connector Nedir?
 

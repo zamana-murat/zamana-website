@@ -8,7 +8,7 @@ tags:
   - vision
   - ocr
   - gorsel-analiz
-lastUpdated: "2026-11-26"
+lastUpdated: "2026-12-19"
 ---
 
 Claude görselleri **görür ve üzerinde akıl yürütür**. OCR (metin tanıma) gibi yalnız yazıyı okumakla kalmaz, bağlamı, ilişkileri ve anlamı da görsellerden çıkarır.
@@ -58,7 +58,7 @@ Claude görselleri **görür ve üzerinde akıl yürütür**. OCR (metin tanıma
 | Mesaj başına görsel (claude.ai) | en çok 20 |
 | Görsel başına boyut (claude.ai ve API) | en çok 10 MB |
 | API istek başına görsel | en çok 600 (200K bağlamlı modellerde, örn. legacy Haiku 4.5, 100) |
-| Çözünürlük, Claude 4.7 ve sonrası (güncel Fable 5.1, Opus 5.5, Sonnet 5.5 dahil) | uzun kenar 2.576 piksel; daha büyük görseller küçültülür |
+| Çözünürlük, Claude 4.7 ve sonrası (güncel Fable 5.2, Opus 5.5, Sonnet 5.5 dahil) | uzun kenar 2.576 piksel; daha büyük görseller küçültülür |
 | Yükleme boyutu (claude.ai) | en çok 8000x8000 piksel |
 | Çözünürlük, Haiku 4.5 (legacy) | uzun kenar 1.568 piksel |
 | API'de en büyük boyut | 8000x8000 piksel (bir istekte 20'den fazla görsel varsa sınır daha sıkıdır) |

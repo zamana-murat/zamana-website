@@ -6,7 +6,7 @@ tags:
   - yetenekler
   - arastirma
   - research
-lastUpdated: "2026-11-26"
+lastUpdated: "2026-12-19"
 ---
 
 **Bazı sorular tek bir web aramasıyla cevaplanmaz.** "Türkiye'de organik gıda pazarının 5 yıllık görünümü", "rakip 5 firma için detaylı kıyaslama", "yeni mevzuatın sektör etkisi" gibi sorular saatler süren araştırma ister. Claude'un **Research** (derin araştırma) özelliği bu tür sorular için var.
@@ -76,10 +76,10 @@ Stratejik planlama girdisi.
 Sohbet kutusundaki **"+" menüsünden "Research"** seçilir. Altta mavi bir gösterge belirir; tekrar tıklarsanız kapanır.
 
 - **Planlar:** Free'de yok. Pro, Max, Ultra, Team ve Enterprise'ta web, Claude Desktop ve mobilde çalışır.
-- **Web arama açık olmalı.** Kapalıysa Research kullanılamaz; Team ve Enterprise'ta web aramayı önce owner kuruluş için açar ([Web Arama](/wiki/araclar/web-arama/)).
+- **Web arama açık olmalı.** Kapalıysa Research kullanılamaz; Enterprise'ta yeni kuruluşlarda web araması varsayılan açıktır (mevcut kuruluşlarda 15 Ocak 2027'de açılır; yönetici Organization settings > Capabilities'te "Keep disabled" seçerek kapalı tutabilir) ([Web Arama](/wiki/araclar/web-arama/)).
 - Claude birbirini izleyen çok sayıda arama yapar. **Gmail, Google Calendar veya Google Docs bağlıysa** onları da tarayabilir; bağlantıyı açmadan önce hangi hesabın bağlı olduğuna bakın ([Gizlilik ve KVKK](/wiki/temeller/gizlilik-kvkk/)).
 - Yanıt genelde dakikalar içinde, kaynak atıflarıyla gelir; atıflar doğrulamayı kolaylaştırır.
-- Team ve Enterprise'ta Research için ayrı bir yönetici anahtarı olup olmadığı belgelenmemiştir. Düğmeyi göremiyorsanız önce yöneticinize sorun.
+- Düğmeyi göremiyorsanız önce yöneticinize sorun.
 
 ### 2. Açıkça isteme
 
@@ -91,7 +91,7 @@ Bu, Research düğmesinin yaptığı kadar çok arama yapmayı garanti etmez ama
 
 ### 3. Uzun görevler ve telefon
 
-Çok uzun süren işleri [Cowork](/wiki/araclar/cowork-modu/) içinde yürütebilirsiniz. Araştırma görevini telefondan da verebilirsiniz: Cowork'te telefondan görev Pro, Max, Ultra ve Team'de otomatik açıktır, görev bulutta sürer (eski Dispatch yeni kullanıcılara kapalıdır, ona güvenmeyin); ayrıntı için [Claude Mobil](/wiki/araclar/claude-mobil/#telefondan-görev-mobil-cowork-ve-dispatch) sayfasına bakın.
+Çok uzun süren işleri [Cowork](/wiki/araclar/cowork-modu/) içinde yürütebilirsiniz. Araştırma görevini telefondan da verebilirsiniz: Cowork'te telefondan görev Pro, Max, Ultra ve Team'de otomatik açıktır, görev bulutta sürer; ayrıntı için [Claude Mobil](/wiki/araclar/claude-mobil/#telefondan-görev-mobil-cowork) sayfasına bakın.
 
 ### 4. Project Knowledge ile birleşik
 
@@ -231,7 +231,7 @@ Bu durumlar için **AI başlangıç noktası** + **insan derinleştirme** birle�
 ## İlgili Sayfalar
 
 - [Web Arama](/wiki/araclar/web-arama/): Hızlı arama tarafı
-- [Claude Mobil](/wiki/araclar/claude-mobil/#telefondan-görev-mobil-cowork-ve-dispatch): Telefondan görev (Cowork; eski Dispatch yeni kullanıcıya kapalı)
+- [Claude Mobil](/wiki/araclar/claude-mobil/#telefondan-görev-mobil-cowork): Telefondan görev (mobil Cowork)
 - [Kullanım Limitleri](/wiki/temeller/kullanim-limitleri/): Research'ün limite etkisi
 - [Cowork Modu](/wiki/araclar/cowork-modu/): Research + Skills + Connectors birleşimi
 - [Türk İş Araçları](/wiki/temeller/turk-is-araclari/): Türkiye'deki sistemlerle çalışma sınırları

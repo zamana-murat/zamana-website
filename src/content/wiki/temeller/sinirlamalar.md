@@ -7,7 +7,7 @@ tags:
   - sinirlamalar
   - hallucination
   - hata-yonetimi
-lastUpdated: "2026-11-26"
+lastUpdated: "2026-12-19"
 ---
 
 **Claude güçlüdür ama yanılabilir.** İş kullanıcısı için en önemli bilgilerden biri, nerede ona güvenmemeniz gerektiğidir.
@@ -57,7 +57,7 @@ Bundan sonraki olayları, haberleri, yasaları ve fiyatları Claude kendiliğind
 
 **Çözüm:**
 
-- Güncel bilgi için **web aramasının** açık olduğundan emin olun: Claude bu şekilde internetten arar ([Web Arama](/wiki/araclar/web-arama/)).
+- Güncel bilgi için **web aramasının** açık olduğundan emin olun (genelde açık gelir; Enterprise'ta yönetici kapatabilir): Claude bu şekilde internetten arar ([Web Arama](/wiki/araclar/web-arama/)).
 - Ya da ilgili bilgiyi (haber yazısı, rapor) **kendiniz yapıştırın**, Claude buradan çalışır.
 - **"Bu yıl..." diye başlayan sorularda** Claude'un hangi yılı bildiğini kontrol edin.
 
@@ -100,7 +100,7 @@ Claude'un kendisi internete, veritabanlarınıza veya şirket sistemlerinize **b
 
 ### 7. Dosya Boyutu Sınırları
 
-Güncel modellerde (Fable 5.1, Opus 5.5, Sonnet 5.5) bağlam penceresi tüm ücretli planlarda 1M tokendir; yüzlerce sayfalık tek bir rapor rahatça sığar. Haiku 5.5'te de 1M, legacy Haiku 4.5'te 200K'dır. Yine de binlerce sayfalık belge setleri veya gigabyte'lık veri setleri sığmayabilir.
+Güncel modellerde (Fable 5.2, Opus 5.5, Sonnet 5.5) bağlam penceresi tüm ücretli planlarda 1M tokendir; yüzlerce sayfalık tek bir rapor rahatça sığar. Haiku 5.5'te de 1M, legacy Haiku 4.5'te 200K'dır. Yine de binlerce sayfalık belge setleri veya gigabyte'lık veri setleri sığmayabilir.
 
 **Çözüm:**
 
@@ -169,15 +169,16 @@ Anthropic bu konuda koruma katmanları kurduğunu ve ölçtüğünü söylüyor.
 - Connector ve eklentileri yalnız ihtiyacınız olanlarla sınırlayın, şirkette bu onayı politikaya bağlayın ([Şirket İçi Politika](/wiki/temeller/sirket-ici-politika/)).
 - Tarayıcı tarafı ayrıntısı: [Claude for Chrome](/claude/chrome/), [Office, Google ve Chrome](/wiki/araclar/office-ve-chrome/), [MCP Güvenliği](/wiki/mcp/guvenlik/).
 
-### 11. Sesli Modda Türkçe Desteği Doğrulanmadı
+### 11. Sesli Mod ve Dikte: Türkçe Var, İngilizce Dışı Diller Beta
 
-Voice mode (beta) tüm planlarda var, ama Anthropic'in yardım sayfası artık desteklenen dilleri listelemiyor ve İngilizce dışındaki dilleri beta sayıyor; eski listede Türkçe yoktu. Türkçe sesli kullanımı kendi hesabınızda deneyin, iş akışını ona dayandırmayın. Yazılı Türkçe güçlüdür; konuşarak kullanım için telefonun klavye dikte özelliğiyle metin üretip Claude'a göndermek sağlam yoldur. Ayrıntı: [Voice Mode](/wiki/araclar/voice-mode/).
+Sesli mod tüm planlarda var ve Türkçe, desteklenen 50 dilin arasında; dikte ise 60 dil destekliyor, Türkçe onda da var. İngilizce dışındaki diller beta aşamasında. Hiçbirinde Türkçe kalitesini ölçmedik, bu yüzden iş akışını buna bağlamadan önce kendi hesabınızda, kendi sesinizle ve sektör terimlerinizle deneyin. Telefonda canlı sesli çeviri de var (iPhone ve Android, Pro, Max ve Ultra, beta). Konuşarak kullanım yetmezse telefonun klavye dikte özelliğiyle metin üretip Claude'a göndermek de sağlam bir yoldur. Ayrıntı: [Voice Mode](/wiki/araclar/voice-mode/).
 
 ## Claude'un Reddedeceği Şeyler
 
 Claude, Anthropic'in güvenlik politikaları kapsamında bazı talepleri açıkça reddeder. Bunlar:
 
 - Kitlesel zarar potansiyeli olan içerik (silah tasarımı, zararlı yazılım vb.)
+- Yapay zeka modellerinin ön eğitimine yönelik araştırma (veri, tokenizer, mimari, optimizer, ölçekleme). Anthropic bunu 18 Aralık 2026'da duyurdu: sonraki Opus modelinden başlayarak bu tür istekler engellenecek, Anthropic uygulamalarında önceki modele düşecek
 - Küçüklerle ilgili cinsel içerik
 - Açıkça yasa dışı faaliyetlerin kolaylaştırılması
 - Gerçek kişileri zararlı biçimde taklit eden içerik

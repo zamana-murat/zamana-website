@@ -7,7 +7,7 @@ tags:
   - iterasyon
   - test
   - geliştirme
-lastUpdated: "2026-11-26"
+lastUpdated: "2026-12-19"
 ---
 
 Promptu ilk seferinde mükemmel yazmak nadirdir. İyi prompt iterasyonla olur: yazarsınız, test edersiniz, sorunu görürsünüz, düzeltirsiniz, tekrar test edersiniz.
@@ -234,7 +234,7 @@ sahip: Pazarlama Müdürü
 
 Claude eksik bilgiyi tahmin etmek yerine sorar; ilk çıktı hedefe yaklaşır. Soru sayısını sınırlamak önemli, yoksa uzun bir anket çıkar. Genellikle kayıt (resmî mi samimi mi), hedef okur ve çıktı biçimi sorulur; bu cevapları sonra şablonun içine yerleştirin ki bir daha sorması gerekmesin.
 
-> **Geliştiriciler için:** Anthropic'in Console'unda (geliştirici paneli) "prompt improver" ve "prompt generator" adlı araçlar bulunur; improver 2024'te çıktı ve verilen promptu yeniden yazarak akıl yürütme adımı ve düzenli örnek biçimi ekler. Bunlar API kullanan ekipler içindir; dokümandaki özel sayfaları bugün genel prompt rehberine yönleniyor ve araçların güncel arayüzdeki yeri doğrulanmadı. İş kullanıcısı için yukarıdaki sohbet yöntemi yeterlidir.
+> **Geliştiriciler için:** Anthropic'in Console'unda (geliştirici paneli) "prompt improver" ve "prompt generator" adlı araçlar bulunur; improver 2024'te çıktı ve verilen promptu yeniden yazarak akıl yürütme adımı ve düzenli örnek biçimi ekler. Bunlar API kullanan ekipler içindir; dokümandaki özel sayfaları bugün genel prompt rehberine yönleniyor ve araçların güncel arayüzdeki yeri değişmiş olabilir. İş kullanıcısı için yukarıdaki sohbet yöntemi yeterlidir.
 
 ## A/B Testi: Ciddi Karar İçin
 

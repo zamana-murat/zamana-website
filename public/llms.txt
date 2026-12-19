@@ -30,7 +30,7 @@ Zamana, API veya yazılım geliştirme değil, iş odaklı Claude kullanımını
 - [Claude Çöktü mü?](https://zamana.com.tr/claude-coktu-mu/): Canlı kontrol ve sorun giderme rehberi
 
 ## Claude (ürün tanıtımları)
-- [Claude](https://zamana.com.tr/claude/): Claude ürün ailesinin Türkçe tanıtımı (Claude, Claude Code, @Claude, Claude Security, Claude Science, Artifacts, Design, Connectors, Plugins, Skills, Claude for Chrome, Claude for Microsoft 365, modeller, Claude'a geçiş), her sayfada plan bilgisi ve resmi kaynak bağlantısı
+- [Claude](https://zamana.com.tr/claude/): Claude ürün ailesinin Türkçe tanıtımı (Claude, Claude Code, Cowork, Google Workspace, @Claude, Claude Security, Claude Science, Artifacts, Design, Connectors, Plugins, Skills, Claude for Chrome, Claude for Microsoft 365, modeller, Claude'a geçiş), her sayfada plan bilgisi ve resmi kaynak bağlantısı
 
 ## Kurumsal (Claude Enterprise tanıtımları)
 - [Kurumsal](https://zamana.com.tr/kurumsal/): Claude Enterprise, kurumlar için Claude Code ve Claude Platform'un Türkçe tanıtımı; kullanım alanları (yapay zeka ajanları, kodlama, ticaret), departmanlar (müşteri desteği, siber güvenlik, hukuk, satış) ve Türkiye koşullarına uyarlanmış sektör sayfaları (finansal hizmetler, kamu, sağlık, yükseköğretim, öğretmenler, yaşam bilimleri, sivil toplum). Zamana Anthropic temsilcisi değildir, abonelik satmaz
@@ -41,12 +41,12 @@ Zamana, API veya yazılım geliştirme değil, iş odaklı Claude kullanımını
 - [Claude Planları ve Fiyatları](https://zamana.com.tr/wiki/temeller/planlar/): Free, Pro, Max, Ultra, Team ve Enterprise; TL karşılıkları ve hangi plan kime uygun
 - [Claude Modelleri](https://zamana.com.tr/wiki/temeller/modeller/): Fable, Opus, Sonnet, Haiku; hangi iş için hangi model
 - [Claude ve KVKK](https://zamana.com.tr/wiki/temeller/gizlilik-kvkk/): Veri gizliliği, eğitim verisi politikası, KVKK açısından dikkat edilecekler
-- [Araçlar](https://zamana.com.tr/wiki/araclar/): Cowork, Projects, dispatch, scheduled tasks, connectors, Office ve Chrome entegrasyonları
+- [Araçlar](https://zamana.com.tr/wiki/araclar/): Cowork, Projects, telefondan görev, scheduled tasks, connectors, Office ve Chrome entegrasyonları
 - [Prompting](https://zamana.com.tr/wiki/prompting/): Türkçe prompt teknikleri ve 4D çerçevesi
 - [CLAUDE.md](https://zamana.com.tr/wiki/claude-md/): Proje talimat dosyası rehberi
 - [Yetenekler](https://zamana.com.tr/wiki/yetenekler/): Skills, artifacts, Claude Design, computer use, vision, code execution
 - [MCP](https://zamana.com.tr/wiki/mcp/): Model Context Protocol
-- [Departmanlar](https://zamana.com.tr/wiki/departmanlar/): 12 departman, KOBİ ve 5 sektör için kullanım senaryoları
+- [Departmanlar](https://zamana.com.tr/wiki/departmanlar/): 12 departman, KOBİ ve 8 sektör için kullanım senaryoları
 - [Sözlük](https://zamana.com.tr/wiki/sozluk/): Claude ve yapay zekâ terimleri
 - [Önerilen Okuma Sırası](https://zamana.com.tr/wiki/okuma-sirasi/): Wiki için önerilen okuma yolu
 

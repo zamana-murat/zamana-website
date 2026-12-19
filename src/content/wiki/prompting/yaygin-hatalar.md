@@ -6,7 +6,7 @@ tags:
   - prompting
   - hatalar
   - troubleshooting
-lastUpdated: "2026-11-26"
+lastUpdated: "2026-12-19"
 ---
 
 Claude'la başarısız olan insanlar çoğunlukla benzer hatalara düşüyor. Aşağıda bu on hata var; her biri için örnek, başarısızlığın nedeni ve düzeltme veriyoruz. Kendi promptunuzda birini yakaladığınızda çözümü hemen bulursunuz.
@@ -140,7 +140,7 @@ Bir tuzak daha: Claude'a "bu iyi mi?" diye sorarsanız bazen doğruyu değil, du
 > *"Şu üç tedarikçiden hangisiyle devam edelim?"* (kriter yok, karar yüksek riskli, düşük [effort](/wiki/sozluk/#effort) ile çalışılıyor)
 
 **Neden başarısız olur:**
-Güncel modellerde (Haiku 5.5, Sonnet 5.5, Opus 5.5, Fable 5.1) Thinking kapatılamaz; "adım adım düşün" demek eskisi kadar fark yaratmaz. Cevabın yüzeysel kalmasının iki yaygın nedeni var: Claude neye göre değerlendireceğini bilmiyor ya da Effort kademesi iş için fazla düşük.
+Güncel modellerde (Haiku 5.5, Sonnet 5.5, Opus 5.5) Thinking kapatılamaz; "adım adım düşün" demek eskisi kadar fark yaratmaz. Cevabın yüzeysel kalmasının iki yaygın nedeni var: Claude neye göre değerlendireceğini bilmiyor ya da Effort kademesi iş için fazla düşük.
 
 **Düzeltme:**
 Önce kriterleri verin, sonra gerekirse Effort'u yükseltin:

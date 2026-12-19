@@ -6,7 +6,7 @@ tags:
   - okuma-sirasi
   - rehber
   - baslangic
-lastUpdated: "2026-11-26"
+lastUpdated: "2026-12-19"
 ---
 
 Bu sayfa, wiki'yi baştan sona takip etmek isteyenler için sıralı bir listedir. Bir sayfayı anlamak için kendinden öncekileri okumuş olmanız yeterlidir.
@@ -68,7 +68,7 @@ Listede iki kilometre taşı işaretli:
 | 44 | [Görsel ve Görüntü](/wiki/yetenekler/vision-image/) |
 | 45 | [Code Execution](/wiki/yetenekler/code-execution/) |
 | 46 | [Context ve Compaction](/wiki/yetenekler/context-compaction/) |
-| 47 | [Mobil Cowork ve Dispatch](/wiki/araclar/claude-mobil/#telefondan-görev-mobil-cowork-ve-dispatch) |
+| 47 | [Mobil Cowork (telefondan görev)](/wiki/araclar/claude-mobil/#telefondan-görev-mobil-cowork) |
 | 48 | [Scheduled Tasks](/wiki/araclar/scheduled-tasks/) |
 | 49 | [Research Mode](/wiki/yetenekler/research-mode/) |
 | 50 | [İleri Seviye](/wiki/prompting/ileri-seviye/) |
@@ -95,7 +95,7 @@ Listede iki kilometre taşı işaretli:
 
 **Sözlük ve SSS referans sayfalarıdır.** Sıralı okumak şart değil, ihtiyaç anında bakılır.
 
-**Dispatch yeni kullanıcılara kapalıdır, telefondan görev atama açıktır.** 47. sıradaki [bölüm](/wiki/araclar/claude-mobil/#telefondan-görev-mobil-cowork-ve-dispatch) ikisini birlikte anlatır. Cowork'ün telefondan görev atama özelliği Pro, Max, Ultra ve Team'de otomatik açıktır, Enterprise'ta kurum isterse açılır; yeni katılımcı bunu kullanabilir. Eski adlandırılmış Dispatch özelliği ise yalnız zaten kullananlar ve kavramı anlamak isteyenler içindir; yeni bir katılımcının kullanabileceği varsayılmamalıdır.
+**Telefondan görev atama.** 47. sıradaki [bölüm](/wiki/araclar/claude-mobil/#telefondan-görev-mobil-cowork) Cowork'ün telefondan görev özelliğini anlatır; Pro, Max, Ultra ve Team'de otomatik açıktır, Enterprise'ta kurum isterse açılır. Eski Dispatch özelliği 11 Aralık 2026'da kapandı.
 
 **Sıraya girmeyen ek sayfalar.** İhtiyaç anında bakılabilecek güncel konular: [Kullanım Limitleri](/wiki/temeller/kullanim-limitleri/) (Planlar'dan sonra), [Office, Google ve Chrome](/wiki/araclar/office-ve-chrome/) (Connectors'tan sonra), [Effort Control](/wiki/yetenekler/effort-control/) ve [Claude Design](/wiki/yetenekler/claude-design/) (Artifacts'tan sonra).
 

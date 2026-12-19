@@ -18,7 +18,7 @@ related:
   - { label: "Gizlilik ve KVKK (wiki)", href: "/wiki/temeller/gizlilik-kvkk/" }
   - { label: "İlk 7 gün planı (wiki)", href: "/wiki/temeller/ilk-7-gun/" }
 order: 10
-lastUpdated: "2026-11-26"
+lastUpdated: "2026-12-19"
 ---
 
 ## Claude nedir?
@@ -33,7 +33,7 @@ Claude hata yapabilir. Özellikle rakam, hukuki atıf ve önemli kararlar için 
 
 Claude'u ABD merkezli yapay zeka şirketi Anthropic geliştirir. Şirketin geçmişi ve yaklaşımı için [Anthropic ve Tarihçe](/wiki/temeller/anthropic-ve-tarihce/) sayfasına bakabilirsiniz.
 
-Kasım 2026 itibarıyla güncel model ailesi dört isimden oluşur:
+Aralık 2026 itibarıyla güncel model ailesi dört isimden oluşur:
 
 - **Fable 5.2:** en güçlü genel model, uzun süren ve çok adımlı işler için.
 - **Opus 5.5:** Fable 5.1 düzeyinde performans, daha düşük maliyet. Çoğu iş için iyi bir başlangıç.
@@ -52,18 +52,19 @@ Claude'un yapabildikleri:
 - **Skills ve Plugins:** Kendi çalışma yönteminizi Claude'a öğretir, ekiple paylaşırsınız. Böylece her seferinde baştan anlatmazsınız.
 - **Zamanlanmış görevler:** "Her pazartesi geçen haftanın rakamlarını çek, bir sunuma koy" gibi tekrarlanan işleri belirlediğiniz takvimde kendi başına çalıştırır.
 - **Hafıza ve Projects:** Geçmiş konuşmalardan bağlamı hatırlar, projelerinizi dosya ve talimatlarıyla bir arada tutar.
-- **Web araması, sesli konuşma ve tarayıcıda çalışma:** Güncel bilgiyi arar. Sesle de konuşabilirsiniz (beta), ancak Anthropic sesli modda Türkçe desteğini resmi olarak belirtmiyor. Chrome eklentisiyle web sayfalarında işlem yapabilir.
-- **Bilgisayar kullanımı:** Ekranınızı görüp kullanabilir. Bu özellik beta, yalnızca Pro, Max ve Ultra planlarında, masaüstü uygulamasında (macOS ve Windows); Team ve Enterprise'da yok.
+- **Web araması, sesli konuşma ve tarayıcıda çalışma:** Güncel bilgiyi arar. Sesle de konuşabilirsiniz: sesli mod 50 dili destekliyor ve Türkçe listede (İngilizce dışı diller beta); dikte 60 dilde çalışıyor. Chrome eklentisiyle web sayfalarında işlem yapabilir. Web araması varsayılan olarak açıktır.
+- **Bilgisayar kullanımı:** Ekranınızı görüp kullanabilir. Bu özellik beta, yalnızca Pro, Max ve Ultra planlarında, masaüstü uygulamasında (macOS ve Windows); Cowork ve masaüstünde Team ve Enterprise'da yok; Claude Code içinde Team ve Enterprise'ta da beta olarak kademeli açılıyor.
 
 ## Hangi uygulamalarda çalışır?
 
 - **Web, masaüstü, mobil:** claude.ai üzerinden tarayıcıda; macOS, Windows ve Linux için masaüstü uygulamasında; iOS ve Android'de. Masaüstü uygulaması, kendi bilgisayarınızdaki klasör ve uygulamalara erişim gibi web ve mobilin ulaşamadığı işleri ekler. Dosyalarınız oradaysa en rahatı oradan başlamaktır.
 - **Telefondan görev:** Pro, Max, Ultra ve Team planlarında telefondan görev başlatıp bulutta çalışmasını bırakabilirsiniz.
+- **Apple Watch ve widget:** Apple Watch uygulaması tüm planlarda genel kullanımda. Pro, Max ve Ultra'da telefonun ana ekranına Claude widget'ı koyabilirsiniz (beta).
 - **Claude Code:** Yazılım geliştirme için ayrı bir ürün, [kendi sayfasında](/claude/claude-code/) anlatılıyor.
-- **@Claude (Slack):** Ekip kanallarında Claude'u etiketlersiniz, Team ve Enterprise için beta. [Sayfası](/claude/tag/) var.
+- **@Claude (Slack):** Ekip kanallarında Claude'u etiketlersiniz, Team ve Enterprise planlarında genel kullanımda. [Sayfası](/claude/tag/) var.
 - **Claude for Chrome, Microsoft 365 ve Google Workspace:** Tarayıcıda; Excel, PowerPoint, Word ve Outlook'un içinde; Google Docs, Sheets ve Slides'ın yan panelinde ([Google Workspace sayfası](/claude/google-workspace/)).
 - **Cowork:** Önceden ayrı bir ürün olan Cowork, 16 Eylül 2026'dan itibaren sohbetle birleşti ve artık tek bir "Claude". Pro, Max ve Ultra'da kademeli açılıyor, Enterprise'da 23 Ekim 2026'dan beri genel kullanımda (Team ve Enterprise'da yönetici açar); sohbetleriniz, projeleriniz, connector ve skill'leriniz olduğu gibi kalıyor. Ne yaptığı [Cowork sayfasında](/claude/cowork/).
-- **Claude Duet:** Sabah özeti gönderen, işleri takip edip yalnız karar gerektiğinde size yazan proaktif ajan. Şu an yalnız ABD'de, Pro, Max ve Ultra için bekleme listeli araştırma önizlemesi; ABD dışına henüz açılmadı.
+- **Claude Duet:** Sabah özeti gönderen, işleri takip edip yalnız karar gerektiğinde size yazan proaktif ajan. Pro, Max, Ultra ve Team planlarında; bekleme listesi yok. 150'den fazla ülkede kullanılabiliyor (AEA, Birleşik Krallık ve İsviçre hariç); iOS, Android, Mac ve web'de çalışır.
 
 ![Claude'un hazırladığı Türkçe haftalık kampanya raporu sunumu: "Kampanya raporu, 17 Ağustos haftası" kapak slaytı ve 7 slaytlık önizleme](/images/claude/index/kampanya-raporu.webp)
 
@@ -79,7 +80,7 @@ Aşağıdakiler Claude'un çalışma biçimini Türkiye'deki tipik işlere uyarl
 
 ## Planlar ve fiyatlar
 
-Fiyatlar ABD doları, vergi hariç, Kasım 2026 itibarıyla geçerlidir. Kesin ve güncel fiyat için Anthropic'in sayfasına bakın.
+Fiyatlar ABD doları, vergi hariç, Aralık 2026 itibarıyla geçerlidir. Kesin ve güncel fiyat için Anthropic'in sayfasına bakın.
 
 | Plan | Fiyat | Kime |
 |---|---|---|

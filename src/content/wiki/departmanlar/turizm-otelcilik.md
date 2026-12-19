@@ -7,7 +7,7 @@ tags:
   - turizm
   - otel
   - misafir-iletisim
-lastUpdated: "2026-11-26"
+lastUpdated: "2026-12-19"
 ---
 
 Türkiye'de turizm milyonlarca uluslararası misafir ağırlar ve çok dilli iletişim gerektirir. Otel, acente ve tur operatörü için dil çeşitliliği, kesintisiz misafir iletişimi ve online yorum yönetimi, Claude'dan hızlı fayda gelen alanlardır.
@@ -32,7 +32,7 @@ Misafir İngilizce, Almanca, Rusça, Arapça, Çince veya Fransızca yazıyor; �
 - Otelin marka sesini korur
 - Hızlı yanıt için tek bir prompt yeter
 
-Sesli dikte ile çok dilli yanıt hazırlamak için [Voice Mode](/wiki/araclar/voice-mode/) sayfasına bakın; Claude'un sesli modunda Türkçe desteği doğrulanmadı, Türkçe dikte için cihazınızın kendi dikte özelliğini kullanın ve diğer dillerde desteği önceden kontrol edin.
+Sesli dikte ile çok dilli yanıt hazırlamak için [Voice Mode](/wiki/araclar/voice-mode/) sayfasına bakın; Claude'un sesli modu Türkçe dahil 50 dilde çalışır (İngilizce dışı diller beta); cihazınızın dikte özelliği de bir seçenektir. Misafirle konuşulacak dillerde önceden deneyin.
 
 ### Önemli Kültürel Nüanslar
 

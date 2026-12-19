@@ -8,7 +8,7 @@ tags:
   - lojistik
   - sop
   - ncr
-lastUpdated: "2026-11-26"
+lastUpdated: "2026-12-19"
 ---
 
 Operasyonda en büyük kayıp, bilginin insanların kafasında kalıp hiç yazıya geçmemesidir. Claude bu bilgiyi yazıya dökmenin kolay yollarından biridir.
@@ -99,7 +99,7 @@ Claude raporu çalışanın tarifinden üretir; çalışan her teknik detayı do
 2. **Asana / Monday.com**: süreç yönetimi
 3. **Google Sheets / Excel**: operasyonel metrikler
 4. **E-posta**: tedarikçi iletişimi
-5. (opsiyonel) **Claude Dashboards** (beta, ücretli planlar; Enterprise'ta yönetici açar): bağlı veriden zamanında teslimat ve fire gibi KPI'lar için hızlı pano. Resmî raporlamanın yerine geçmez, rakamı kaynak sistemde doğrulayın ([Claude Dashboards](/wiki/yetenekler/claude-design/#claude-dashboards-ve-claude-motion-beta))
+5. (opsiyonel) **Claude Dashboards** (beta, ücretli planlar; Enterprise'ta yönetici açar): bağlı veriden zamanında teslimat ve fire gibi KPI'lar için hızlı pano. Resmî raporlamanın yerine geçmez, rakamı kaynak sistemde doğrulayın ([Claude Dashboards](/wiki/yetenekler/claude-design/#claude-dashboards-ve-claude-motion))
 
 ## İş Akışı Yeniden Tasarımı Adayları
 
@@ -119,7 +119,7 @@ Claude raporu çalışanın tarifinden üretir; çalışan her teknik detayı do
 
 Operasyon müdürü yıllardır kendi kafasında taşıdığı "yeni tedarikçi onboarding" sürecini bir SOP'a dönüştürmek istiyor.
 
-**Adım 1:** Süreci sesle anlatır (cihazın kendi dikte özelliğini kullanın; Claude'un sesli modunda Türkçe desteği doğrulanmadı) ve çıkan metni Claude'a verir. Bu yaklaşık 10 dakika sürer:
+**Adım 1:** Süreci sesle anlatır (cihazın dikte özelliğini ya da Claude'un Türkçe sesli modunu kullanabilirsiniz; İngilizce dışı diller beta) ve çıkan metni Claude'a verir. Bu yaklaşık 10 dakika sürer:
 > *"Yeni bir tedarikçi bulduğumda önce mali durum kontrolü yaparım, sonra kalite sertifikalarını isterim, sonra numune isteyip değerlendiririz, sonra fiyat pazarlığı, sonra küçük bir deneme siparişi, sonra onaylı tedarikçi listesine alırız..."*
 
 **Adım 2:** Claude yapılandırır:

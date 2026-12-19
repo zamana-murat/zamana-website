@@ -8,7 +8,7 @@ tags:
   - yukleme-sinirlari
   - pdf
   - excel
-lastUpdated: "2026-11-26"
+lastUpdated: "2026-12-19"
 ---
 
 Claude **dosyalarla çalışır**: bir PDF okur, bir Excel tablosu oluşturur, bir Word raporu düzenler, bir görsel analiz eder; hepsi aynı oturumda.
@@ -72,7 +72,7 @@ Cowork'te yerel klasör bağlayarak çalışmak da mümkündür; klasör erişim
 - **Code execution'da:** dosya başına 30 MB (yükleme ve indirme)
 - Çok büyük dosyalar (1.000 sayfayı aşan raporlar, gigabyte'lık veri setleri) bağlam penceresine sığmayabilir. 200K bağlamlı eski (legacy) Claude Haiku 4.5 ile yüzlerce sayfalık belgelerde de aynı sorun çıkar
 - Büyük dosyaları **parçalara bölün**: bölüm bölüm işletin
-- Güncel modellerde (Fable 5.1, Opus 5.5, Sonnet 5.5, Haiku 5.5) [1M token bağlam](/wiki/temeller/modeller/) bu kısıtı büyük ölçüde gevşetir
+- Güncel modellerde (Opus 5.5, Sonnet 5.5, Haiku 5.5) [1M token bağlam](/wiki/temeller/modeller/) bu kısıtı büyük ölçüde gevşetir
 - Çok büyük veri için Claude bir Python betiği yazıp dosyayı her seferinde bir bölüm okuyarak işleyebilir ([Code Execution](/wiki/yetenekler/code-execution/))
 
 ## Türkiye'den Örnekler

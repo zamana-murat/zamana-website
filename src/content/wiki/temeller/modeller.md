@@ -9,7 +9,7 @@ tags:
   - sonnet
   - opus
   - haiku
-lastUpdated: "2026-11-26"
+lastUpdated: "2026-12-19"
 ---
 
 Modeller, [Claude nedir](/wiki/temeller/claude-nedir/) sorusunun "hangi Claude" kısmıdır: aynı asistanın dört farklı gücü ve hızı vardır.
@@ -142,15 +142,22 @@ Plan fiyatları ve kota ayrıntıları için [Claude Planları](/wiki/temeller/p
 
 ## Bağlam Penceresi
 
-Yeni modellerde (Opus 5.5, Sonnet 5.5, Haiku 5.5 ve legacy Fable 5.1) sohbet bağlam penceresi **1 milyon token**'dır; Fable 5.2'nin API bağlamı 1M'dir, claude.ai için Anthropic ayrı bir değer yayımlamadı. Bağlam penceresi **plana değil modele bağlıdır**: aynı model ücretli planlarda aynı pencereyi kullanır (Free için resmi bir değer yayımlanmıyor). Opus 5 ve Sonnet 5 de 1M'dir; Fable 5, Opus 4.7, Opus 4.6 ve Sonnet 4.6 500K, daha eski modeller 200K'dır. Haiku 5.5 de 1M'dir; yalnız legacy Haiku 4.5 hâlâ 200K'dır.
+Yeni modellerde (Opus 5.5, Sonnet 5.5, Haiku 5.5 ve legacy Fable 5.1) sohbet bağlam penceresi **1 milyon token**'dır; Fable 5.2'nin API bağlamı 1M'dir, claude.ai için Anthropic ayrı bir değer yayımlamadı. Bağlam penceresi **plana değil modele bağlıdır**: aynı model ücretli planlarda aynı pencereyi kullanır (Free için resmi bir değer yayımlanmıyor). Opus 5 ve Sonnet 5 de 1M'dir; Fable 5, Opus 4.7 ve Opus 4.6 500K, daha eski modeller 200K'dır. Haiku 5.5 de 1M'dir; yalnız legacy Haiku 4.5 hâlâ 200K'dır.
 
 Pratik anlamı: yüzlerce sayfalık bir belge setini tek oturumda yükleyip tartışabilirsiniz. Çok uzun oturumlarda yine de bağlam dolar; bunu yönetmek için [Context Compaction](/wiki/yetenekler/context-compaction/) sayfasına bakın.
 
 ## Eski (Legacy) Modeller
 
-Önceki kuşaklar hâlâ kullanılabilir durumdadır ama artık **legacy** sayılır: Fable 5.1 ($10 / $50), Fable 5, Opus 5, Opus 4.8, 4.7, 4.6, 4.5, Sonnet 5, Sonnet 4.6 ve Haiku 4.5. Sohbette özel bir nedeniniz yoksa güncel dört modeli kullanın.
+Önceki kuşaklar artık **legacy** sayılır. claude.ai'de seçilebilenler: Fable 5.1 ($10 / $50), Fable 5, Opus 5, Opus 4.8, 4.7, 4.6, Sonnet 5 ve Haiku 4.5. Sohbette özel bir nedeniniz yoksa güncel dört modeli kullanın.
 
-Sonnet 4.5 API'de **deprecated** durumdadır ve **30 Kasım 2026**'da emekliye ayrılacaktır. Opus 4.5 de en erken **24 Kasım 2026**'da emekliye ayrılabilir. Bu modellere bağlı bir otomasyonunuz varsa güncel bir modele geçirin.
+### Emekli ve kaldırılan modeller
+
+- **Sonnet 4.6:** 8 Aralık 2026'da claude.ai, Cowork ve Claude Code'da bireysel planlardan kalktı; Team, Enterprise ve API'de duruyor.
+- **Sonnet 4.5:** 30 Kasım 2026'da API'de emekli oldu, istekler hata döner. Yerine Sonnet 5.5 önerilir.
+- **Opus 4.5:** kullanımdan kaldırıldı, API emekliliği 22 Ocak 2027. Yerine Opus 5.5 önerilir.
+- **Opus 4.8 hızlı modu:** 30 Kasım 2026'da kalktı. Hızlı mod artık Opus 5.5 ve Fable 5.2'de; abonelikte yalnızca usage credits ile kullanılır, plan limitinden düşmez.
+
+Bu modellere bağlı bir otomasyonunuz varsa güncel bir modele geçirin.
 
 Wiki'deki eski örneklerde "Sonnet 4.6" veya "Opus 4.8" gibi adlar görürseniz bunlar önceki kuşaktır; yönergeler güncel modeller için de büyük oranda geçerlidir, ayrıntılar değişmiş olabilir.
 

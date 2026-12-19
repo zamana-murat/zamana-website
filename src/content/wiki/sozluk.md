@@ -6,7 +6,7 @@ tags:
   - sozluk
   - terimler
   - referans
-lastUpdated: "2026-11-26"
+lastUpdated: "2026-12-19"
 ---
 
 Claude ekosistemindeki terimlerin sade Türkçe karşılıkları.
@@ -39,7 +39,7 @@ Anthropic'in modellerin yetenek seviyesini sınıflandırma sistemi (ASL-1 ile A
 Claude'u Gmail, Drive, Slack, Notion, CRM gibi üçüncü taraf servislere bağlayan entegrasyon; çoğu OAuth ile yetkilendirilir. Resmi dizinde 1.000'den fazla hazır connector bulunur, MCP ile özel connector da eklenebilir. Logo, Mikro, Paraşüt gibi Türk iş araçlarında resmi connector durumu farklıdır. Detay: [Connectors](/wiki/araclar/connectors/), [MCP Bağlantı Listesi](/wiki/mcp/baglanti-listesi/) ve [Türk İş Araçlarıyla Claude](/wiki/temeller/turk-is-araclari/).
 
 <a id="baglam-penceresi"></a>**Bağlam Penceresi (Context Window)**
-Claude'un bir sohbette aynı anda görebildiği ve akıl yürütebildiği toplam metin. Plana göre değil modele göre değişir: Fable 5.1, Opus 5.5 ve Sonnet 5.5 için 1M token, Haiku 5.5 için 1M, legacy Haiku 4.5 için 200K. Uzun belgede sorunuzu belgeden sonra, en sona yazmak yanıtı iyileştirir. Detay: [Context ve Compaction](/wiki/yetenekler/context-compaction/) ve [Belgeyle Çalışma](/wiki/prompting/belgeyle-calisma/).
+Claude'un bir sohbette aynı anda görebildiği ve akıl yürütebildiği toplam metin. Plana göre değil modele göre değişir: Fable 5.2 (API), Opus 5.5 ve Sonnet 5.5 için 1M token, Haiku 5.5 için 1M, legacy Haiku 4.5 için 200K. Uzun belgede sorunuzu belgeden sonra, en sona yazmak yanıtı iyileştirir. Detay: [Context ve Compaction](/wiki/yetenekler/context-compaction/) ve [Belgeyle Çalışma](/wiki/prompting/belgeyle-calisma/).
 
 **Bash / Bash tool**
 Kabuk / komut satırı ortamı. Claude izole bir sanal makinede burada kod çalıştırabilir. Detay: [Cowork Modu](/wiki/araclar/cowork-modu/).
@@ -48,7 +48,7 @@ Kabuk / komut satırı ortamı. Claude izole bir sanal makinede burada kod çal�
 Best Alternative To a Negotiated Agreement: bir pazarlıkta anlaşmaya varılamazsa alacağınız en iyi alternatif. Satınalma ve ticarette sık geçer. Detay: [Satınalma](/wiki/departmanlar/satinalma/).
 
 **Bilgi Kesim Tarihi (Knowledge Cutoff)**
-Modelin eğitiminden sonraki olayları kendiliğinden bilmediği tarih. Fable 5.2, Opus 5.5 ve Sonnet 5.5 için güvenilir bilgi kesimi Haziran 2026 (Haiku 5.5 için de Haziran 2026), legacy Haiku 4.5 için Şubat 2025'tir. Güncel konuda web aramasını açmak gerekir. Detay: [Modeller](/wiki/temeller/modeller/).
+Modelin eğitiminden sonraki olayları kendiliğinden bilmediği tarih. Fable 5.2, Opus 5.5 ve Sonnet 5.5 için güvenilir bilgi kesimi Haziran 2026 (Haiku 5.5 için de Haziran 2026), legacy Haiku 4.5 için Şubat 2025'tir. Güncel konuda Claude web'de arama yapar. Detay: [Modeller](/wiki/temeller/modeller/).
 
 ## C
 
@@ -71,13 +71,13 @@ Claude'un terminalde ve geliştirici ortamlarında (VS Code, Cursor, JetBrains) 
 Bağlı veri kaynağından (Snowflake, BigQuery, Salesforce gibi) sade bir soruyla canlı pano kuran ve veri değiştikçe güncel tutan özellik (8 Ekim 2026, beta). Ücretli planlarda; Enterprise'ta yönetici açar. Detay: [Claude Design](/wiki/yetenekler/claude-design/).
 
 **Claude Design / Slides / Docs**
-Konuşma içinden tasarım, sunum ve belge üretip doğrudan düzenleme araçları. 8 Ekim 2026'dan beri beta değil, Free dahil tüm planlarda. Ayrı claude.ai/design sitesi 14 Aralık 2026'da kapanır. Detay: [Claude Design](/wiki/yetenekler/claude-design/).
+Konuşma içinden tasarım, sunum ve belge üretip doğrudan düzenleme araçları. 8 Ekim 2026'dan beri beta değil, Free dahil tüm planlarda. Sheets ve Whiteboards da 17 Aralık 2026'dan beri genel kullanımda. Ayrı claude.ai/design sitesi 14 Aralık 2026'da kapandı, Design artık her Claude konuşmasının içinde. Detay: [Claude Design](/wiki/yetenekler/claude-design/).
 
 **Claude Desktop**
 Windows, macOS ve Linux için yerel uygulama; Cowork'ün yerel dosya ve tarayıcı özelliklerinin ön koşulu. Detay: [Claude Desktop](/wiki/araclar/claude-desktop/).
 
 **Claude Duet**
-Claude'un kendi sanal makinesinde arka planda çalışıp dikkat gerektiren işi size getirdiği, ayrı bir proaktif ajan uygulaması (21 Ekim 2026, research preview). Pro, Max ve Ultra'da, şimdilik ABD'de bekleme listesiyle; mesaj gönderme, ödeme, imza ve silme öncesi onay ister.
+Claude'un kendi sanal makinesinde arka planda çalışıp dikkat gerektiren işi size getirdiği, ayrı bir proaktif ajan uygulaması (21 Ekim 2026'da önizleme olarak başladı, 10 Aralık 2026'da genel açıldı). Pro, Max, Ultra ve Team'de; mesaj gönderme, ödeme, imza ve silme öncesi onay ister.
 
 **Claude Enterprise**
 Koltuk başı aylık 20 USD (yıllık faturalı) artı kullanımın API fiyatıyla ayrıca faturalandığı plan; RBAC, audit log, HIPAA yapılandırması, DPA. Bağlam penceresi diğer ücretli planlarla aynıdır (1M). Detay: [Planlar](/wiki/temeller/planlar/).
@@ -101,13 +101,13 @@ Aylık 100 USD bireysel plan (eski adı Max 5x), Pro'nun 5 katı limit. Yeni ba�
 Çalışma klasöründe duran kalıcı talimat dosyası. Yerel Cowork oturumu (masaüstü, klasör bağlı) ve Claude Code okur; sohbet okumaz, bulut Cowork oturumunda okunduğu belgelenmemiştir. Sohbetteki karşılığı için bkz. Instructions for Claude. Detay: [CLAUDE.md Nedir?](/wiki/claude-md/nedir/).
 
 **Claude Motion**
-Rapordan ya da veriden kısa video gibi oynayan animasyonlu anlatım üreten özellik (8 Ekim 2026, beta). Video üretim modeli değil, kodla animasyon; MP4 indirilir. Yalnız Team ve Enterprise. Detay: [Claude Design](/wiki/yetenekler/claude-design/).
+Rapordan ya da veriden kısa video gibi oynayan animasyonlu anlatım üreten özellik (17 Aralık 2026'dan beri genel kullanımda). Video üretim modeli değil, kodla animasyon; MP4 indirilir. Yalnız Team ve Enterprise, kuruluşlarda varsayılan kapalı. Detay: [Claude Design](/wiki/yetenekler/claude-design/).
 
 **Claude Pro**
 Aylık 20 USD bireysel plan. Steady-state hafif kullanım için uygun. Sonnet 5.5 ve Cowork dahil. Kullanım limiti 5 saatlik pencere ve haftalık limitle işler. Detay: [Kullanım Limitleri](/wiki/temeller/kullanim-limitleri/) ve [Planlar](/wiki/temeller/planlar/).
 
 **Claude Tag**
-Slack'te @Claude yazarak Claude'u ekip arkadaşı gibi etiketleme özelliği (23 Haziran 2026). Team ve Enterprise planlarında vardır. Microsoft Teams sürümü için bekleme listesi var, henüz yayında değil. Detay: [Slack ve Teams Entegrasyonu](/wiki/araclar/slack-teams-entegrasyon/).
+Slack'te @Claude yazarak Claude'u ekip arkadaşı gibi etiketleme özelliği (23 Haziran 2026; Slack sürümü 8 Aralık 2026'dan beri genel kullanımda). Team ve Enterprise planlarında vardır. Microsoft Teams sürümü için hâlâ bekleme listesi var, yayında değil. Detay: [Slack ve Teams Entegrasyonu](/wiki/araclar/slack-teams-entegrasyon/).
 
 **Claude Team**
 Kurumsal plan, Standard koltuk aylık 25 USD (yıllıkta 20), Premium koltuk aylık 125 USD (yıllıkta 100), en az 2 koltuk; paylaşılan Project'ler; SSO; yönetici kontrolleri. Detay: [Planlar](/wiki/temeller/planlar/).
@@ -122,7 +122,7 @@ Claude'un sohbet içinde Python ya da JavaScript kodu yazıp sandbox'ta çalış
 Yöneticilerin sohbet, dosya, proje ve etkinlik kayıtlarına programatik erişimle denetim ve uyum raporu çıkarmasını sağlayan arayüz. Yalnız Enterprise'ta vardır (Public Sector hariç), Team'de yoktur; yalnız Primary Owner açar. Detay: [Takım ve Admin](/wiki/temeller/takim-ve-admin/).
 
 **Computer Use**
-Claude'un herhangi bir yazılım GUI'si ile etkileşim kurma yeteneği: ekran görüntüleri ile görsel giriş, fare / klavye ile çıkış. Beta aşamasındadır (ilk çıkışta research preview idi), yalnızca Pro, Max ve Ultra'da, Claude Desktop'ta Cowork ve Claude Code içinde çalışır; Team ve Enterprise'ta yoktur. Detay: [Computer Use](/wiki/yetenekler/computer-use/).
+Claude'un herhangi bir yazılım GUI'si ile etkileşim kurma yeteneği: ekran görüntüleri ile görsel giriş, fare / klavye ile çıkış. Beta aşamasındadır (ilk çıkışta research preview idi), yalnızca Pro, Max ve Ultra'da, Claude Desktop'ta Cowork ve Claude Code içinde çalışır; Cowork'te Team ve Enterprise'ta yoktur; Claude Code içinde Team ve Enterprise'ta 4 Aralık 2026'dan beri kademeli beta. Detay: [Computer Use](/wiki/yetenekler/computer-use/).
 
 **Constitutional AI**
 Anthropic'in geliştirdiği AI eğitim yöntemi: modelin "anayasa"ya göre kendi çıktılarını eleştirip iyileştirmesi. Detay: [Anthropic ve Tarihçe](/wiki/temeller/anthropic-ve-tarihce/).
@@ -147,7 +147,7 @@ Bkz. Effort.
 ## D
 
 **Dispatch**
-Telefonunuzdan masaüstü Cowork oturumunuza görev göndermenizi sağlayan özellik. Pro, Max ve Ultra için sınırlı beta, yeni kullanıcıya kapalı. Cowork'ün telefondan görev atama özelliği bundan ayrıdır: Pro, Max, Ultra ve Team'de otomatik açıktır, Enterprise'ta kurum isterse açılır. Detay: [Dispatch](/wiki/araclar/claude-mobil/#telefondan-görev-mobil-cowork-ve-dispatch).
+Telefondan masaüstü Cowork oturumuna görev gönderen eski özellik; 11 Aralık 2026'da emekli edildi. Yerine Cowork'ün telefondan görev atma özelliği geçti: Pro, Max, Ultra ve Team'de otomatik açıktır, Enterprise'ta kurum isterse açılır. Detay: [Telefondan Görev](/wiki/araclar/claude-mobil/#telefondan-görev-mobil-cowork).
 
 **DPA (Data Processing Agreement)**
 Veri İşleme Sözleşmesi: KVKK ve GDPR kapsamında veri işleyenle yapılan, kurumsal dağıtım için gereken sözleşme. Anthropic'in DPA'sı yalnızca ticari ürünlerde (Team, Enterprise, API) geçerlidir ve ticari şartlara otomatik dahildir. Detay: [Gizlilik ve KVKK](/wiki/temeller/gizlilik-kvkk/) ve [Takım ve Admin](/wiki/temeller/takim-ve-admin/).
@@ -157,13 +157,16 @@ Veri İşleme Sözleşmesi: KVKK ve GDPR kapsamında veri işleyenle yapılan, k
 <a id="effort"></a>**Effort (Çaba seviyesi)**
 Claude'un bir işe ne kadar derin düşünüp ne kadar token harcayacağını ayarlayan seviye. claude.ai'de gönder düğmesinin yanındaki model menüsünden seçilir; Low, Medium, High, Extra high ve Max kademeleri vardır. Yüksek kademe limiti daha hızlı tüketir. Legacy Haiku 4.5 desteklemez. Detay: [Effort Control](/wiki/yetenekler/effort-control/).
 
+**Explore**
+Team ve Enterprise'ta iş arkadaşlarınızın paylaştığı artifact'leri bulduğunuz sayfa (beta, 9 Aralık 2026). Detay: [Sohbet Geçmişi ve Arama](/wiki/araclar/gecmis-ve-arama/#library-ve-explore).
+
 <a id="thinking"></a>**Extended Thinking / Thinking (Uzatılmış Düşünme)**
 Claude'un yanıtı yazmadan önce kendi içinde akıl yürütmesi. Model menüsünde Effort'tan ayrı bir ayardır: Effort ne kadar çaba harcanacağını, Thinking düşünmenin açık olup olmadığını belirler. Güncel modellerin çoğunda kapatılamaz. Detay: [Effort Control](/wiki/yetenekler/effort-control/).
 
 ## F
 
 **Fable / Mythos**
-Claude ailesinin en güçlü genel modeli Fable 5.2'dir (Mythos sınıfı); önceki sürüm Fable 5.1 hâlâ seçilebilir. Mythos 5.2 yalnızca doğrulama programlarından (Cyber Verification, Life Sciences Verification) geçen kuruluşlara açıktır. Fable, Max, Ultra ve Team Premium'da plana dahildir (haftalık limitin en fazla %50'sine kadar); Pro ve Team Standard'da yalnızca kullanım kredisi (usage credits) ile kullanılır. Detay: [Modeller](/wiki/temeller/modeller/).
+Claude ailesinin en güçlü genel modeli Fable 5.2'dir (Mythos sınıfı); Fable 5.1 eski sürümdür. Mythos 5.2 yalnızca doğrulama programlarından (Cyber Verification, Life Sciences Verification) geçen kuruluşlara açıktır. Fable, Max, Ultra ve Team Premium'da plana dahildir (haftalık limitin en fazla %50'sine kadar); Pro ve Team Standard'da yalnızca kullanım kredisi (usage credits) ile kullanılır. Detay: [Modeller](/wiki/temeller/modeller/).
 
 **Few-shot Prompting**
 Prompt'ta istenen çıktı formatını, stilini veya akıl yürütme kalıbını göstermek için 3-5 örnek sağlamak. Örnekler ilgili ve çeşitli olmalıdır. Detay: [İleri Seviye](/wiki/prompting/ileri-seviye/) ve [Few-Shot Örnekleme](/wiki/prompting/few-shot-ornekleme/).
@@ -215,6 +218,9 @@ Kişisel Verilerin Korunması Kanunu, Türkiye'nin kişisel veri koruma yasası;
 
 **LC (Letter of Credit)**
 Akreditif, uluslararası ticarette bankanın alıcı adına satıcıya ödeme garantisi vermesi. Detay: [İhracat](/wiki/departmanlar/ihracat/).
+
+**Library**
+Sohbetlerinizi ve artifact'lerinizi tek yerde listeleyen sayfa (14 Aralık 2026; Free, Pro, Max ve Ultra, web ve masaüstü). Detay: [Sohbet Geçmişi ve Arama](/wiki/araclar/gecmis-ve-arama/#library-ve-explore).
 
 **Live Artifact**
 Cowork artifact'ı; connector'lara bağlanır ve her açıldığında güncel veriyle tazelenir. 19 Ağustos 2026'dan beri "legacy" biçimdir: mevcutlar çalışmaya devam eder ama yerinde düzenlenemez, bu tarihten sonra oluşturulanlar standart artifact'tir. Detay: [Artifacts](/wiki/yetenekler/artifacts/).
@@ -312,6 +318,9 @@ Claude'un kodu güvenle çalıştırdığı izole hesaplama ortamı. Detay: [Cod
 **Scheduled Task (Zamanlanmış Görev)**
 Kullanıcı başlatmadan belirli aralıkla çalışan otomasyon. Bulutta oluşturulan zamanlanmış görevler yerel klasör ve yerel connector kullanamaz. Detay: [Scheduled Tasks](/wiki/araclar/scheduled-tasks/).
 
+**Sheets (Claude Sheets)**
+Sohbet içinde tablo oluşturup düzenlediğiniz çalışma sayfası. 17 Aralık 2026'dan beri genel kullanımda, Free dahil tüm planlarda. Detay: [Claude Design](/wiki/yetenekler/claude-design/).
+
 <a id="skill"></a>**Skill**
 Özel görevler için önceden inşa edilmiş talimat seti; tüm planlarda vardır, Cowork'te `/skill-adi` ile çağrılır, Claude ilgili görürse kendisi de yükler. Eski Styles özelliği Skills'e taşınıyor. Detay: [Skills](/wiki/yetenekler/skills/).
 
@@ -350,7 +359,7 @@ Bir agentik döngünün tamamı için Claude'a verilen istişari token bütçesi
 Toplam Sahip Olma Maliyeti: sadece satın alma fiyatı değil, tüm yaşam döngüsü maliyetleri dahil. Detay: [ROI Hesaplayıcı](/wiki/temeller/roi-hesaplayici/).
 
 **Telefondan Görev (Cowork)**
-Telefondaki Claude uygulamasından Cowork'e iş atama; görev bulutta çalışır, dizüstünüz kapalıyken de sürer. Pro, Max, Ultra ve Team'de otomatik açıktır, Enterprise'ta kurum isterse açılır. Eski Dispatch'ten ayrıdır. Detay: [Claude Mobil](/wiki/araclar/claude-mobil/#telefondan-görev-mobil-cowork-ve-dispatch).
+Telefondaki Claude uygulamasından Cowork'e iş atama; görev bulutta çalışır, dizüstünüz kapalıyken de sürer. Pro, Max, Ultra ve Team'de otomatik açıktır, Enterprise'ta kurum isterse açılır. Eski Dispatch 11 Aralık 2026'da emekli oldu. Detay: [Claude Mobil](/wiki/araclar/claude-mobil/#telefondan-görev-mobil-cowork).
 
 <a id="token"></a>**Token**
 Yaklaşık 0.75 İngilizce kelime; bağlam penceresi boyutunun ölçüm birimi. Detay: [Prompt ve Token](/wiki/temeller/prompt-ve-token/).
@@ -373,9 +382,12 @@ Claude'un görselleri (belge, grafik, ekran görüntüsü, fotoğraf) görme, an
 Sanal makine, Claude'un kod çalıştırdığı izole sandbox. Detay: [Cowork Modu](/wiki/araclar/cowork-modu/).
 
 **Voice Mode**
-Claude'un ses giriş / çıkış arayüzü (beta); web, mobil ve masaüstünde, tüm planlarda mevcut. Türkçe desteği doğrulanmadı, uygulamadaki dil menüsünden kontrol edin. Detay: [Voice Mode](/wiki/araclar/voice-mode/).
+Claude'un ses giriş / çıkış arayüzü (beta); web, mobil ve masaüstünde, tüm planlarda mevcut. Sesli mod Türkçe dahil 50 dili destekler (İngilizce dışındakiler beta), dikte 60 dili. Detay: [Voice Mode](/wiki/araclar/voice-mode/).
 
 ## W
+
+**Whiteboards (Claude Whiteboards)**
+Sohbetten çıkan fikirleri kutu ve oklarla çizip sürükleyerek düzenlediğiniz beyaz tahta çalışma alanı. 17 Aralık 2026'dan beri genel kullanımda, Free dahil tüm planlarda (Free'de paylaşım yok). Detay: [Claude Design](/wiki/yetenekler/claude-design/).
 
 **Working Directory**
 Cowork'te Claude'un geçici çalışma alanı; oturumlar arası temizlenir. Detay: [Cowork Modu](/wiki/araclar/cowork-modu/).

@@ -6,7 +6,7 @@ tags:
   - temeller
   - claude
   - anthropic
-lastUpdated: "2026-11-26"
+lastUpdated: "2026-12-19"
 ---
 
 Claude, Anthropic şirketinin geliştirdiği yapay zekâ asistanıdır. Yazdığınız isteği anlar ve karşılığında metin yazar, uzun belgeleri özetler, tablo ve analiz hazırlar, Excel ve sunum dosyası üretir. Türkçe dahil birçok dilde çalışır; Türkçe yazarsanız Türkçe yanıt verir. Kod bilmeniz gerekmez, ne istediğinizi günlük dille yazmanız yeterlidir. Claude'u yapan Anthropic, 2021'de kurulmuş, merkezi San Francisco'da olan bir yapay zekâ güvenliği şirketidir. Claude'u claude.ai adresinden tarayıcıda, Windows ve Mac masaüstü uygulamasından ya da iOS ve Android uygulamasından kullanırsınız. Ücretsiz bir Free planı vardır, ancak kullanım sınırı dardır; yoğun iş kullanımı için ücretli planlar gerekir ve en düşüğü Pro, ayda 20 USD'dir (vergi hariç). ChatGPT gibi Claude da büyük dil modeline dayanır; güçlü yanı uzun belgeler, dosyalarla çalışma ve iş kullanımına dönük tasarımıdır. Konuşmalarınızın model eğitiminde kullanılıp kullanılmayacağı plana ve ayarlarınıza bağlıdır; kişisel verilere dikkat edin. Yanılabileceğini unutmayın, önemli çıktıları kontrol edin.
@@ -23,7 +23,7 @@ Erişim yolları Kasım 2026 itibarıyla şunlardır:
 - **Microsoft 365 eklentileri.** Excel, PowerPoint ve Word'ün içinde yan panel olarak çalışır; Outlook sürümü herkese açık beta aşamasında. Ayrıntı: [Claude for Microsoft 365](/claude/microsoft-365/).
 - **Google Workspace eklentisi.** 6 Ekim 2026'dan beri Google Dokümanlar, E-Tablolar ve Slaytlar'ın içinde yan panel olarak çalışır (genel beta, tüm ücretli planlar). Ayrıntı: [Claude for Google Workspace](/claude/google-workspace/).
 
-- **Telefon.** iOS ve Android uygulamasından Cowork'e görev atabilirsiniz (Pro, Max, Ultra ve Team'de otomatik açık, Enterprise'ta kurum isterse açılır). Ayrıntı: [Claude Mobil](/wiki/araclar/claude-mobil/#telefondan-görev-mobil-cowork-ve-dispatch).
+- **Telefon.** iOS ve Android uygulamasından Cowork'e görev atabilirsiniz (Pro, Max, Ultra ve Team'de otomatik açık, Enterprise'ta kurum isterse açılır). Ayrıntı: [Claude Mobil](/wiki/araclar/claude-mobil/#telefondan-görev-mobil-cowork).
 
 Hangi planda hangisinin açık olduğu için [Claude Planları](/wiki/temeller/planlar/) sayfasına bakın.
 

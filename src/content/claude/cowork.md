@@ -16,7 +16,7 @@ related:
   - { label: "Computer use (wiki)", href: "/wiki/yetenekler/computer-use/" }
   - { label: "Kullanım limitleri (wiki)", href: "/wiki/temeller/kullanim-limitleri/" }
 order: 15
-lastUpdated: "2026-11-26"
+lastUpdated: "2026-12-19"
 ---
 
 ## Nedir?
@@ -59,11 +59,11 @@ Desteklenen dosyalar: Word, PDF, metin, Markdown, HTML, JSON, CSV, TSV, Excel, P
 
 ## Hangi planda, nelere dikkat?
 
-**Plan.** Pro, Max, Ultra, Team ve Enterprise. Free'de yok. Anthropic, Cowork'ün sohbetten daha hızlı limit tükettiğini açıkça yazıyor: ajan işleri alt ajanları ve araç çağrılarını koordine ettiği için daha çok kapasite harcar. Pro'yla başlayıp yoğun kullanımda Max ya da Ultra'ya geçmek mantıklı olabilir. Planlar için [Planlar](/wiki/temeller/planlar/) ve [Kullanım limitleri](/wiki/temeller/kullanim-limitleri/) sayfalarına bakın.
+**Plan.** Pro, Max, Ultra, Team ve Enterprise. Free'de yok. Telefondan görev verme eski Dispatch özelliğinin yerini aldı; Dispatch 11 Aralık 2026'da kapandı. Anthropic, Cowork'ün sohbetten daha hızlı limit tükettiğini açıkça yazıyor: ajan işleri alt ajanları ve araç çağrılarını koordine ettiği için daha çok kapasite harcar. Pro'yla başlayıp yoğun kullanımda Max ya da Ultra'ya geçmek mantıklı olabilir. Planlar için [Planlar](/wiki/temeller/planlar/) ve [Kullanım limitleri](/wiki/temeller/kullanim-limitleri/) sayfalarına bakın.
 
 **Bulut ve yerel fark.** 6 Ekim 2026'dan beri Pro ve Max'te yeni görevler bulutta başlıyor. Bulut oturumu bilgisayarınızdaki dosyalara doğrudan erişmez: yerel klasör, yerel connector, Claude in Chrome ve bilgisayar kullanımı için masaüstü uygulaması açık ve bağlı olmalı. Bulutta kurulan zamanlanmış görev yerel klasör kullanamaz. Ayrıntı: [Cowork modu](/wiki/araclar/cowork-modu/).
 
-**Kontrol sizde.** Claude'un hangi klasör ve araçlara erişeceğini siz seçersiniz; bir şey silmeden önce onay ister. Ekranınızı kullanma (computer use) beta, yalnız Pro, Max ve Ultra'da ve her uygulama için ayrıca izin ister; Team ve Enterprise'da yok. Claude önce connector'ları, sonra tarayıcıyı, en son ekranı dener.
+**Kontrol sizde.** Claude'un hangi klasör ve araçlara erişeceğini siz seçersiniz; bir şey silmeden önce onay ister. Ekranınızı kullanma (computer use) beta, yalnız Pro, Max ve Ultra'da ve her uygulama için ayrıca izin ister; Cowork'te Team ve Enterprise'da yok (Claude Code içinde bu planlarda beta olarak kademeli açılıyor). Claude önce connector'ları, sonra tarayıcıyı, en son ekranı dener.
 
 **Kurumlar için.** Yönetici Cowork'ü kuruluş genelinde kapatabilir, ekip ve rol bazında erişim verir, harcamayı yönetir, departman bazında araç izinleri koyar ve etkinliği OpenTelemetry ile güvenlik izleme sistemine (SIEM) aktarır. Cowork, Claude hesabı yerine Amazon Bedrock, Google Cloud'un Gemini Enterprise Agent Platform'u ya da Microsoft Foundry üzerinden de çalıştırılabilir. Enterprise'da Compliance API Cowork oturum içeriğini de kapsar.
 

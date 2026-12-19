@@ -7,7 +7,7 @@ tags:
   - satis
   - is-gelistirme
   - crm
-lastUpdated: "2026-11-26"
+lastUpdated: "2026-12-19"
 ---
 
 Satış ekibi Claude ile en çok teklif, takip ve araştırmada zaman kazanır; tipik iş akışları aşağıda. Salesforce kullanıyorsanız ilgili eklenti için Skills bölümündeki nota bakın.
@@ -103,7 +103,7 @@ Bu departman için önerilen prompt koleksiyonu:
 - `sales:draft-outreach`: kişiselleştirilmiş outreach
 - Görüşme sonrası debrief için benzer bir [skill](/wiki/sozluk/#skill) (aksiyon maddeleri, ekip mesajı, müşteri takip e-postası): adı plugin sürümüne göre değişir, Skills listenizden kontrol edin
 
-> **Salesforce in Claude (beta, 15 Eylül 2026):** Salesforce kullanan ekipler için 37 satış becerisi içeren, tüm ücretli planlarda kullanılabilen bir eklenti. Günlük özet, görüşme hazırlığı, anlaşma analizi ve kapanış planı, toplantı sonrası güncelleme ve pipeline incelemesi gibi akışları kapsıyor; Salesforce'taki mevcut yetkiler aynen geçerli. Kurulumu organizasyon yöneticisi yapar, ayrıntı haberde. Yukarıdaki `sales:*` skill adları plugin sürümüne göre değişebilir, kurulu olanları Skills listenizden kontrol edin. Bu ürün Salesforce ve Anthropic'in eklentisidir; Zamana bayi değildir, satın alma doğrudan Anthropic'ten yapılır. Bkz: [haber](/haberler/2026-09-15-salesforce-claude-icinde/).
+> **Salesforce in Claude (15 Eylül 2026'da beta, 15 Aralık'ta genel kullanıma açıldı):** Salesforce kullanan ekipler için 37 satış becerisi içeren, Team ve Enterprise'ta kullanılabilen bir eklenti; Marketing, Revenue Cloud ve B2B Commerce becerileri de eklendi. Günlük özet, görüşme hazırlığı, anlaşma analizi ve kapanış planı, toplantı sonrası güncelleme ve pipeline incelemesi gibi akışları kapsıyor; Salesforce'taki mevcut yetkiler aynen geçerli. Kurulumu organizasyon yöneticisi yapar, ayrıntı haberde. Yukarıdaki `sales:*` skill adları plugin sürümüne göre değişebilir, kurulu olanları Skills listenizden kontrol edin. Bu ürün Salesforce ve Anthropic'in eklentisidir; Zamana bayi değildir, satın alma doğrudan Anthropic'ten yapılır. Bkz: [haber](/haberler/2026-09-15-salesforce-claude-icinde/).
 
 **Connector'lar (öncelik sırasıyla):**
 1. **CRM** (Salesforce veya HubSpot): pipeline için olmazsa olmaz
@@ -111,7 +111,7 @@ Bu departman için önerilen prompt koleksiyonu:
 3. **Google Workspace / Microsoft 365**: teklif belgeleri
 4. (opsiyonel) **Slack**: ekip iç iletişimi
 5. (opsiyonel) **LinkedIn**: prospect araştırması. Resmi connector dizininde hazır bir bağlantı olup olmadığını kurmadan önce kontrol edin; yoksa profil ve şirket bilgisini kendiniz yapıştırın
-6. (opsiyonel) **Claude Dashboards** (beta, ücretli planlar; Enterprise'ta yönetici açar): bağlı Salesforce verisinden sade bir soruyla canlı pipeline panosu. Yönetime giden rakamı CRM'de doğrulayın ([Claude Dashboards](/wiki/yetenekler/claude-design/#claude-dashboards-ve-claude-motion-beta))
+6. (opsiyonel) **Claude Dashboards** (beta, ücretli planlar; Enterprise'ta yönetici açar): bağlı Salesforce verisinden sade bir soruyla canlı pipeline panosu. Yönetime giden rakamı CRM'de doğrulayın ([Claude Dashboards](/wiki/yetenekler/claude-design/#claude-dashboards-ve-claude-motion))
 
 ## İş Akışı Yeniden Tasarımı Adayları
 

@@ -7,7 +7,7 @@ lead: "Claude, Excel, PowerPoint, Word ve Outlook'un yan panelinde çalışır. 
 heroImage: "/images/claude/microsoft-365/hero.webp"
 heroAnimation: "microsoft-365"
 heroAlt: "Claude yan panelinde tek konuşma: Excel'de bölgelere göre değişim hesaplanıyor, PowerPoint'e özet slayt ekleniyor, Outlook'ta gönderilmeyen bir e-posta taslağı hazırlanıyor"
-availability: "Excel, PowerPoint ve Word tüm ücretli planlarda genel kullanımda; Outlook tüm ücretli planlarda beta. Free'de yok."
+availability: "Excel, PowerPoint, Word ve Outlook tüm ücretli planlarda genel kullanımda. Free'de yok."
 sourceUrl: "https://claude.com/claude-for-microsoft-365"
 sourceTitle: "Claude for Microsoft 365: Work without the window shuffle"
 related:
@@ -17,7 +17,7 @@ related:
   - { label: "Claude vs Copilot (wiki)", href: "/wiki/temeller/claude-vs-copilot/" }
   - { label: "Gizlilik ve KVKK (wiki)", href: "/wiki/temeller/gizlilik-kvkk/" }
 order: 51
-lastUpdated: "2026-11-26"
+lastUpdated: "2026-12-19"
 ---
 
 ## Nedir?
@@ -27,7 +27,7 @@ Ofis işi gün boyu aynı birkaç uygulamada geçer: bir Excel dosyası, bir sun
 - **Excel:** Herhangi bir hücre hakkında soru sorarsınız, varsayımları formülleri bozmadan güncellersiniz, sıfırdan model kurdurursunuz.
 - **PowerPoint:** Slaytları kendi şablonunuzda hazırlar, seçtiğiniz bölümü düzenler, yerel (native) grafik ve diyagram üretir.
 - **Word:** Değişiklikleri izleme (tracked changes) ile düzenler, yorum dizilerine yanıt verir, içeriği şirketinizin stillerine göre günceller.
-- **Outlook (beta):** Gelen kutusunu tek istekle ayıklar, yanıt taslakları hazırlar ve takvimlerde ortak boşluk bulur.
+- **Outlook:** Gelen kutusunu tek istekle ayıklar, yanıt taslakları hazırlar ve takvimlerde ortak boşluk bulur.
 
 En önemli fark, tek bir konuşmanın uygulamalar arasında sürmesidir. Outlook'ta başladığınız bağlam Word'e, oradan Excel'e ve PowerPoint'e taşınır. Birini değiştirdiğinizde açık diğer dosyalar yetişir. Panele bir PDF ya da belge bıraktığınızda Claude onu açık dosyanızla birlikte okur ve diğer uygulamalarda da kullanır. İşi doğru yaptığınız bir süreci skill olarak kaydedersiniz; ekip aynısını dört uygulamada kullanır. Konuşarak (dikte) yazmak ve connector'lardan veri çekmek de panelden yapılır.
 
@@ -52,7 +52,7 @@ Güvenlik tasarımı şöyle: her düzenleme gözden geçirilebilir. Word'de de�
 
 ## Hangi planda, nelere dikkat?
 
-**Plan.** Excel, PowerPoint ve Word tüm ücretli planlarda genel kullanımda (GA); Outlook tüm ücretli planlarda beta. Free planda yok. Outlook beta olduğu için önemli yazışmalarda taslağı mutlaka okuyun.
+**Plan.** Excel, PowerPoint, Word ve Outlook tüm ücretli planlarda genel kullanımda (GA). Free planda yok. Önemli yazışmalarda taslağı göndermeden önce mutlaka okuyun. PowerPoint'te paralel slayt üretimi genel kullanımda (16 Aralık); Word'de karşı tarafın değişiklik önerileri tek listede toplanır.
 
 **Teams hakkında dürüst not.** Teams içinde Claude'un resmi bir uygulaması yok. Teams'i Claude'a bağlamanın yolu ayrı bir şey olan **Microsoft 365 connector'ıdır**: SharePoint, OneDrive, Outlook ve Teams sohbet ve kanal mesajlarında arama yapar, yazma araçlarıyla Teams mesajı da gönderebilir (yönetici tek tek açıp kapatabilir). Team ve Enterprise'ta önce kuruluş sahibi etkinleştirir. Eklenti Claude'u uygulamanın içine koyar, connector ise Claude'un verilerinize ulaşmasını sağlar; ikisi birlikte kullanılabilir. Ayrıntı için [Slack ve Teams](/wiki/araclar/slack-teams-entegrasyon/) sayfasına bakın.
 

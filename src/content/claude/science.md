@@ -1,13 +1,13 @@
 ---
-title: "Claude Science: bilimsel araştırma için çalışma tezgâhı"
-seoTitle: "Claude Science Nedir? Araştırmacılar İçin Uygulama"
-description: "Claude Science, yaşam bilimleri araştırmacıları için analiz çalıştıran, veritabanı tarayan ve her adımı kayda geçiren beta uygulama. Planlar ve erişim."
+title: "Claude Science: bilimsel araştırma için çalışma alanı"
+seoTitle: "Claude Science Nedir? Araştırmacılar İçin Rehber"
+description: "Claude Science, yaşam bilimleri araştırmacıları için Claude'un içinde analiz çalıştıran, veritabanı tarayan ve her adımı kaydeden beta çalışma alanıdır."
 eyebrow: "Uzmanlaşmış"
-lead: "Claude Science, araştırmacıların analiz çalıştırdığı, veritabanlarını taradığı ve her sonucun hangi kodla üretildiğini izlediği bir uygulama. Yeni bir model değil, beta durumunda ve ücretli planlarda."
+lead: "Claude Science, araştırmacıların analiz çalıştırdığı, veritabanlarını taradığı ve her sonucun hangi kodla üretildiğini izlediği bir çalışma alanı. Claude'un içinde, web ve masaüstünde yer alır. Yeni bir model değil, beta durumunda ve ücretli planlarda."
 heroImage: "/images/claude/science/hero.webp"
 heroAnimation: "science"
 heroAlt: "Claude Science için Türkçe örnek animasyon: bir araştırmacı tek hücre verisinin kümelenmesini istiyor, analiz adımları çalışıyor, hücre tipi haritası çıkıyor ve şeklin hangi kodla üretildiği kayıt altında gösteriliyor. Veriler kurgusaldır."
-availability: "Beta; macOS, Windows ve Linux'ta Pro, Max, Ultra, Team ve Enterprise planlarında. Team ve Enterprise'ta önce yönetici etkinleştirir. Free'de yok"
+availability: "Beta; Claude'un içinde (web ve masaüstü), Pro, Max, Ultra, Team ve Enterprise planlarında. Team ve Enterprise'ta önce yönetici etkinleştirir. Free'de yok"
 sourceUrl: "https://claude.com/product/claude-science"
 sourceTitle: "Claude Science (beta)"
 related:
@@ -17,12 +17,12 @@ related:
   - { label: "Gizlilik ve KVKK (wiki)", href: "/wiki/temeller/gizlilik-kvkk/" }
   - { label: "Türkiye'de Claude (wiki)", href: "/wiki/temeller/turkiyede-claude/" }
 order: 50
-lastUpdated: "2026-11-26"
+lastUpdated: "2026-12-19"
 ---
 
 ## Nedir?
 
-Claude Science, Anthropic'in bilimsel araştırma için hazırladığı bir uygulamadır. Anthropic'e göre bu bir model değil. Planınızdaki aynı Claude modellerini kullanır; yeni olan, modellerin etrafındaki araçlardır: bilimsel veritabanı bağlantıları, hesaplama ortamı yönetimi ve her sonucun izlenebilir kaydı.
+Claude Science, Anthropic'in bilimsel araştırma için hazırladığı bir çalışma alanıdır. 2 Aralık 2026'dan beri Claude'un içinde (web ve masaüstü) yer alır; önceki bağımsız uygulamaya erişim kapanıyor. Anthropic'e göre bu bir model değil. Planınızdaki aynı Claude modellerini kullanır; yeni olan, modellerin etrafındaki araçlardır: bilimsel veritabanı bağlantıları, hesaplama ortamı yönetimi ve her sonucun izlenebilir kaydı.
 
 Sıradan bir yapay zeka asistanı biyoloji hakkında konuşabilir, ama bir analiz hattını çalıştıramaz, kümelerde iş yönetemez ve önceki oturumda ne yapıldığını takip edemez. Claude Science bu boşluğu kapatmak için tasarlanmış. Uygulama genomik, tek hücre, proteomik, yapısal biyoloji, kemoinformatik gibi alanlarda hazır uzman ayarlarıyla gelir; 60'tan fazla bilimsel veritabanına doğrudan bağlanabilir. Kaynak sayfa, uygulamanın yaşam bilimleri alanında her ana dal için hazırlandığını söylüyor.
 
@@ -48,19 +48,19 @@ Claude Science geniş bir ofis aracı değil, uzman bir araştırma ortamıdır.
 
 ![Claude Science'ta kurgusal örnek veriden üretilmiş, doku etiketli hücre atlası ve hücre tipi belirteçleri grafiği](/images/claude/science/ornek-2.webp)
 
-Uygulama yaşam bilimleri için ayarlı. Muhasebe, satış veya yönetim gibi genel iş kullanımı için [Claude'un genel sayfasına](/claude/) bakmak daha doğru olur. Zamana'nın eğitim programları iş kullanıcıları içindir, bilimsel analiz iş akışı eğitimi vermez.
+Science yaşam bilimleri için ayarlı. Muhasebe, satış veya yönetim gibi genel iş kullanımı için [Claude'un genel sayfasına](/claude/) bakmak daha doğru olur. Zamana'nın eğitim programları iş kullanıcıları içindir, bilimsel analiz iş akışı eğitimi vermez.
 
 ## Nasıl başlarsınız?
 
 1. Planınızı kontrol edin: Pro, Max, Ultra, Team veya Enterprise gerekir. Team ve Enterprise'ta yönetici uygulamayı önce etkinleştirmelidir.
-2. Uygulamayı verinizin bulunduğu yere kurun: dizüstü bilgisayar, laboratuvar sunucusu, HPC giriş düğümü veya bulut sanal makinesi. Kurulum belgesi Anthropic'in dokümantasyonunda. macOS, Windows ve Linux desteklenir. Arayüze tarayıcınızdan bağlanırsınız.
+2. Science'a Claude'un içinden, web ya da masaüstü uygulamasından ulaşırsınız. Güncel erişim adımları için Anthropic'in Claude Science sayfasına bakın.
 3. Hesaplama için yerel çekirdek, SSH üzerinden Slurm kümeniz veya Modal hesabınızı bağlayın.
 4. Küçük bir proje ve elinizdeki mevcut betikle başlayın. Uygulama mevcut Python, R ve kabuk betiklerinizi okuyup çalıştırabilir, yeniden yazmanızı gerektirmez.
 5. Sonuçlarınızı yayından önce kendiniz doğrulayın. Arka plan denetçisi yardımcı olur, ama sorumluluk araştırmacıdadır.
 
 ## Hangi planda, nelere dikkat?
 
-- **Durum ve erişim:** Beta. Kaynağa göre macOS, Windows ve Linux'ta Pro, Max, Ultra, Team ve Enterprise planlarında kullanılabilir. Enterprise'ta SSO, SCIM, özel roller, kullanım analitiği, Compliance API ve uygulama özelliklerinin (connector, skill, uzak hesaplama, hafıza) yönetimi var. Yöneticilerin yaygınlaştırmadan önce belgeleri incelemesi öneriliyor.
+- **Durum ve erişim:** Beta. Claude'un içinde (web ve masaüstü) Pro, Max, Ultra, Team ve Enterprise planlarında kullanılabilir. Enterprise'ta SSO, SCIM, özel roller, kullanım analitiği, Compliance API ve uygulama özelliklerinin (connector, skill, uzak hesaplama, hafıza) yönetimi var. Yöneticilerin yaygınlaştırmadan önce belgeleri incelemesi öneriliyor.
 - **Akademik ve kâr amacı gütmeyen indirim:** Dünyadaki akademik ve kâr amacı gütmeyen araştırma kurumlarındaki aktif bilim insanları için indirimli bir Team planı var; uygunluk grubun baş araştırmacısı üzerinden doğrulanıyor. Türkiye'deki kurumların uygunluğu için kaynakta ayrı bir ifade yok, başvurmadan önce Anthropic'ten teyit alın. Kâr amaçlı şirketler, sözleşmeli araştırma kuruluşları ve sanayi Ar-Ge ekipleri için Team ve Enterprise planları öneriliyor.
 - **Veri gizliliği:** Uygulama sizin altyapınızda çalışır, ham veri kümeleri ve hesaplama yerelde kalır. Ancak komutlara dahil ettiğiniz içerik ve model cevapları Anthropic tarafından standart saklama kurallarıyla işlenir, yani yurt dışına gider. Hasta verisi veya kişisel veri içeren çalışmalarda KVKK ve etik kurul gereklilikleri önce gelir: [Gizlilik ve KVKK](/wiki/temeller/gizlilik-kvkk/). Ekibinize özel ihtiyaçlar için Anthropic satış ekibiyle görüşmeniz öneriliyor.
 - **Yeni model değil:** Kullanılan modeller planınızdaki Claude modelleridir. Mevcut uzman araçların yerine geçmez; onları bir arada kullandığınız bir tezgâhtır.

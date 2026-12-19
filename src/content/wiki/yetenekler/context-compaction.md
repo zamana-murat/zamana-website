@@ -7,7 +7,7 @@ tags:
   - context-window
   - compaction
   - token
-lastUpdated: "2026-11-26"
+lastUpdated: "2026-12-19"
 ---
 
 **Context window (bağlam penceresi), Claude'un tek bir konuşmada aynı anda "görebildiği" ve üzerinde çalışabildiği toplam metin miktarıdır.**
@@ -22,7 +22,7 @@ Güncel modellerde yaklaşık limitler (claude.ai sohbeti; ücretli planlarda fa
 
 | Model | Bağlam Penceresi | İngilizce metin karşılığı |
 |---|---|---|
-| Fable 5.1, Opus 5.5, Sonnet 5.5, Haiku 5.5, ayrıca Opus 5 ve Sonnet 5 | ~1.000.000 token | ~750.000 kelime / ~2.500 sayfa |
+| Fable 5.1 (eski sürüm), Opus 5.5, Sonnet 5.5, Haiku 5.5, ayrıca Opus 5 ve Sonnet 5 | ~1.000.000 token | ~750.000 kelime / ~2.500 sayfa |
 | Fable 5, Opus 4.8, 4.7, 4.6, Sonnet 4.6 | ~500.000 token | ~375.000 kelime / ~1.250 sayfa |
 | Diğerleri, ör. Claude Haiku 4.5 (legacy) | ~200.000 token | ~150.000 kelime / ~500 sayfa |
 

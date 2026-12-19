@@ -8,7 +8,7 @@ tags:
   - erp
   - entegrasyon
   - bt
-lastUpdated: "2026-11-26"
+lastUpdated: "2026-12-19"
 ---
 
 **Kısa cevap: çoğu zaman evet, ama "bağlayalım" demeden önce altı soruya cevap vermek gerekir.** "ERP'mizi, iç CRM'imizi Claude'a bağlayabilir miyiz, kim kurar, ne kadar sürer?" diye soran bir iş kullanıcısı ya da yönetici için izlenecek sıra aşağıda. Teknik kısım BT ekibinize ya da entegratörünüze düşer; sizin işiniz doğru soruları doğru sırayla sormaktır.
@@ -24,7 +24,7 @@ lastUpdated: "2026-11-26"
 
 Marmara Dağıtım'ın iç CRM'i dizinde yok; yerel bir yazılım olduğu için olması da beklenmez.
 
-**Türkiye'deki muhasebe yazılımları için not:** Logo, Mikro ve Netsis için resmi dizinde connector yok, Ekim 2026 taramamızda sağlayıcıların yayımladığı resmi bir [MCP](/wiki/sozluk/#mcp) sunucusu da bulamadık. Paraşüt için yalnızca resmi olmayan, topluluk yapımı bir sunucu var; muhasebe verinize erişeceği için onu önermiyoruz ([neden](/wiki/mcp/guvenlik/)). Bu araçlarda çoğu işi, programdan dışa aktarılan dosyayla görmek mümkün; ayrıntı [Türk İş Araçlarıyla Claude](/wiki/temeller/turk-is-araclari/) sayfasında. Yabancı kökenli bazı muhasebe yazılımlarının (QuickBooks, Xero) kendi connector'ı resmi dizinde var.
+**Türkiye'deki muhasebe yazılımları için not:** Logo, Mikro ve Netsis için resmi dizinde connector yok, Ekim 2026 taramamızda sağlayıcıların yayımladığı resmi bir [MCP](/wiki/sozluk/#mcp) sunucusu da bulamadık. Paraşüt için yalnızca resmi olmayan, topluluk yapımı bir sunucu var; muhasebe verinize erişeceği için onu önermiyoruz ([neden](/wiki/mcp/guvenlik/)). Bu araçlarda çoğu işi, programdan dışa aktarılan dosyayla görmek mümkün; ayrıntı [Türk İş Araçlarıyla Claude](/wiki/temeller/turk-is-araclari/) sayfasında. Yabancı kökenli bazı muhasebe yazılımlarının (QuickBooks, Xero) için resmi dizinde hazır bağlantı var.
 
 ## Adım 2: Sağlayıcının API'si ya da kendi MCP sunucusu var mı?
 
@@ -44,7 +44,7 @@ Claude'un bir sunucuya nasıl bağlandığı yolu belirler. İki ana yol var:
 | **Uzak sunucu + özel connector** | MCP sunucusu internetten erişilebilir bir adreste durur; Claude'a o adresi verirsiniz | Sistem zaten internete açıksa ya da güvenli biçimde açılabiliyorsa |
 | **Masaüstü uzantısı** | MCP sunucusu kullanıcının kendi bilgisayarında çalışır (`.mcpb` paketi) | Sistem yalnız ofis ağında ya da VPN arkasındaysa ve kullanıcılar o ağdayken çalışıyorsa |
 
-İki yol olmasının nedeni şu: uzak connector'lar Claude'un bulut altyapısından çağrılır, sizin bilgisayarınızdan ya da ofis ağınızdan değil. Yalnız iç ağdaki bir sunucuya bu yolla doğrudan ulaşılamaz. Ağ içindeki sunucuya tünelle bağlanma yolu bugün yalnız Managed Agents (API) tarafında, araştırma önizlemesi olarak var; claude.ai için değil.
+İki yol olmasının nedeni şu: uzak connector'lar Claude'un bulut altyapısından çağrılır, sizin bilgisayarınızdan ya da ofis ağınızdan değil. Yalnız iç ağdaki bir sunucuya bu yolla doğrudan ulaşılamaz. Ağ içindeki sunucuya tünelle bağlanma yolu (MCP tunnels) Enterprise'ta genel kullanımdadır; kurulum BT ekibinizin işidir.
 
 BT ekibinden ya da entegratörden şunları isteyin:
 

@@ -7,7 +7,7 @@ tags:
   - skills
   - cowork
   - uzmanlik
-lastUpdated: "2026-11-26"
+lastUpdated: "2026-12-19"
 ---
 
 **Skills, Claude'a belirli görev tipleri için hazır uzmanlık kazandıran önceden inşa edilmiş talimat setleridir.** Sohbette ve Cowork'te `/skill-adi` komutuyla çağrılır; Claude görevi tanırsa kendiliğinden de devreye alır.
@@ -60,7 +60,11 @@ Plugins, ilgili skill'leri + connector'ları + subagent'ları tek pakette kurar.
 | `productivity:memory-management` | Productivity | İki-katmanlı hafıza sistemi |
 | `productivity:task-management` | Productivity | Görev takibi (`TASKS.md` dosyasıyla, markdown tabanlı) |
 
-Yeni plugin'ler düzenli olarak ekleniyor. Örneğin 15 Eylül 2026'da Salesforce in Claude plugin'i (beta, 37 satış skill'i) çıktı: [haberi okuyun](/haberler/2026-09-15-salesforce-claude-icinde/). Eklenti ve bağlayıcıların toplandığı [Claude Marketplace](/haberler/2026-09-23-claude-marketplace/) de açıldı. Yukarıdaki plugin skill adları Anthropic'in resmi plugin deposunda (`anthropics/knowledge-work-plugins`) yer alır; depoda başka klasörler ve skill'ler de var, tablo seçmedir. Bağlayıcı tarafı için [MCP Bağlantı Listesi](/wiki/mcp/baglanti-listesi/) sayfasına bakın.
+Yeni plugin'ler düzenli olarak ekleniyor. Örneğin 15 Eylül 2026'da Salesforce in Claude plugin'i çıktı (15 Aralık 2026'da genel kullanıma açıldı): [haberi okuyun](/haberler/2026-09-15-salesforce-claude-icinde/). Eklenti ve bağlayıcıların toplandığı [Claude Marketplace](/haberler/2026-09-23-claude-marketplace/) de açıldı. Yukarıdaki plugin skill adları Anthropic'in resmi plugin deposunda (`anthropics/knowledge-work-plugins`) yer alır; depoda başka klasörler ve skill'ler de var, tablo seçmedir. Bağlayıcı tarafı için [MCP Bağlantı Listesi](/wiki/mcp/baglanti-listesi/) sayfasına bakın.
+
+## Plugins Sayfası
+
+Team'de Plugins sayfası 30 Kasım 2026'dan beri kademeli açılıyor, Enterprise'ta 7 Aralık'tan beri genel kullanımda. Plugin'leri tek yerden bulup kurarsınız; plugin'e Claude hesabınızla giriş de beta olarak eklendi. Plugins API (geliştirici tarafı) 14 Aralık'ta genel kullanıma açıldı.
 
 ## Rol Plugin'lerini Özelleştirme
 

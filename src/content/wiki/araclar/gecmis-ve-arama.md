@@ -7,7 +7,7 @@ tags:
   - gecmis
   - arama
   - export
-lastUpdated: "2026-11-26"
+lastUpdated: "2026-12-19"
 ---
 
 Claude'u haftalarca kullanan birinin sohbet geçmişi çabucak bir bilgi arşivine dönüşür. Düzenlemezseniz değerli üretimleri bulamaz hale gelirsiniz.
@@ -48,6 +48,10 @@ Projects şunları sağlar:
 - Arama proje bazlı daraltılabilir
 
 Ayrıntı için [Projects](/wiki/araclar/projects/) sayfasına bakın.
+
+## Library ve Explore
+
+Library (14 Aralık 2026, Free, Pro, Max ve Ultra; web ve masaüstü) sohbetlerinizi ve artifact'lerinizi tek yerde listeler; eski bir tablo ya da belgeyi sohbetlerin arasında aramak zorunda kalmazsınız. Pro, Max ve Ultra'da sohbetleri özel bir projeye taşımak da mümkün (beta). Team ve Enterprise'ta Explore (beta), iş arkadaşlarınızın paylaştığı artifact'leri bulabileceğiniz sayfadır. Artifact'ler için bkz. [Artifacts](/wiki/yetenekler/artifacts/).
 
 ## Silme
 

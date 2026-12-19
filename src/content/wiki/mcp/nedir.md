@@ -7,7 +7,7 @@ tags:
   - plugins
   - connector
   - standart
-lastUpdated: "2026-11-26"
+lastUpdated: "2026-12-19"
 ---
 
 **MCP (Model Context Protocol), Claude'un dış servislere bağlanmasını sağlayan açık bir standarttır.**
@@ -62,7 +62,7 @@ Tek tıkla hepsi kurulur, ayrı ayrı uğraşmazsınız.
 - **Şirket içi özel sistemler** (yalnız ofis ağında duran ERP, iç CRM) sohbet ve Cowork içinde ancak iki yolla bağlanır:
   1. Sistemin MCP sunucusu internetten erişilebilir hale getirilir (güvenlik duvarında Anthropic'in yayımladığı adres aralığına izin verilir), ya da
   2. Sunucu, kullanıcının bilgisayarında çalışan bir **masaüstü uzantısı** olur.
-- Yalnızca iç ağdaki ya da VPN arkasındaki bir sunucuya, doğrudan uzak connector olarak ulaşılamaz. Ağ içindeki özel MCP sunucusuna tünelle bağlanma yolu bugün yalnız Managed Agents (API) tarafında ve araştırma önizlemesi (research preview) olarak var, claude.ai için değil.
+- Yalnızca iç ağdaki ya da VPN arkasındaki bir sunucuya, doğrudan uzak connector olarak ulaşılamaz. Ağ içindeki özel MCP sunucusuna tünelle bağlanma yolu (MCP tunnels) Enterprise'ta genel kullanımdadır; ayrıntı aşağıdaki "MCP'de Yeni" bölümünde.
 
 > **BT ekibi / Geliştiriciler için.** Anthropic'in giden (outbound) IPv4 aralığı `160.79.104.0/21`'dir; bu aralık güvenlik duvarında izin listesine alınır, eski `34.162.x.x` adresleri kaldırılır. Güncel aralık için Anthropic'in IP adresleri sayfasına bakın. Yerel (Desktop) MCP sunucusu bu kuralın dışındadır, çünkü kullanıcının bilgisayarında çalışır. Özel connector'ın sunucusu herkese açık internetten erişilebilir olmalıdır.
 
@@ -70,7 +70,7 @@ Kendi sisteminizi bağlamak istiyorsanız karar akışı [Şirket Sistemini Clau
 
 Resmi dizinde 1.000'den fazla connector bulunur; [Claude Marketplace](/haberler/2026-09-23-claude-marketplace/) ise connector'ları ve eklentileri tek yerde toplar. Kurumsal değerlendirme için [Claude Marketplace (Kurumsal)](/kurumsal/marketplace/) sayfası var.
 
-API'si olmayan dahili programlar için [Computer Use](/wiki/yetenekler/computer-use/) bir alternatif olabilir. Yalnızca Pro, Max ve Ultra planlarında, masaüstü uygulamasında (Cowork ve Claude Code içinde) çalışır ve beta aşamasındadır; Team ve Enterprise'ta yoktur.
+API'si olmayan dahili programlar için [Computer Use](/wiki/yetenekler/computer-use/) bir alternatif olabilir. Pro, Max ve Ultra planlarında, masaüstü uygulamasında (Cowork ve Claude Code içinde) çalışır ve beta aşamasındadır; Team ve Enterprise'ta yalnız Claude Code içinde, kademeli olarak açılıyor.
 
 ## MCP Açık Bir Standart: Ne Demek?
 
@@ -103,6 +103,12 @@ Team ve Enterprise planlarında kuruluş sahibi, çalışanların kuracağı plu
 - Enterprise'ta ek olarak departman gruplarına göre farklı kurallar tanımlanabilir (örn. Hukuk'ta isteğe bağlı, Mühendislik'te otomatik)
 
 Cowork ve Skills'in kuruluşta açık olması gerekir. Bu, büyük şirketler için KVKK açısından denetlenebilir bir dağıtım modeli kurmayı kolaylaştırır; ama tek başına KVKK uyumu sağlamaz.
+
+## MCP'de Yeni: Skills, Tasks, Elicitation ve Tunnels
+
+MCP sunucuları araçların yanında **skill** de taşıyabilir (Skills over MCP, public beta; Pro, Max ve Ultra'da varsayılan açık, Team'de yönetici açınca). Uzun süren işler için **Tasks** ve Claude'un işin ortasında size soru sorabilmesi için **Elicitation** genel kullanımda (Pro, Max, Ultra; Team ve Enterprise'ta kademeli). Özel ağdaki sunuculara giden **MCP tunnels** 16 Aralık 2026'da Enterprise'ta genel kullanıma açıldı.
+
+> **Geliştiriciler için:** Tasks, aracın hemen yanıt vermek yerine bir görev kimliği döndürüp sonucu sonra bildirmesini sağlar; Elicitation, sunucunun kullanıcıdan yapılandırılmış girdi istemesine izin verir. MCP tunnels, kurum ağından tek bir giden bağlantı kuran hafif bir ağ geçidiyle çalışır; gelen güvenlik duvarı kuralı ya da genel uç nokta gerekmez.
 
 ## Pratik Yaklaşım
 

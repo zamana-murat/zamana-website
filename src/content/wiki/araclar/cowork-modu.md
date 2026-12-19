@@ -6,7 +6,7 @@ tags:
   - cowork
   - claude-desktop
   - arac
-lastUpdated: "2026-11-26"
+lastUpdated: "2026-12-19"
 ---
 
 Cowork'ün ne olduğunu kısaca görmek isterseniz [Claude Cowork ürün tanıtımına](/claude/cowork/) bakın; burada nasıl kullanılacağını adım adım anlatıyoruz.
@@ -19,9 +19,9 @@ Cowork, Claude'u sohbet arayüzünden tam bir çalışma ortamına çeviren öze
 
 - **Masaüstü (macOS, Windows, Linux):** tüm ücretli planlarda. Enterprise'da yönetici etkinleştirmesi gerekebilir. Linux'ta Cowork için en az 8 GB RAM ve KVM desteği gerekir, bkz. [Claude Desktop](/wiki/araclar/claude-desktop/).
 - **Web ve mobil:** beta; Pro, Max, Ultra ve Team planlarında, Enterprise'da yönetici açtıysa. Connector'lar, skill'ler, zamanlanmış görevler ve cihazlar arası devam var; yerel dosya erişimi ve tarayıcı kullanımı kısmidir (masaüstü uygulaması açık olmalı).
-- **Telefondan görev:** Pro, Max, Ultra ve Team'de otomatik açık, Enterprise'ta kurum isterse açılır; görev bulutta sürer. Eski Dispatch ayrıdır ve yeni kullanıcıya kapalıdır, bkz. [Claude Mobil](/wiki/araclar/claude-mobil/).
+- **Telefondan görev:** Pro, Max, Ultra ve Team'de otomatik açık, Enterprise'ta kurum isterse açılır; görev bulutta sürer. Eski Dispatch özelliği 11 Aralık 2026'da kapandı, bkz. [Claude Mobil](/wiki/araclar/claude-mobil/).
 - **Claude in Chrome'daki Cowork tabanlı yan panel:** Max, Ultra ve Team'de, Pro'ya kademeli yayılıyor; Enterprise'ta yönetici açtıysa.
-- **Computer use:** beta (ilk çıkışta research preview); yalnız Pro, Max ve Ultra'da, masaüstü uygulamasında Cowork ve Claude Code içinde. Team ve Enterprise'ta yok. Ayrıntı: [Computer Use](/wiki/yetenekler/computer-use/).
+- **Computer use:** beta (ilk çıkışta research preview); yalnız Pro, Max ve Ultra'da, masaüstü uygulamasında Cowork ve Claude Code içinde. Cowork'te Team ve Enterprise'ta yok; Claude Code içinde ise 4 Aralık 2026'dan beri Team ve Enterprise'ta kademeli (beta). Ayrıntı: [Computer Use](/wiki/yetenekler/computer-use/).
 - **Yerleşik tarayıcı (masaüstü, 26 Ağustos 2026):** Claude, sizin sekmelerinize ve şifrelerinize dokunmayan kendi tarayıcısıyla Cowork yan panelinde sitelerde gezip form doldurabiliyor. Pro, Max, Ultra ve Team'de; Enterprise'ta yönetici Organization settings'ten yönetir. Ayrıntı: [Cowork'e kendi tarayıcısı geldi](/haberler/2026-08-26-cowork-yerlesik-tarayici/).
 
 Free planda Cowork yoktur. Hafıza 25 Ağustos 2026'dan beri sohbet ve Cowork arasında ortaktır, bkz. [Memory](/wiki/yetenekler/memory/).
@@ -84,8 +84,8 @@ Claude Design, Slides ve Docs ürünleri de bu ailede yer alır; 8 Ekim 2026'dan
 ### Scheduled Tasks (Zamanlanmış Görevler)
 Sizin başlatmanıza gerek kalmadan belirli aralıklarla (günlük, haftalık, aylık) çalışan otomasyonlardır. Pazartesi sabah brifinginiz, Cuma akşam ekip raporu, siz bir şey yapmadan hazırlanır.
 
-### Telefondan Görev (ve eski Dispatch)
-Telefonunuzdan bir görev gönderirsiniz, Claude bulutta çalışır ve sonucu hazırlar; dizüstünüz kapalı olsa da iş sürer. Pro, Max, Ultra ve Team'de otomatik açık, Enterprise'ta kurum isterse açılır. Eski Dispatch (görevi masaüstünüzdeki Claude'a yaptıran eşleştirme) bazı Pro, Max ve Ultra hesaplarında sınırlı beta olarak kalıyor ve yeni kullanıcılara kapalı. Ayrıntı: [Claude Mobil: telefondan görev](/wiki/araclar/claude-mobil/).
+### Telefondan Görev
+Telefonunuzdan bir görev gönderirsiniz, Claude bulutta çalışır ve sonucu hazırlar; dizüstünüz kapalı olsa da iş sürer. Pro, Max, Ultra ve Team'de otomatik açık, Enterprise'ta kurum isterse açılır. Ayrıntı: [Claude Mobil: telefondan görev](/wiki/araclar/claude-mobil/).
 
 ### Subagent Koordinasyonu
 Karmaşık görevlerde Claude birden fazla alt ajan başlatabilir: biri araştırır, diğeri taslak yazar, üçüncüsü dosyaları kontrol eder. Sonuçlar tek çıktıda birleştirilir. Aynı mantık Claude Code'da da genel kullanıma açık alt ajanlar olarak vardır, bkz. [Alt Ajanlar](/wiki/yetenekler/agents-subagents/).
@@ -175,7 +175,7 @@ Claude yalnızca çalışanın izin verdiği araçları, çalışanın açıklad
 - [Talimat ve Hafıza Yerleri](/wiki/claude-md/memory-yonetimi/): Profil talimatı, proje, klasör ve hafıza karşılaştırması
 - [Skills](/wiki/yetenekler/skills/): Cowork'teki yetenek paketleri
 - [MCP Bağlantı Listesi](/wiki/mcp/baglanti-listesi/): Cowork'te kullanılabilen connector'lar
-- [Claude Mobil](/wiki/araclar/claude-mobil/): Telefondan görev, mobil Cowork ve Dispatch
+- [Claude Mobil](/wiki/araclar/claude-mobil/): Telefondan görev ve mobil Cowork
 - [Scheduled Tasks](/wiki/araclar/scheduled-tasks/): Zamanlanmış otomasyonlar
 - [Pilot ve Yaygınlaştırma](/wiki/temeller/pilot-ve-yayginlastirma/): Cowork'ü ekipte denemek ve kurum geneline açmak
 - [Takım ve Admin](/wiki/temeller/takim-ve-admin/): Team ve Enterprise'ta Cowork'ün yönetici ayarları

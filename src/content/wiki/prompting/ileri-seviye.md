@@ -8,7 +8,7 @@ tags:
   - xml-tags
   - few-shot
   - prompt-chaining
-lastUpdated: "2026-11-26"
+lastUpdated: "2026-12-19"
 ---
 
 [Prompting temel ilkelerini](/wiki/prompting/temel-ilkeler/) oturtmuş bir çalışan, günlük iş çıktılarının büyük bölümünü zaten karşılar. İleri teknikler kalan farkı kapatır: karmaşık girdiyi düzenler, uzun işi parçalar, çıktıyı göndermeden önce sınar.
@@ -72,7 +72,7 @@ Claude'a iyi çıktının nasıl göründüğünü **tarif etmek** yerine **gös
 
 ## 3. Zincirleme Düşünme: Güncel Modellerde Ne Değişti?
 
-Eskiden karmaşık işlerde "adım adım düşün" demek ana kaldıraçtı. Güncel modellerde (Haiku 5.5, Sonnet 5.5, Opus 5.5, Fable 5.1) Thinking claude.ai'de **kapatılamıyor**; yani akıl yürütme zaten çalışıyor. Anthropic'in rehberi Thinking açıkken elle yazılmış adım planı yerine **genel talimatı** önerir: Claude'un akıl yürütmesi çoğu zaman sizin tarif edeceğiniz adımları aşıyor.
+Eskiden karmaşık işlerde "adım adım düşün" demek ana kaldıraçtı. Güncel modellerde (Haiku 5.5, Sonnet 5.5, Opus 5.5) Thinking claude.ai'de **kapatılamıyor**; yani akıl yürütme zaten çalışıyor. Anthropic'in rehberi Thinking açıkken elle yazılmış adım planı yerine **genel talimatı** önerir: Claude'un akıl yürütmesi çoğu zaman sizin tarif edeceğiniz adımları aşıyor.
 
 **Zayıf (adımları siz dayatıyorsunuz):**
 > *"Önce şunu hesapla, sonra bunu karşılaştır, sonra üçüncü adımda..."*

@@ -18,7 +18,7 @@ related:
   - { label: "Gizlilik ve KVKK (wiki)", href: "/wiki/temeller/gizlilik-kvkk/" }
   - { label: "Fatura, KDV ve stopaj (wiki)", href: "/wiki/temeller/fatura-ve-kdv/" }
 order: 0
-lastUpdated: "2026-11-26"
+lastUpdated: "2026-12-19"
 ---
 
 ## Claude Enterprise nedir?
@@ -43,13 +43,15 @@ Anthropic'in sayfasına göre Enterprise'da tek koltuk şunları kapsar:
 - **Sohbet:** Araştırma, yazım, analiz ve fikir geliştirme için günlük çalışma ortağı.
 - **Cowork:** Dosyalarınıza ve araçlarınıza bağlanıp çok adımlı işi arka planda yürüten ve bitmiş bir çıktı teslim eden Claude. Enterprise'da yöneticinin açması gerekebilir.
 - **Claude Code:** Yazılım ekipleri için kodlama ajanı. Kurumsal tarafı [Kurumlar için Claude Code](/kurumsal/claude-code/) sayfasında.
-- **Claude Design, Slides ve Docs:** 15 Ekim 2026'dan beri Enterprise'da varsayılan açık (HIPAA etkin kuruluşlar hariç); yönetici Organization settings > Artifacts altından kapatabilir. Dashboards (beta) Enterprise'da yönetici açana kadar kapalı; Motion da Team ve Enterprise'da beta.
-- **Microsoft 365, Google Workspace ve Chrome:** Excel, Word ve PowerPoint eklentileri, Outlook eklentisi (beta), Google Docs, Sheets ve Slides eklentisi (beta) ve Chrome uzantısı. Chrome'da yönetici site izin ve engel listesi tanımlar.
+- **Claude Design, Slides ve Docs:** 15 Ekim 2026'dan beri Enterprise'da varsayılan açık (HIPAA etkin kuruluşlar hariç); yönetici Organization settings > Artifacts altından kapatabilir. Dashboards (beta) ve Motion (genel kullanımda) Enterprise'da yönetici açana kadar kapalı. Sheets ve Whiteboards da genel kullanımda.
+- **Microsoft 365, Google Workspace ve Chrome:** Excel, Word ve PowerPoint eklentileri, Outlook eklentisi, Google Docs, Sheets ve Slides eklentisi (beta) ve Chrome uzantısı. Chrome'da yönetici site izin ve engel listesi tanımlar.
 - **Bağlayıcılar ve skill'ler:** Google Drive, Gmail, Slack, Microsoft 365 gibi araçlara bağlanma, şirkete özel bağlayıcı ve skill tanımlama. Slack'te Claude'u etiketlemek (@Claude) de Team ve Enterprise'a özel.
 - **Claude Security (beta):** Kod depolarını güvenlik açığına karşı tarayıp düzeltme önerisi hazırlayan ürün yalnız Enterprise'da; yönetici panelinden açılır. Ayrıntı [Claude Security](/claude/security/) sayfasında.
-- **Claude Science (beta):** Araştırma ekipleri için masaüstü uygulaması; Enterprise'da yönetici etkinleştirir.
+- **Claude Science (beta):** Araştırma ekipleri için Claude'un içinde (web ve masaüstü) yer alan çalışma alanı; Enterprise'da yönetici etkinleştirir.
 
-İki not: Hafıza özelliği Team ve Enterprise'da varsayılan olarak kapalı gelir, açıp açmamak yöneticinin kararıdır. Claude'un bilgisayarı doğrudan kullanması (computer use) şu an yalnız Pro, Max ve Ultra'da var, Enterprise'da yok.
+İki not: Hafıza özelliği Team ve Enterprise'da varsayılan olarak kapalı gelir, açıp açmamak yöneticinin kararıdır. Claude'un bilgisayarı doğrudan kullanması (computer use) Cowork ve masaüstünde yalnız Pro, Max ve Ultra'da var. Claude Code içinde ise Team ve Enterprise'ta beta olarak kademeli açılıyor.
+
+Yeni Projects (paralel iş parçacıkları) Team ve Enterprise'ta beta; Owner Organization settings > Projects'ten açar, eski projeler çalışmaya devam eder. Auto model yönlendirici (beta) uygun Enterprise kuruluşlarında yönetici açınca her yeni sohbet için modeli ve çaba düzeyini seçer.
 
 ## Yönetim ve güvenlik kontrolleri
 
@@ -57,10 +59,11 @@ Enterprise'ı Team'den ayıran asıl şey bu katman. BT ve bilgi güvenliği bir
 
 ![Claude Enterprise yönetici panelinin Türkçe çizimi: kimlik ve erişim, kayıt ve görünürlük, veri kontrolleri ve ağ kontrolleri başlıkları altında SSO, SCIM, rol bazlı erişim, denetim kaydı, Compliance API, özel veri saklama ve IP izin listesi](/images/kurumsal/index/kontroller.webp)
 
-- **Kimlik ve erişim:** SSO (SAML) ve alan adı sahiplenme, SCIM ile otomatik kullanıcı açma ve kapatma (SSO ve SCIM Team'de de var), rol bazlı erişim (RBAC), özel roller ve model yetkilendirme.
+- **Kimlik ve erişim:** SSO (SAML) ve alan adı sahiplenme, SCIM ile otomatik kullanıcı açma ve kapatma (Team'de SSO ve JIT var, SCIM yok), rol bazlı erişim (RBAC), özel roller ve model yetkilendirme.
 - **Kayıt ve görünürlük:** Denetim kaydı (audit log), OpenTelemetry ile izleme, kullanım analitiği, Analytics API ve raporlar. Compliance API ile sohbet, dosya, Cowork ve Claude Code oturum içeriği programatik olarak çekilebilir. Compliance API yalnız Enterprise'da var, Team'de yok.
 - **Veri kontrolleri:** Özel veri saklama süresi, müşteri yönetimli şifreleme anahtarı, yalnız ABD'de işleme (US-only inference) seçeneği.
 - **Ağ ve bağlayıcı yönetimi:** IP izin listesi, kişisel ya da şirket dışı Claude hesaplarına erişimi ağ düzeyinde engelleme, hangi bağlayıcının kimde açık olacağına ve araç bazında izinlere dair merkezi yönetim.
+- **Aralık 2026 güncellemeleri:** Güvenlik merkezi 9 Aralık'ta genel kullanıma açıldı. Birden çok kimlik sağlayıcı genel kullanımda, birleşik Claude'da müşteri yönetimli anahtar (CMEK) kullanılabiliyor, MCP tunnels Enterprise'ta genel kullanımda. Web araması yeni kuruluşlarda varsayılan açık; mevcut kuruluşlarda 15 Ocak 2027'de açılıyor. İstemeyen yönetici Organization settings > Capabilities'te "Keep disabled" seçer.
 - **Kasım 2026 güvenlik güncellemesi:** Anthropic 5 Kasım 2026'da Enterprise'a ayarları önerilen yapılandırmayla karşılaştıran bir güvenlik merkezi, istem ve araç çağrılarını kurumun kendi güvenlik aracından geçiren çıkarım kancaları (genel kullanımda), birden çok kuruluşu tek konsoldan yönetme ve Cowork için uç nokta koruma (EDR) desteği (beta) ekledi; projelere etiket verip harcamayı izleme de beta olarak geldi. Ayrıntı: [haberimiz](/haberler/2026-11-05-claude-enterprise-guvenlik-guncellemeleri/).
 - **Uyum:** Anthropic'in sayfası SOC 2, ISO 27001, GDPR ve CCPA uyumunu listeliyor. Sağlık verisi işleyen kurumlar için HIPAA yapılandırması (BAA ile) Enterprise'da var. Bunlar ABD ve AB çerçeveleridir, Türkiye'ye özgü bir sertifika ya da onay anlamına gelmez.
 

@@ -8,7 +8,7 @@ tags:
   - caba
   - opus
   - hiz
-lastUpdated: "2026-11-26"
+lastUpdated: "2026-12-19"
 ---
 
 **Claude Effort, Claude'un bir göreve ne kadar "çaba" harcayacağını sizin belirlemenizi sağlayan ayardır.** [Modeller](/wiki/temeller/modeller/) sayfasındaki güncel model ailesinin çoğunda vardır; Haiku 4.5 (legacy) desteklemez; Haiku 5.5 dahil yeni modellerde vardır.
@@ -49,7 +49,7 @@ Effort seçimi Haiku 5.5, Sonnet 5.5, Opus 5.5, Fable 5.1, Opus 5, Sonnet 5, Fab
 
 İstediğiniz birleşimi seçersiniz. Örneğin hızlı bir çeviri için Low, bir yatırım sunumunun mantık denetimi için High ve Thinking açık.
 
-**Önemli ayrıntı:** Haiku 5.5, Sonnet 5.5, Opus 5.5, Fable 5.1 ve Opus 5'te claude.ai'de Thinking **kapatılamaz**. Anahtarı bulamıyorsanız hata değildir, o modelde zaten hep açıktır. Bu durumda tek kaldıracınız Effort'tur.
+**Önemli ayrıntı:** Haiku 5.5, Sonnet 5.5, Opus 5.5 ve Opus 5'te claude.ai'de Thinking **kapatılamaz**. Anahtarı bulamıyorsanız hata değildir, o modelde zaten hep açıktır. Bu durumda tek kaldıracınız Effort'tur.
 
 **Kurumsal kullanıcılar için:** Enterprise'ta yönetici bir modeli ya da Effort kademelerini role göre gizleyebilir. Menüde bir kademeyi göremiyorsanız önce yöneticinize sorun. Ayrıntı: [Takım ve Admin](/wiki/temeller/takim-ve-admin/).
 
@@ -113,7 +113,7 @@ Pro, Max, Ultra, Team ve Enterprise'ta vardır. Free için belgelenmemiş.
 >
 > | Model | API varsayılanı | Claude Code varsayılanı |
 > |---|---|---|
-> | Fable 5.1 | high | high |
+> | Fable 5.1 (eski sürüm) | high | high |
 > | Opus 5.5 | medium | medium |
 > | Sonnet 5.5 | high | medium |
 > | Haiku 5.5 | medium | belgelenmemiş |

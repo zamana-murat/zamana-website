@@ -6,7 +6,7 @@ tags:
   - claude-md
   - takim
   - paylasimli
-lastUpdated: "2026-11-26"
+lastUpdated: "2026-12-19"
 ---
 
 [CLAUDE.md](/wiki/claude-md/nedir/) bireysel başlar, ama şirkette 6 kişi aynı yönergeyi paylaşmak istediğinde takım versiyonu gerekir. Aşağıda paylaşılan kural setinin nasıl kurulacağı, kimin edit edeceği ve sürümlerin nasıl yönetileceği var.
@@ -144,7 +144,7 @@ Risk: Şirket metni güncellendiğinde çalışan kopyasını güncellemezse esk
 
 ### B: Paylaşılan Projede Şirket, Profil Talimatında Bireysel
 
-[Projects](/wiki/araclar/projects/) içinde bir "Şirket Bilgisi" projesi açın ve şirket metnini proje talimatı ya da proje bilgisi olarak yükleyin. Çalışanın bireysel talimatı (Settings > General > "Instructions for Claude", ya da klasöründeki CLAUDE.md) ayrı kalır. (Projects 17 Eylül 2026'da yeniden tasarlandı; mevcut projeler olduğu gibi çalışıyor, yeni yapı kademeli açılıyor. Ayrıntı: [Projects yeniden tasarlandı](/haberler/2026-09-17-projects-yeniden-tasarlandi/).)
+[Projects](/wiki/araclar/projects/) içinde bir "Şirket Bilgisi" projesi açın ve şirket metnini proje talimatı ya da proje bilgisi olarak yükleyin. Çalışanın bireysel talimatı (Settings > General > "Instructions for Claude", ya da klasöründeki CLAUDE.md) ayrı kalır. (Projects 17 Eylül 2026'da yeniden tasarlandı; eski projeler olduğu gibi çalışıyor; Team ve Enterprise'ta yeni yapıyı owner Organization settings > Projects'ten açar, beta. Ayrıntı: [Projects yeniden tasarlandı](/haberler/2026-09-17-projects-yeniden-tasarlandi/).)
 
 Avantaj: Şirket metni güncellendiğinde tek noktada güncellenir.
 Dezavantaj: Çalışan her sohbette doğru proje altında olduğundan emin olmalı.

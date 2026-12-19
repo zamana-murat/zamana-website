@@ -7,7 +7,7 @@ tags:
   - egitim
   - akademi
   - okul
-lastUpdated: "2026-11-26"
+lastUpdated: "2026-12-19"
 ---
 
 Eğitim sektörü Türkiye'de geniş: üniversiteler, liseler ve ortaokullar, özel okullar, dershaneler, dil okulları, online kurs platformları, bireysel eğitmenler. Her birinde müfredat hazırlama, sınav üretme, ödev değerlendirme ve öğrenci iletişimi zaman alan, tekrar eden işlerdir. Claude bu işlerin her biri için taslak çıkarır.
@@ -234,9 +234,9 @@ Tek başına çalışan bir öğretmen, koç ya da kurs eğitmeni için Claude'u
 
 Eğitim için Anthropic'in ayrı programları var, ama hepsi Türkiye'de olduğu gibi geçerli değil:
 
-- **Claude for Education (yükseköğretim):** Kurum çapında plan; öğrenci, akademisyen ve personeli kapsar. Fiyat yayımlanmıyor, Anthropic'in eğitim ekibiyle görüşülerek alınıyor, bireysel satın alma yok. SSO ve yönetim paneli gibi kurumsal özellikler içerir. Bir Türk üniversitesinin bu programa alınıp alınmadığı doğrulanmadı; ülke kısıtı yazılı değil, ama Türkiye'den örnek de yok. Ayrıntı: [Yükseköğretim için Claude](/kurumsal/yuksekogretim/).
+- **Claude for Education (yükseköğretim):** Kurum çapında plan; öğrenci, akademisyen ve personeli kapsar. Fiyat yayımlanmıyor, Anthropic'in eğitim ekibiyle görüşülerek alınıyor, bireysel satın alma yok. SSO ve yönetim paneli gibi kurumsal özellikler içerir. Ülke kısıtı yazılı değil, ama Türkiye'den bilinen bir örnek de yok. Ayrıntı: [Yükseköğretim için Claude](/kurumsal/yuksekogretim/).
 - **Claude for Teachers (K-12):** Ücretsiz program yalnız ABD'deki okul ve eğitimciler için. Türkiye'deki öğretmen kendi hesabıyla başlar. Claude 18 yaş altı için ürün sunmaz, yani öğrenciler Claude hesabı açamaz; öğretmen kendi hazırlık işinde kullanır. Ayrıntı: [Öğretmenler için Claude](/kurumsal/ogretmenler/).
-- **Team plan for scientists:** Akredite üniversitelerde ve kâr amacı gütmeyen enstitülerde doğa bilimleri, matematik, bilgisayar bilimi ve mühendislik alanındaki araştırmacılara 12 ay promosyonlu Team planı. Şirket ve sanayi Ar-Ge'si uygun değil. Türk üniversitesinin onaylanıp onaylanmadığı doğrulanmadı; başvuru sayfasından kendiniz deneyin.
+- **Team plan for scientists:** Akredite üniversitelerde ve kâr amacı gütmeyen enstitülerde doğa bilimleri, matematik, bilgisayar bilimi ve mühendislik alanındaki araştırmacılara 12 ay promosyonlu Team planı. Şirket ve sanayi Ar-Ge'si uygun değil. Türk üniversitelerinden bilinen bir onay yok; başvuru sayfasından kendiniz deneyin.
 - **Bireysel akademisyen:** Kurum planı yoksa bireysel planla başlanır. Yeni başlayana ilk ay Max öneriyoruz, çünkü Pro limitine çabuk çarpılıyor; zorunlu değil, Pro ile başlayıp gerekirse yükseltmek de olur, ikinci aydan kullanıma göre Pro'ya inilebilir. Atıf doğrulama, literatür ve makale yazımı için uygulamalı eğitim: [Akademisyenler programı](/programlar/akademisyenler/).
 
 Öğrenci verisi ve araştırma verisini planınızın veri ayarlarına göre değerlendirin; ticari planlarda (Team, Enterprise) girdiler varsayılan olarak model eğitiminde kullanılmaz, kişisel planlarda bu bir kullanıcı ayarıdır.

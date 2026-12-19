@@ -6,7 +6,7 @@ tags:
   - mcp
   - guvenlik
   - kvkk
-lastUpdated: "2026-11-26"
+lastUpdated: "2026-12-19"
 ---
 
 **[MCP](/wiki/mcp/nedir/), Claude'a sisteminize erişim verir.** Bu güç dikkatsiz kurulduğunda sorun yaratabilir: yetkisiz veri erişimi, beklenmedik silme işlemleri ve prompt injection saldırıları gibi. Ürün tarafındaki güvenlik çerçevesi için [Claude Güvenliği](/claude/security/) sayfasına bakın.
@@ -297,7 +297,7 @@ Bir sunucu yalnız kurum içi ağdan erişilebiliyorsa, claude.ai ve Cowork'teki
 Mayıs 2026'da Anthropic, Claude Managed Agents için iki seçenek duyurdu. Bunlar **API üzerinden ajan kuran BT ve geliştirici ekipleri içindir, claude.ai sohbeti için değildir** ([Managed Agents](/wiki/yetenekler/agents-subagents/)):
 
 - **Self-hosted sandbox (public beta):** Ajanın araç çalıştırdığı ortam kurumun kendi altyapısına ya da seçilen bir sağlayıcıya (Cloudflare, Daytona, Modal, Vercel) taşınabilir. Ajan döngüsü Anthropic altyapısında kalır; ağ politikaları ve denetim günlüğü kurumda kalır.
-- **MCP tunnels (research preview):** Kurum ağındaki özel MCP sunucusuna, tek bir giden bağlantı yapan hafif bir ağ geçidiyle ulaşılır; gelen güvenlik duvarı kuralı ve genel uç nokta gerekmez. Erişim form talebiyle verilir.
+- **MCP tunnels (Enterprise'ta genel kullanımda, 16 Aralık 2026):** Kurum ağındaki özel MCP sunucusuna, tek bir giden bağlantı yapan hafif bir ağ geçidiyle ulaşılır; gelen güvenlik duvarı kuralı ve genel uç nokta gerekmez. 
 
 **Değerlendirme açısından:** Bu seçenekler "veri Anthropic altyapısına çıkmadan iş yürütülebilir mi?" sorusuna **kısmi** bir cevaptır; ajan döngüsü yine Anthropic'tedir. Veri yerleşimi kaygısı yüksek kurumlar bunu hukuk ve BT ile birlikte değerlendirmelidir.
 

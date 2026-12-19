@@ -5,7 +5,7 @@ description: "Plugin, skill, komut ve bağlantıları tek pakette toplar. Hukuk,
 eyebrow: "Yetenek"
 lead: "Plugin, bir işin gerektirdiği skill'leri, komutları ve bağlantıları tek pakette toplar. Tek tıkla kurarsınız; Claude o role özgü bir uzman gibi çalışmaya başlar."
 heroAlt: "Claude Marketplace plugin listesi"
-availability: "Claude Code ve Cowork için. Plan kapsamının ayrıntısı için Anthropic yardım sayfasına bakın; Salesforce eklentisi tüm ücretli planlarda (beta)."
+availability: "Claude Code ve Cowork için. Plan kapsamının ayrıntısı için Anthropic yardım sayfasına bakın; Salesforce eklentisi Team ve Enterprise'ta genel kullanımda."
 sourceUrl: "https://claude.com/marketplace/plugins"
 sourceTitle: "Plugins | Claude Marketplace"
 related:
@@ -15,7 +15,7 @@ related:
   - { label: "Cowork Modu (wiki)", href: "/wiki/araclar/cowork-modu/" }
   - { label: "Hukuk departmanı için Claude (wiki)", href: "/wiki/departmanlar/hukuk/" }
 order: 9
-lastUpdated: "2026-11-26"
+lastUpdated: "2026-12-19"
 ---
 
 ## Nedir?
@@ -38,7 +38,7 @@ Anthropic'in resmî açık depoda yayımladığı bilgi çalışanı plugin'leri
 - **Satış:** Müşteri görüşmesi öncesi hazırlık (`sales:call-prep`), hesap araştırması (`sales:account-research`) ve ilk temas e-postası taslağı (`sales:draft-outreach`). İhracat odaklı bir ekip için potansiyel alıcıyı araştırıp Türkçe ya da İngilizce taslak çıkarmak.
 - **Pazarlama:** İçerik üretimi (`marketing:content-creation`) ve kampanya planı (`marketing:campaign-plan`).
 - **Operasyon:** Süreç belgesi (`operations:process-doc`) ve runbook (`operations:runbook`). Örneğin depo ya da sevkiyat sürecini adım adım yazdırmak.
-- **Salesforce kullanan ekipler:** Anthropic'in "Salesforce in Claude" eklentisi (15 Eylül 2026'dan beri beta) 37 satış skill'i getiriyor ve tüm ücretli planlarda sunuluyor.
+- **Salesforce kullanan ekipler:** Anthropic'in "Salesforce in Claude" eklentisi satış skill'lerine ek olarak Marketing, Revenue Cloud ve B2B Commerce skill'leri getiriyor. Team ve Enterprise planlarında genel kullanımda; yöneticiniz Salesforce'u kuruluş için bağlar, sonra eklentiyi siz eklersiniz.
 
 Bunların hiçbiri Türkiye'ye özel kurulmuş değildir. e-Fatura, KDV beyanı ya da Türk hukuku gibi yerel işler için paketi kendi şirketinize göre özelleştirmeniz gerekir; plugin içindeki talimatları düzenleyip kendi kurallarınızı ekleyebilirsiniz. Nasıl yapıldığı [wiki'deki Skills sayfasında](/wiki/yetenekler/skills/).
 
@@ -53,7 +53,7 @@ Kendi plugin'inizi yazmak ya da Marketplace'e göndermek isterseniz, sayfada "Su
 
 ## Hangi planda, nelere dikkat?
 
-**Plan.** Plugin'ler Claude Code ve Cowork üzerinden çalışır; bu yüzden Cowork'ün kapsamı belirleyicidir (ücretli planlarda, Free'de yok). Kuruluş içi özel plugin marketplace'ini Team ve Enterprise'ta yönetici kurar (Cowork ve Skills açık olmalı); gruplara göre farklı dağıtım yalnız Enterprise'ta. Her plugin'in plan kapsamını tek tek burada veremiyoruz; kurmadan önce Anthropic yardım merkezini kontrol edin. Plan ayrıntıları için [Planlar](/wiki/temeller/planlar/).
+**Plan.** Plugin'ler Claude Code ve Cowork üzerinden çalışır; bu yüzden Cowork'ün kapsamı belirleyicidir (ücretli planlarda, Free'de yok). Kuruluş içi özel plugin marketplace'ini Team ve Enterprise'ta yönetici kurar (Cowork ve Skills açık olmalı); gruplara göre farklı dağıtım yalnız Enterprise'ta. Plugins sayfası Team'de 30 Kasım'dan beri kademeli açılıyor, Enterprise'ta 7 Aralık'tan beri genel kullanımda. Intuit QuickBooks plugin'i de genel kullanımda. Her plugin'in plan kapsamını tek tek burada veremiyoruz; kurmadan önce Anthropic yardım merkezini kontrol edin. Plan ayrıntıları için [Planlar](/wiki/temeller/planlar/).
 
 **Güvenlik.** Üçüncü taraf bir plugin, kodu ve talimatları getirir. Kaynağını bilmediğiniz plugin'i kurmayın. Anthropic, 6 Ağustos 2026'dan itibaren Enterprise tarafında skill ve plugin için beta bir güvenlik taraması sunuyor. Kurumsal kullanımda hangi plugin'lerin onaylı olacağına IT ya da yönetici karar vermeli: [Takım ve Admin](/wiki/temeller/takim-ve-admin/).
 

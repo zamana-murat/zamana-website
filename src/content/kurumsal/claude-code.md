@@ -1,13 +1,13 @@
 ---
 title: "Kurumlar için Claude Code"
 seoTitle: "Kurumlar İçin Claude Code: Yönetim, Güvenlik, Fiyat"
-description: "Claude Code'u şirket genelinde açmak: merkezi politika, SSO ve SCIM, katkı metrikleri, kendi bulut hesabınızla kullanım, KVKK ve kaynak kod notları."
+description: "Claude Code'u şirket genelinde açmak: merkezi politika, SSO, katkı metrikleri, kendi bulut hesabınızla kullanım, KVKK ve kaynak kod notları."
 eyebrow: "Kurumsal"
 lead: "Claude Code, kod tabanınızı okuyup değişiklik yapan, test koşan ve değişiklik isteği açan bir kodlama ajanı. Kurumsal sürümde aynı araç; farkı, BT'nin onu merkezden yönetebilmesi, ölçebilmesi ve sınırlayabilmesi."
 heroImage: "/images/kurumsal/claude-code/hero.webp"
 heroAnimation: "claude-code"
 heroAlt: "Kurgusal Ege Tekstil'de geliştirici terminalde Claude Code'a ödeme kütüphanesini yeni sürüme taşımasını söylüyor; kuruluş politikası gizli anahtar dosyasının okunmasını engelliyor, Claude düzenleme öncesi izin istiyor, testler geçiyor ve değişiklik isteği açılıyor. Yanda yönetim paneli politikaları ve haftalık katkı sayısını gösteriyor."
-availability: "Tüm ücretli planlarda; kurumsal yönetim özellikleri Team ve Enterprise'da (SSO ve SCIM dahil); rol bazlı izin, denetim kaydı, özel veri saklama ve IP izin listesi yalnız Enterprise'da. Amazon Bedrock, Google Cloud (Gemini Enterprise Agent Platform, eski adı Vertex AI) ve Microsoft Foundry üzerinden de kullanılır"
+availability: "Tüm ücretli planlarda; kurumsal yönetim özellikleri Team ve Enterprise'da (SSO dahil; SCIM yalnız Enterprise'da); rol bazlı izin, denetim kaydı, özel veri saklama ve IP izin listesi yalnız Enterprise'da. Amazon Bedrock, Google Cloud (Gemini Enterprise Agent Platform, eski adı Vertex AI) ve Microsoft Foundry üzerinden de kullanılır"
 sourceUrl: "https://claude.com/product/claude-code/enterprise"
 sourceTitle: "Claude Code for Enterprise"
 related:
@@ -18,7 +18,7 @@ related:
   - { label: "Alt ajanlar (wiki)", href: "/wiki/yetenekler/agents-subagents/" }
   - { label: "Gizlilik ve KVKK (wiki)", href: "/wiki/temeller/gizlilik-kvkk/" }
 order: 10
-lastUpdated: "2026-11-26"
+lastUpdated: "2026-12-19"
 ---
 
 ## Nedir?
@@ -34,7 +34,7 @@ Anthropic'in sayfası dört yönetim özelliğini öne çıkarıyor:
 - **Katkı metrikleri:** Kullanım ve verim bir panoda görünür. Ölçüler arasında Claude Code yardımıyla açılan değişiklik istekleri ve gönderilen kod var.
 - **Sunucu tarafından yönetilen ayarlar:** Araç izinleri, dosya erişim kısıtları ve MCP sunucu ayarları kuruluş genelinde merkezden tanımlanır. Her geliştiricinin bilgisayarına ayrı ayrı cihaz yönetimi (MDM) yazılımıyla dağıtmak gerekmez.
 - **OpenTelemetry ile izleme:** Oturum etkinliği, token kullanımı ve maliyet, şirketin mevcut gözlem araçlarına gerçek zamanlı aktarılır.
-- **Erişim ve izinler:** SSO ve SCIM ile koltuk yönetimi ve otomatik kullanıcı açma ve kapatma Team'de de var. Enterprise'da buna rol bazlı izinler, özel roller ve denetim izleri eklenir.
+- **Erişim ve izinler:** SSO ve JIT ile koltuk yönetimi Team'de de var. SCIM ile otomatik kullanıcı açma ve kapatma yalnız Enterprise'ta. Enterprise'da buna rol bazlı izinler, özel roller ve denetim izleri eklenir.
 
 ![Claude Code yönetim panelinin Türkçe çizimi: solda araç izinleri, yasaklı dosyalar ve onaylı MCP sunucularından oluşan merkezi politika, sağda haftalık değişiklik isteği sayısı, etkin geliştirici sayısı ve ekip bazında token kullanımı](/images/kurumsal/claude-code/yonetim.webp)
 

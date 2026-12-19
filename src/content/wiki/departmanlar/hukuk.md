@@ -8,7 +8,7 @@ tags:
   - kvkk
   - ttk
   - sozlesme
-lastUpdated: "2026-11-26"
+lastUpdated: "2026-12-19"
 ---
 
 Hukukta Claude çok zaman kazandırabilir, ama bu departman en katı disiplini ister.
@@ -169,7 +169,7 @@ Büro pratiğinde öne çıkan işler:
 - **Arabuluculuk yazışması.** Başvuru metni, davet yazısı ve görüşme sonrası özet notları. Anlaşma ya da son tutanak metnini mutlaka avukat kontrol eder.
 - **Dilekçe ve içtihat çalışması.** Taslak ve araştırma notu hazırlanır; atıf yapılan karar ve madde numaraları resmî kaynaktan tek tek doğrulanır.
 
-Müvekkil verisini anonimleştirmeden girmeyin. Büro olarak Team ya da Enterprise öneriyoruz (merkezi kontrol, ticari veri ayarları); zorunlu değil, ama kişisel hesaplarda veri ayarları herkesin kendi elindedir. Enterprise'ta projelere müvekkil dosya numarası gibi etiketler verilip Claude harcaması etikete göre izlenebilir (6 Kasım 2026'dan beri beta; HIPAA, müşteri yönetimli anahtar ya da zero data retention kullananlar gibi bazı kuruluşlarda kullanılamaz) ([Proje Etiketiyle Maliyet Takibi](/wiki/temeller/takim-ve-admin/#proje-etiketiyle-maliyet-takibi-beta)). Hukuk bürolarına yönelik program için [Hukuk Büroları programı](/programlar/hukuk-burolari/) sayfasına bakın.
+Müvekkil verisini anonimleştirmeden girmeyin. Büro olarak Team ya da Enterprise öneriyoruz (merkezi kontrol, ticari veri ayarları); zorunlu değil, ama kişisel hesaplarda veri ayarları herkesin kendi elindedir. Enterprise'ta projelere müvekkil dosya numarası gibi etiketler verilip Claude harcaması etikete göre izlenebilir (proje etiketleri 18 Aralık 2026'dan beri genel kullanımda, maliyet kodu etiketi beta; HIPAA, müşteri yönetimli anahtar ya da zero data retention kullananlar gibi bazı kuruluşlarda kullanılamaz) ([Proje Etiketiyle Maliyet Takibi](/wiki/temeller/takim-ve-admin/#proje-etiketiyle-maliyet-takibi)). Hukuk bürolarına yönelik program için [Hukuk Büroları programı](/programlar/hukuk-burolari/) sayfasına bakın.
 
 Claude for Legal'in varsayılan playbook örnekleri ABD eyalet hukukuna (Delaware, New York, California) dayanır. Büro olarak kendi standart, yedek ve kabul edilemez maddelerinizi Türk hukukuna (TTK, Borçlar Kanunu, KVKK) göre playbook'a yazmanız gerekir; hazır kural setini olduğu gibi kullanmayın.
 

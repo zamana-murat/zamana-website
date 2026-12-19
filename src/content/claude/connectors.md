@@ -15,7 +15,7 @@ related:
   - { label: "MCP Güvenlik (wiki)", href: "/wiki/mcp/guvenlik/" }
   - { label: "Gizlilik ve KVKK (wiki)", href: "/wiki/temeller/gizlilik-kvkk/" }
 order: 8
-lastUpdated: "2026-11-26"
+lastUpdated: "2026-12-19"
 ---
 
 ## Nedir?
@@ -49,7 +49,7 @@ Kendi iç sistemleriniz (ERP, kendi CRM'iniz) için özel connector eklenebilir;
 
 ## Hangi planda, nelere dikkat?
 
-**Plan.** Connector'lar Free dahil tüm planlarda kullanılabilir. Team ve Enterprise'ta yönetici bazı connector'ları kapatabilir ya da kendisi etkinleştirmek isteyebilir. Pro'dan Team'e geçişte özel connector'ların yeniden eklenmesi gerekir.
+**Plan.** Connector'lar Free dahil tüm planlarda kullanılabilir. Team ve Enterprise'ta yönetici bazı connector'ları kapatabilir ya da kendisi etkinleştirmek isteyebilir. Free, Pro ve Max'te birden çok Google hesabı bağlayabilirsiniz (beta). Etkileşimli bağlayıcılar, araçların sonucunu sohbette arayüz olarak gösterir (tüm planlar). Pro'dan Team'e geçişte özel connector'ların yeniden eklenmesi gerekir.
 
 **Yetki ve güvenlik.** Claude, connector ile yalnız sizin hesabınızın görebildiğini görür. Yine de bir connector bağladığınızda o uygulamadaki veri Claude'un bağlamına girer. Yönetici olarak hangi connector'ların açılacağını bilinçli seçin; güvenlik çerçevesi için [MCP güvenlik sayfasına](/wiki/mcp/guvenlik/) bakın.
 

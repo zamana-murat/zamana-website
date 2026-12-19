@@ -1,14 +1,13 @@
 ---
 title: "Claude Mobil: iOS ve Android Uygulamaları"
 seoTitle: "Claude Mobil Uygulama: iOS ve Android Rehberi"
-description: "Claude'un iPhone ve Android uygulamaları, mobil Cowork ve telefondan görev verme, eski Dispatch. Kamera, sesli giriş ve masaüstüyle farkı."
+description: "Claude'un iPhone ve Android uygulamaları, mobil Cowork ve telefondan görev verme, Duet, Apple Watch. Kamera, sesli giriş ve masaüstüyle farkı."
 tags:
   - araclar
   - mobil
   - ios
   - android
-  - dispatch
-lastUpdated: "2026-11-26"
+lastUpdated: "2026-12-19"
 ---
 
 Claude'un mobil uygulamaları, masaüstü Claude'un cebinizdeki uzantısıdır. App Store ve Google Play'den ücretsiz indirilir ([resmi indirme bağlantıları](/claude-indir/)). Hesabınızla giriş yaptığınız anda sohbet geçmişiniz, [Projects](/wiki/araclar/projects/)'iniz ve aboneliğiniz aynen orada olur.
@@ -19,7 +18,7 @@ Mobil Claude, arada kalan zamanı işe çevirmenizi sağlar. Bekleme salonunda, 
 
 Tipik kullanımlar:
 
-- E-posta taslağı: telefonun klavye dikte özelliğiyle konuşup yazdırın, Claude düzgün bir e-posta hâline getirsin (Claude'un kendi sesli modunda Türkçe desteği doğrulanmadı, aşağıya bakın)
+- E-posta taslağı: telefonun klavye dikte özelliğiyle konuşup yazdırın, Claude düzgün bir e-posta hâline getirsin (Claude'un sesli modu da Türkçe konuşur, aşağıya bakın)
 - Fotoğraf çekip soru sorma: el yazısı not, kartvizit, tabela, ürün etiketi, makine ekranı
 - Toplantı öncesi hızlı brief: "Demirtaş Metal son altı ayda neler yaptı, bana üç dakikalık özet ver"
 - Yolda sohbete devam: masaüstünde başlattığınız konuşmayı telefonda devam ettirme
@@ -32,7 +31,7 @@ Mobil uygulamanın masaüstüne göre eksikleri belirgin. Karar verirken şu tab
 |---|---|---|
 | Sohbet, dosya yükleme | ✅ | ✅ |
 | [Projects](/wiki/araclar/projects/) erişimi | ✅ | ✅ |
-| Sesli giriş ([Voice Mode](/wiki/araclar/voice-mode/), beta, Türkçe doğrulanmadı) | ✅ | ✅ |
+| Sesli giriş ([Voice Mode](/wiki/araclar/voice-mode/), beta, Türkçe dahil) | ✅ | ✅ |
 | Kamera ile görsel | ✅ | Yok |
 | [Cowork](/wiki/araclar/cowork-modu/) | ✅ Beta (Pro, Max, Ultra, Team; Enterprise'da yönetici açtıysa; 7 Tem 2026'dan beri) | ✅ (tam sürüm masaüstünde) |
 | [Skills](/wiki/yetenekler/skills/) (.docx, .xlsx, .pptx üretme) | ✅ Mobil Cowork betasında var | ✅ |
@@ -49,9 +48,9 @@ Mobil Cowork 7 Temmuz 2026'dan beri beta olarak çalışıyor; telefondan görev
 
 Mobil uygulamada bir de sesli mod var (beta, tüm planlarda). Mikrofona basıp konuşursunuz, Claude sesle cevap verir; yazıya dökülmüş hâli de paralel olarak ekrana düşer. Kullanım, normal sohbet gibi planınızın limitinden düşer. Detay için [Voice Mode](/wiki/araclar/voice-mode/) sayfasına bakın.
 
-Türkçe notu: Voice mode'un Türkçe desteği doğrulanmadı. Bilinen dil listesinde Türkçe yoktu; yardım sayfası artık tam liste vermiyor, ayrıntı Voice Mode sayfasında. Claude yazılı Türkçeyi iyi anlar ve yazar; Türkçe konuşarak iş vermek için telefonun kendi klavye dikte özelliğini kullanın, metni Claude'a yazılı gönderin. Genel kalite için [Türkçe Performansı](/wiki/temeller/turkce-performansi/) sayfasına bakın.
+Türkçe notu: Sesli mod 17 Aralık 2026'dan beri 50 dili destekliyor ve Türkçe bu listede; İngilizce dışındaki diller beta. Kendi sesinizle ve kendi iş kelimelerinizle deneyin. Diktesiyle yazdırmak da seçenek olarak durur. Ayrıntı ve canlı çeviri: [Voice Mode](/wiki/araclar/voice-mode/#türkçe-sesli-mod-dikte-ve-canlı-çeviri). Genel kalite için [Türkçe Performansı](/wiki/temeller/turkce-performansi/) sayfasına bakın.
 
-İngilizce çalışıyorsanız sesli mod şu işlerde işe yarar:
+Sesli mod şu işlerde işe yarar:
 
 - Yürüyüş esnasında brainstorm
 - Toplantı sonrası "bana neyi konuştuğumuzu sözlü hatırlat" tarzı taze bellek aktarımı
@@ -69,15 +68,15 @@ Telefonun kamerasını doğrudan Claude'a açabilirsiniz. Pratik kullanımlar:
 
 Kameranın teknik tarafı için [Görsel ve Görüntü](/wiki/yetenekler/vision-image/) sayfasına bakın.
 
-## Telefondan görev: mobil Cowork ve Dispatch
+## Telefondan görev: mobil Cowork
 
-Telefondan iş vermenin bugünkü yolu Cowork'ün kendisi; eski Dispatch yalnız onu zaten kullananlarda kalıyor.
+Telefondan iş vermenin yolu Cowork'ün kendisi. Telefondan görev atma Pro, Max, Ultra ve Team planlarında otomatik açık, Enterprise'ta kurum isterse açılır. Görev bulutta çalışır, dizüstünüz kapalıyken de sürer. Mobil ve web Cowork 7 Temmuz 2026'dan beri beta (Pro, Max, Ultra, Team; Enterprise'da yönetici açtıysa): connector'lar, skill'ler, zamanlanmış görevler ve cihazlar arası devam mobilde çalışır. Bulut görevinin bilgisayarınızdaki dosyaya ne zaman ulaşabildiği [Cowork Modu](/wiki/araclar/cowork-modu/#hangi-planda-nerede-çalışır) sayfasında anlatılıyor. Mobilde [Scheduled Tasks](/wiki/araclar/scheduled-tasks/) hem izlenir hem kurulur: pazartesi sabah 09:00'da hazırlanan haftalık raporun bittiğini telefonunuzdan görürsünüz.
 
-Cowork'te telefondan görev (yeni kullanıcı için yol budur). Telefondan görev atma Pro, Max, Ultra ve Team planlarında otomatik açık, Enterprise'ta kurum isterse açılır. Görev bulutta çalışır, dizüstünüz kapalıyken de sürer. Mobil ve web Cowork 7 Temmuz 2026'dan beri beta (Pro, Max, Ultra, Team; Enterprise'da yönetici açtıysa): connector'lar, skill'ler, zamanlanmış görevler ve cihazlar arası devam mobilde çalışır. Bulut görevinin bilgisayarınızdaki dosyaya ne zaman ulaşabildiği [Cowork Modu](/wiki/araclar/cowork-modu/#hangi-planda-nerede-çalışır) sayfasında anlatılıyor. Mobilde [Scheduled Tasks](/wiki/araclar/scheduled-tasks/) hem izlenir hem kurulur: pazartesi sabah 09:00'da hazırlanan haftalık raporun bittiğini telefonunuzdan görürsünüz.
+Eski Dispatch özelliği 11 Aralık 2026'da kapandı, telefondan görev Cowork ile veriliyor.
 
-Dispatch (eski özellik, yeni kullanıcılara kapalı): Dispatch, telefonunuzla masaüstü bilgisayarınız arasında kalıcı bir konuşma hattı kurar: görevi telefondan yazarsınız, işi masaüstündeki Claude kendi dosya, plugin ve connector'larınızla yapar, sonucu telefona mesaj olarak alırsınız. Bazı Pro, Max ve Ultra hesaplarında sınırlı beta olarak duruyor; Anthropic'in yardım sayfasına göre yeni kullanıcılara açık değil, zaten kullanan hesaplar devam edebiliyor. Yardım sayfası yeni kullanıcıyı bu eşleştirme yerine bulutta Cowork'e yönlendiriyor. Yeni bir hesapta iş akışını Dispatch üzerine kurmayın; eğitimde ve ekip düzeninde telefondan görevi yukarıdaki Cowork yoluyla öğretin.
+Claude Duet: 21 Ekim 2026'da önizleme olarak başlayan Duet, ana Claude uygulamasından ayrı bir proaktif ajan uygulaması. 10 Aralık 2026'da araştırma önizlemesinden çıktı ve bekleme listesi kalktı. Kendi sanal makinesinde çalıştığı için telefonunuzun ya da bilgisayarınızın açık olması gerekmez; bağlı hesaplarınızı birkaç saatte bir kontrol eder, günlük özet gönderir ve yalnız dikkat gerektiren bir şey olduğunda yazar. Hafızanızı, skill'lerinizi ve bağlı uygulamalarınızı Claude hesabınızdan taşır. Mesaj göndermeden, ödeme yapmadan, belge imzalamadan ya da bir şey silmeden önce ne yapacağını gösterip onayınızı bekler; menkul kıymet alım satımı ve hesaplar arası para transferini onayla bile yapmaz. Pro, Max, Ultra ve Team planlarında, iOS, Android, Mac ve web'de kullanılabiliyor; Enterprise için özel beta talebi gerekiyor. Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre dışında 150'den fazla ülkede açık, Türkiye hariç tutulan ülkeler arasında değil. Kullanım plan limitinizden düşer. Team ve Enterprise'ta mobilde Duet sesli aramaları, kuruluşun mobil erişim ayarına bağlıdır. Kaynak: [Introducing Claude Duet](https://claude.com/resources/articles/claude-duet) (Anthropic).
 
-Claude Duet (research preview, şimdilik yalnız ABD): 21 Ekim 2026'da duyurulan Duet, ana Claude uygulamasından ayrı bir proaktif ajan uygulaması (iOS, Android ve claude.ai). Kendi sanal makinesinde çalıştığı için telefonunuzun ya da bilgisayarınızın açık olması gerekmez; bağlı hesaplarınızı birkaç saatte bir kontrol eder, günlük özet gönderir ve yalnız dikkat gerektiren bir şey olduğunda yazar. Hafızanızı, skill'lerinizi ve bağlı uygulamalarınızı Claude hesabınızdan taşır. Mesaj göndermeden, ödeme yapmadan, belge imzalamadan ya da bir şey silmeden önce ne yapacağını gösterip onayınızı bekler; menkul kıymet alım satımı ve hesaplar arası para transferini onayla bile yapmaz. Pro, Max ve Ultra'da (Team ve Enterprise'ta yok), Opus 5.5 ile çalışır, kullanım plan limitinizden düşer; erişim ABD'deki abonelerden başlayarak bekleme listesiyle açılıyor. Türkiye'den kullanılabilirliği belirsiz, iş akışınızı ona göre kurmayın. Kaynak: [Introducing Claude Duet](https://claude.com/resources/articles/claude-duet) (Anthropic).
+Apple Watch uygulaması 1 Aralık 2026'dan beri tüm planlarda genel kullanımda. iPhone, iPad ve Android için ana ekran widget'ı Pro, Max ve Ultra'da beta (14 Aralık 2026).
 
 ### Ne tür görevler atılır?
 
@@ -89,17 +88,9 @@ Masaüstünde otururken Claude'a söyleyeceğiniz her şeyi telefondan da söyle
 - *"Haftalık operasyon raporunu çalıştır"*: önceden kurduğunuz zamanlanmış görevi tetikler
 - *"Ege Tekstil toplantı notlarından PowerPoint sunum yap"*: pptx skill'i ile dosyayı üretir
 
-Telefondan konuşarak iş vermek istiyorsanız Türkçe için klavye diktesini kullanın; sesli modun Türkçe desteği doğrulanmadı. Sesli mod birleşik Claude arayüzünde görevlerde de çalışır, ayrı Cowork ve Claude Code ekranlarında ise yalnız dikte vardır, bkz. [Voice Mode](/wiki/araclar/voice-mode/).
+Telefondan konuşarak iş vermek istiyorsanız sesli modu ya da telefonun klavye diktesini kullanabilirsiniz. Sesli mod birleşik Claude arayüzünde görevlerde de çalışır, ayrı Cowork ve Claude Code ekranlarında ise yalnız dikte vardır, bkz. [Voice Mode](/wiki/araclar/voice-mode/).
 
-### Dispatch gereksinimleri ve sınırlar (yalnız mevcut kullanıcılar)
-
-- Pro, Max veya Ultra aboneliği ve halihazırda Dispatch erişimi olan bir hesap
-- Güncel Claude Desktop (macOS ve Windows; yardım sayfası Linux'u da listeliyor) ve güncel mobil uygulama
-- Masaüstü bilgisayar açık ve uyanık, Claude Desktop çalışır durumda olmalı. Bilgisayar uyursa veya uygulama kapanırsa Dispatch'e gönderilen görevler çalışmaz
-- Dakikadan birkaç saate kadar süren görevler için uygundur, gerçek zamanlı izleme gereken işler için değil
-- Kurulum bir kez yapılır (yaklaşık 5 dakika): Cowork'te "Dispatch" bölümünden başlatılır, ekrandaki QR kodu telefonla taramanız yeterlidir
-
-Güvenlik notu: Telefondan gönderdiğiniz görev (Cowork ya da Dispatch), masaüstünüzdeki dosyalara ve bağlı connector'lara erişir. Telefonunuzu kilitsiz bırakmayın, görevleri yazarken içine gereksiz kişisel veri koymayın ve masaüstünde hangi klasörü Claude'a açtığınızı bilin. Genel çerçeve için [Gizlilik ve KVKK](/wiki/temeller/gizlilik-kvkk/).
+Güvenlik notu: Telefondan gönderdiğiniz görev (Cowork), masaüstünüzdeki dosyalara ve bağlı connector'lara erişir. Telefonunuzu kilitsiz bırakmayın, görevleri yazarken içine gereksiz kişisel veri koymayın ve masaüstünde hangi klasörü Claude'a açtığınızı bilin. Genel çerçeve için [Gizlilik ve KVKK](/wiki/temeller/gizlilik-kvkk/).
 
 ## Gizlilik ve KVKK
 
@@ -129,7 +120,7 @@ Fotoğrafta metin net ve düz olmalı, çünkü Claude görseli okuyarak çalı�
 
 ## İlgili Sayfalar
 
-- [Voice Mode](/wiki/araclar/voice-mode/): Sesli kullanımın teknik detayı ve Türkçe durumu
+- [Voice Mode](/wiki/araclar/voice-mode/): Sesli kullanımın detayı, Türkçe, dikte ve canlı çeviri
 - [Claude Chat](/wiki/araclar/claude-chat/): Tarayıcıdan kullanım
 - [Claude Desktop](/wiki/araclar/claude-desktop/): Masaüstü uygulaması ve [Cowork](/wiki/araclar/cowork-modu/)
 - [Scheduled Tasks](/wiki/araclar/scheduled-tasks/): Zamanlanmış görevler

@@ -8,7 +8,7 @@ tags:
   - kvkk
   - guvenlik
   - sablon
-lastUpdated: "2026-11-26"
+lastUpdated: "2026-12-19"
 ---
 
 > **Önemli:** Bu şablon hukuki danışmanlık değildir; kullanmadan önce kendi avukatınıza şirketinize göre uyarlatın. Zamana hukuk bürosu değildir. Sektörünüze özgü düzenlemeler (finans, sağlık, kamu) şablonda yoktur. [Hukuk departmanı](/wiki/departmanlar/hukuk/) sayfası da rehber içerir.
@@ -139,7 +139,7 @@ Yapay zekaya araç yetkisi verdikçe risk büyür. Aşağıdaki maddeler Claude 
 - **Connector, MCP ve eklentiler:** Yalnız [BT departmanı](/wiki/departmanlar/bilgi-teknolojileri/) onaylı listedeki olanlar kurulur. Connector'lar dış servislere Anthropic'in bulutu üzerinden ulaşır. Yazma yetkisi (e-posta, mesaj ya da dosya gönderme, düzenleme) okuma yetkisinden ayrı onaylanır; Team ve Enterprise'ta owner bunu connector başına "Always allow / Needs approval / Blocked" olarak kuruluş genelinde ayarlar ve kullanıcı geçersiz kılamaz. Yeni connector isteği BT'ye başvuruyla açılır
 - **Claude in Chrome:** [Rol veya birim listesi] kullanabilir. Bankacılık, sağlık kayıtları ve başkasıyla paylaşılmayacak şifreler gibi işlerde kullanılmaz. Claude'un sorduğu her onay okunur, beklenmedik davranışta işlem durdurulur ([Claude for Chrome](/claude/chrome/))
 - **Computer use (bilgisayar kontrolü):** Beta aşamasındadır ve yalnız Pro, Max ve Ultra'da vardır (Team ve Enterprise'ta yok). [Rol listesi] dışında kullanılmaz, ekranda gizli sınıfta veri açıkken başlatılmaz
-- **Google Docs/Sheets/Slides eklentisi, Dashboards (beta) ve telefondan görev:** Eklenti açık dosyayı okuyup yerinde düzenler; Dashboards bağlı veri kaynağından canlı pano kurar; telefondan atılan görevler bulutta çalışır. Üçü de gizli sınıf veriye değebilir, bu yüzden hangi rollerin kullanacağını ve hangi veri kaynaklarının bağlanabileceğini yazın. Eklentiyi Google Workspace yöneticisi dağıtır ya da izin listesine alır, Enterprise'ta Dashboards owner açana kadar kapalıdır ([Office, Google ve Chrome](/wiki/araclar/office-ve-chrome/#google-docs-sheets-ve-slides-eklentisi), [Claude Mobil](/wiki/araclar/claude-mobil/#telefondan-görev-mobil-cowork-ve-dispatch))
+- **Google Docs/Sheets/Slides eklentisi, Dashboards (beta) ve telefondan görev:** Eklenti açık dosyayı okuyup yerinde düzenler; Dashboards bağlı veri kaynağından canlı pano kurar; telefondan atılan görevler bulutta çalışır. Üçü de gizli sınıf veriye değebilir, bu yüzden hangi rollerin kullanacağını ve hangi veri kaynaklarının bağlanabileceğini yazın. Eklentiyi Google Workspace yöneticisi dağıtır ya da izin listesine alır, Enterprise'ta Dashboards owner açana kadar kapalıdır ([Office, Google ve Chrome](/wiki/araclar/office-ve-chrome/#google-docs-sheets-ve-slides-eklentisi), [Claude Mobil](/wiki/araclar/claude-mobil/#telefondan-görev-mobil-cowork))
 - **Prompt injection:** Claude'un okuduğu bir web sayfası, e-posta ya da PDF içine gizlenmiş talimat olabilir. Güvenilmeyen kaynaklar üzerinde Claude'a eylem yetkisi verilmez; para, veri gönderme ya da silme gibi geri dönüşü olmayan adımlar insan onayı olmadan yapılmaz ([Sınırlamalar](/wiki/temeller/sinirlamalar/))
 
 ### 7. Hafıza, Paylaşım Linkleri ve Bulutta Çalışan Görevler

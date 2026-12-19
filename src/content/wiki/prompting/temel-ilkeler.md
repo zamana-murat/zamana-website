@@ -6,7 +6,7 @@ tags:
   - prompting
   - temel
   - prompt-anatomisi
-lastUpdated: "2026-11-26"
+lastUpdated: "2026-12-19"
 ---
 
 Prompt yazmak, Claude'la çalışırken en kolay öğretilen ama en çok hata yapılan beceridir.
@@ -124,7 +124,7 @@ Uzun belgelerde bu sıranın nasıl işlediği [İleri Seviye Prompt Engineering
 
 ## Düşünme Derinliği: Prompt mu, Effort mu?
 
-Eskiden karmaşık işlerde "cevaptan önce adım adım düşün" yazmak ana kaldıraçtı. Güncel modellerde (Haiku 5.5, Sonnet 5.5, Opus 5.5, Fable 5.1) Thinking kapatılamıyor; Claude gerektiğinde zaten düşünüyor. Bu cümle zararsız ama artık asıl iş yapan şey değil. İki şey daha çok işe yarar:
+Eskiden karmaşık işlerde "cevaptan önce adım adım düşün" yazmak ana kaldıraçtı. Güncel modellerde (Haiku 5.5, Sonnet 5.5, Opus 5.5) Thinking kapatılamıyor; Claude gerektiğinde zaten düşünüyor. Bu cümle zararsız ama artık asıl iş yapan şey değil. İki şey daha çok işe yarar:
 
 - **Değerlendirme kriterlerini söyleyin.** "Karar vermeden önce şu üç ölçüte göre tart: maliyet, risk, süre." Claude'a neye bakacağını vermek, "daha çok düşün" demekten güçlüdür.
 - **Düşünme derinliğini Effort ile ayarlayın.** Pro ve üstü planlarda gönder düğmesinin yanındaki model adına tıklayınca model, Effort ve Thinking ayarları açılır. Effort beş kademedir (Low'dan Max'e): rutin işte düşük, zor karar ve analizde yüksek seçin. Yüksek effort limitinizi daha hızlı tüketir. Ayrıntı: [Effort Kontrolü](/wiki/yetenekler/effort-control/).

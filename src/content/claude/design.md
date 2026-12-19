@@ -16,7 +16,7 @@ related:
   - { label: "Pazarlama departmanı için Claude (wiki)", href: "/wiki/departmanlar/pazarlama/" }
   - { label: "Takım ve Admin (wiki)", href: "/wiki/temeller/takim-ve-admin/" }
 order: 7
-lastUpdated: "2026-11-26"
+lastUpdated: "2026-12-19"
 ---
 
 ## Nedir?
@@ -48,7 +48,7 @@ Claude Design şu hizmetlerle bağlantı kuruyor: Adobe, Canva, Gamma, Lovable, 
 
 ## Hangi planda, nelere dikkat?
 
-**Plan.** Anthropic'in güncel sayfasına göre Design, Slides ve Docs **Free dahil tüm planlarda** var ve varsayılan olarak açık. Enterprise'ta 15 Ekim 2026'dan itibaren de varsayılan açık geliyor; HIPAA yapılandırması etkin kuruluşlar bu değişikliğin dışında. Yönetici ayarı Organization settings > Artifacts altında. Ayrı adres claude.ai/design 14 Aralık 2026'da kapanıyor; sonrasında Design yalnız konuşmaların içinden kullanılır. Aynı aileye iki beta eklendi: **Claude Dashboards** (ücretli planlarda, doğal dille sorulan sorudan veri panosu) ve **Claude Motion** (Team ve Enterprise'ta, MP4 olarak dışa aktarılan animasyon). Güncel kapsam için [Planlar](/wiki/temeller/planlar/) sayfasına bakın.
+**Plan.** Anthropic'in güncel sayfasına göre Design, Slides ve Docs **Free dahil tüm planlarda** var ve varsayılan olarak açık. Enterprise'ta 15 Ekim 2026'dan itibaren de varsayılan açık geliyor; HIPAA yapılandırması etkin kuruluşlar bu değişikliğin dışında. Yönetici ayarı Organization settings > Artifacts altında. Ayrı adres claude.ai/design 14 Aralık 2026'da kapandı; Design artık her Claude konuşmasının içinden istenir. Aynı aileden **Claude Motion** (MP4 olarak dışa aktarılan animasyon) genel kullanımda, yalnız Team ve Enterprise'ta. **Claude Dashboards** (ücretli planlarda, doğal dille sorulan sorudan veri panosu) beta. Güncel kapsam için [Planlar](/wiki/temeller/planlar/) sayfasına bakın.
 
 **Kullanım limiti.** Design ile yapılan işler, planınızın kullanım limitinden düşer. Tam bir sunum ya da tasarım, tek mesajdan belirgin biçimde daha çok limit harcar. Yoğun tasarım işi için üst plan düşünmeniz gerekebilir.
 

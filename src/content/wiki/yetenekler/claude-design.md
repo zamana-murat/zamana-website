@@ -1,21 +1,21 @@
 ---
 title: "Claude Design: Claude ile Görsel İş Üretimi"
 seoTitle: "Claude Design Nasıl Kullanılır? Slides ve Docs"
-description: "Claude Design, Slides, Docs ve Dashboards ile konuşarak tasarım, sunum, belge ve canlı veri panosu üretin. Hangi planda açık, ne zaman Skills daha uygun?"
+description: "Claude Design, Slides, Docs, Sheets, Whiteboards ve Dashboards ile konuşarak tasarım, sunum, belge ve pano üretin. Hangi planda açık, ne zaman uygun?"
 tags:
   - yetenekler
   - claude-design
   - tasarim
   - sunum
   - gorsel
-lastUpdated: "2026-11-26"
+lastUpdated: "2026-12-19"
 ---
 
 **Claude Design, Claude ile birlikte görsel iş ürettiğiniz bir Anthropic Labs ürünüdür.** 17 Nisan 2026'da tanıtıldı. Metin yerine **tasarım, prototip, sunum ve one-pager** gibi görsel çıktıları konuşarak, adım adım birlikte oluşturmanızı sağlar.
 
 > **16 Eylül 2026 güncellemesi:** Cowork ve sohbet tek Claude olunca **Claude Design** (tasarım), **Claude Slides** (sunum) ve **Claude Docs** (belge) ayrı bir ürüne girmeden **her konuşmanın içinden** kullanılabilir oldu. Taslağı doğrudan düzenler, belgeyi Word, PDF ya da Google Docs, sunumu PowerPoint olarak dışa aktarır ve çıktının paylaşılabilir bağlantısını oluşturabilirsiniz. Ayrıntı: [Cowork ve sohbet tek Claude oldu](/haberler/2026-09-16-cowork-ve-sohbet-tek-claude-oldu/).
 >
-> **8 Ekim 2026 güncellemesi:** Design, Slides ve Docs **betadan çıktı** ve Free dahil **tüm planlarda** kullanılabilir. Aynı gün iki yeni beta geldi: bağlı verinizden canlı pano kuran **Claude Dashboards** ve animasyonlu anlatım videosu üreten **Claude Motion** (aşağıda).
+> **8 Ekim 2026 güncellemesi:** Design, Slides ve Docs **betadan çıktı** ve Free dahil **tüm planlarda** kullanılabilir. Aynı gün bağlı verinizden canlı pano kuran **Claude Dashboards** ve animasyonlu anlatım üreten **Claude Motion** eklendi (aşağıda).
 
 [Artifacts](/wiki/yetenekler/artifacts/) interaktif veri çıktıları üretirken, Claude Design **görsel tasarım** odaklıdır: bir fikri ekranda gösterilebilir, sunulabilir bir biçime dökmek için. Ürünün Türkçe tanıtımı için: [Claude Design](/claude/design/).
 
@@ -92,7 +92,7 @@ Design, Slides ve Docs 8 Ekim 2026'dan beri **beta değil** ve **Free, Pro, Max,
 
 - **Team ve Enterprise:** Owner ve Primary Owner, Organization settings > Artifacts'tan açar ya da kapatır. Enterprise'ta varsayılan açılış tarihi 15 Ekim 2026'ydı (HIPAA etkin kuruluşlar hariç; bu araçlar BAA kapsamında değil); Enterprise owner özel rollerle aracı belirli gruplara sınırlayabilir.
 - **Bireysel planlar:** Ayar Settings > Capabilities altında.
-- **Ayrı claude.ai/design sitesi kapanıyor:** Claude Design'ın bağımsız sürümü (claude.ai/design) **14 Aralık 2026**'da kapanır. Oradaki projeler o tarihe kadar yerinde kalır; Claude'a taşınma ücretli planlarda kademeli yapılıyor. Eski bağımsız sürümde çalışan ekipler önemli projelerini bu tarihten önce kontrol etmeli.
+- **Ayrı site yok:** Claude Design artık Claude'un içinde, her konuşmadan istenir. Eski bağımsız site (claude.ai/design) 14 Aralık 2026'da kapandı.
 
 ## Claude Slides ve Claude Docs
 
@@ -103,9 +103,13 @@ Design, Slides ve Docs 8 Ekim 2026'dan beri **beta değil** ve **Free, Pro, Max,
 
 **Docs'un bilinen sınırları:** Yalnız yorum yapma yetkisi yok, grafikler kendiliğinden güncellenmez, silinen belge çöp kutusuna gitmez (kalıcı silinir), mobil uygulamadan paylaşım ayarı değiştirilemez. Kurumsal denetim için not: Docs içindeki etkinlik henüz Compliance API kayıtlarına girmiyor.
 
-## Claude Dashboards ve Claude Motion (beta)
+## Claude Sheets ve Whiteboards
 
-8 Ekim 2026'da aynı ailenin iki yeni üyesi beta olarak geldi.
+**Claude Sheets** konuşma içinde tablo kurar ve düzenler. **Claude Whiteboards** ekibin Claude ile aynı tahtada çalıştığı alandır: Claude planı çizer, notları konulara göre gruplar, tahtayı belgeye ya da sunuma çevirir. İkisi de 17 Aralık 2026'dan beri genel kullanımda ve Free dahil tüm planlarda açık; yalnız Free'de whiteboard paylaşımı yoktur. Tablonun formülünü ya da tahtadaki şemayı sonuna kadar kontrol edin; Claude'un ilk taslağı sizin gözden geçirmenizin yerini tutmaz.
+
+## Claude Dashboards ve Claude Motion
+
+İkisi de 8 Ekim 2026'da beta olarak geldi. Dashboards hâlâ beta, Motion 17 Aralık 2026'da genel kullanıma açıldı.
 
 **Claude Dashboards: canlı veri panosu.** Ayrı bir menü aramanıza gerek yok: Claude'u açıp ne istediğinizi sade dille yazarsınız, isteğe bağlı olarak önce bir veri platformu ya da CRM connector'ı bağlarsınız. Örneğin *"Bölge bazında aylık ciro ve tahsilat gecikmesini gösteren bir pano kur"* dersiniz; Claude bağlı veri kaynağınızdan yanıtı çeker, panoyu kurar ve veri değiştikçe güncel tutar. Her grafik verinin en son ne zaman yenilendiğini gösterir; bir sayıya tıklayınca arkasındaki sorguyu görürsünüz, Claude'a o sayıyı açıklatabilirsiniz.
 
@@ -116,7 +120,7 @@ Design, Slides ve Docs 8 Ekim 2026'dan beri **beta değil** ve **Free, Pro, Max,
 
 **Süre:** haftalık satış özet panosunu elle hazırlamak 2-3 saat, Claude Dashboards ile 20-40 dakika (veri bağlıysa, kontrol dahil). *Tahmini tipik aralık; kendi rakamınız için [ROI hesaplayıcı](/wiki/temeller/roi-hesaplayici/).*
 
-**Claude Motion: animasyonlu anlatım.** Bir rapordan, veriden ya da görselden kısa video gibi oynayan animasyonlu anlatım üretir (ör. çeyrek sonuçlarını anlatan 60 saniyelik animasyonlu grafik). Video üretim modeli kullanmaz; Claude metni, grafiği ve şekilleri hareketlendiren kodu yazar, bu yüzden yapay zekâ üretimi insan ya da görüntü yoktur ve kelime, sayı, zamanlama sonradan düzenlenebilir. MP4 olarak indirilir. Başlatmak için mesaj kutusuna `/motion` yazıp çıkan Motion seçeneğiyle istediğiniz animasyonu tarif edersiniz; editörde ya da Claude'a söyleyerek değiştirir, sonra indirirsiniz. **Yalnız Team ve Enterprise'ta beta**; Enterprise'ta Dashboards ve Motion varsayılan kapalıdır, yönetici Organization settings > Artifacts'tan açar.
+**Claude Motion: animasyonlu anlatım.** Bir rapordan, veriden ya da görselden kısa video gibi oynayan animasyonlu anlatım üretir (ör. çeyrek sonuçlarını anlatan 60 saniyelik animasyonlu grafik). Video üretim modeli kullanmaz; Claude metni, grafiği ve şekilleri hareketlendiren kodu yazar, bu yüzden yapay zekâ üretimi insan ya da görüntü yoktur ve kelime, sayı, zamanlama sonradan düzenlenebilir. MP4 olarak indirilir. Başlatmak için mesaj kutusuna `/motion` yazıp çıkan Motion seçeneğiyle istediğiniz animasyonu tarif edersiniz; editörde ya da Claude'a söyleyerek değiştirir, sonra indirirsiniz. Motion **yalnız Team ve Enterprise'ta** genel kullanımdadır; yönetici Organization settings > Artifacts'tan açar. Enterprise'ta kendi ayarını seçmemiş uygun kuruluşlarda 6 Ocak 2027'de varsayılan olarak açılır.
 
 ## İlgili Sayfalar
 

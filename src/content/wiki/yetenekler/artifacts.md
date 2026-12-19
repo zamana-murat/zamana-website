@@ -7,7 +7,7 @@ tags:
   - artifacts
   - dashboard
   - cowork
-lastUpdated: "2026-11-26"
+lastUpdated: "2026-12-19"
 ---
 
 **Artifacts, Claude'un ürettiği kendi kendine yeten, interaktif çıktılardır.** Sohbetin yanında bir panelde açılır; metin cevabı yerine **dönüp bakabileceğiniz, düzenleyebileceğiniz, paylaşabileceğiniz** bir şeye dönüşür.
@@ -42,6 +42,10 @@ Pratik sonuç: "her açılışta kendiliğinden tazelenir" vaadine güvenerek ye
 **Güncel yöntem:** panelin her hafta taze veriyle yeniden üretilmesini istiyorsanız [zamanlanmış görev](/wiki/araclar/scheduled-tasks/) kurun. Görev her Pazartesi connector'lardan veriyi çeker ve artifact'i yeniden üretir; siz açıp bakarsınız.
 
 **Yeni seçenek: Claude Dashboards (8 Ekim 2026, beta, ücretli planlar).** Veriniz Snowflake, BigQuery, Databricks, Salesforce gibi bağlı bir kaynaktaysa, Claude Dashboards panoyu kurar ve veri değiştikçe kendisi güncel tutar; her grafik son yenilenme zamanını, her sayı arkasındaki sorguyu gösterir. Kaynağınız Excel dökümüyse yukarıdaki zamanlanmış görev yolu geçerli kalır. Ayrıntı: [Claude Design, Dashboards ve Motion](/wiki/yetenekler/claude-design/).
+
+## Uygulama Olarak Kurma, Değişiklik İsteme ve Explore
+
+Artifact'i Mac ya da Windows'ta ayrı bir uygulama olarak kurabilirsiniz (beta); Team'de varsayılan açıktır, Enterprise'ta owner açana kadar kapalıdır. Çalışan bir artifact'in içinden Claude'dan değişiklik istemek de mümkün (beta). Team ve Enterprise'ta Explore (beta) iş arkadaşlarınızın artifact'lerini bulmanızı sağlar.
 
 ## Hangi Durumda Artifact, Hangi Durumda Belge?
 
@@ -110,5 +114,5 @@ Cevap "evet"se artifact, "hayır"sa belge.
 - [Scheduled Tasks](/wiki/araclar/scheduled-tasks/): Panelin düzenli yenilenmesi
 - [Cowork Modu](/wiki/araclar/cowork-modu/): Artifact'lerin ve zamanlanmış görevlerin çalıştığı ortam
 - [MCP Bağlantı Listesi](/wiki/mcp/baglanti-listesi/): Connector'lar paneli besler
-- [Telefondan görev](/wiki/araclar/claude-mobil/#telefondan-görev-mobil-cowork-ve-dispatch): Panel hazırlığını telefondan başlatmak (Cowork; eski Dispatch yeni kullanıcılara kapalı)
+- [Telefondan görev](/wiki/araclar/claude-mobil/#telefondan-görev-mobil-cowork): Panel hazırlığını telefondan başlatmak (mobil Cowork)
 - [Claude Design](/wiki/yetenekler/claude-design/): Görsel tasarım, sunum ve belge odaklı kardeş yüzey

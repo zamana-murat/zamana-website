@@ -7,7 +7,7 @@ tags:
   - kurulum
   - sorun-giderme
   - claude-desktop
-lastUpdated: "2026-11-26"
+lastUpdated: "2026-12-19"
 ---
 
 Kurulumdan önce bilgisayarınızı kontrol etmek, Linux kullanıyorsanız farkları görmek ve takıldığınız yeri çözmek için bu sayfaya bakın. Kuruluma yeni başlıyorsanız önce [İlk Kurulum](/wiki/temeller/ilk-kurulum/) adımlarını izleyin, bir yerde takılırsanız buraya dönün.
@@ -104,7 +104,7 @@ Claude hiç açılmıyor ya da hata veriyorsa önce sorunun sizde mi Anthropic t
 - Claude, Türkçe yazdığınıza Türkçe yanıt verir. Çoğu zaman ayar gerekmez.
 - Her konuşmada Türkçe istiyorsanız profil talimatına (Settings, Profile) "Her zaman Türkçe yanıt ver, resmi ama sade bir ton kullan" yazın. Ayrıntı: [Claude Nedir?](/wiki/temeller/claude-nedir/).
 - Arayüz dilinin (menüler, düğmeler) Türkçe olup olmadığı sürüme ve platforma göre değişebilir ve resmi kaynaklarda net bir dil listesi bulamadık. Settings içindeki dil seçeneğine bakın; yoksa arayüz İngilizce kalır, ama sohbet Türkçe yürür.
-- Sesli konuşma (Voice mode) için Türkçe desteği doğrulanmamıştır.
+- Sesli konuşma (Voice mode) Türkçe dahil 50 dili destekler, dikte 60 dili; İngilizce dışındaki diller beta aşamasında olduğundan kendi hesabınızda deneyin.
 
 ### "Tool-use limit" gibi bir araç mesajı çıktı, ne demek?
 

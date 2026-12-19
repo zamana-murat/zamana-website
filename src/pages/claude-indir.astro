@@ -31,7 +31,7 @@ const platforms = [
   {
     name: 'iPhone ve iPad',
     req: 'iOS 18.0 veya iPadOS 18.0 ve üstü',
-    desc: 'App Store\'da "Claude by Anthropic", satıcı Anthropic PBC. Ücretsiz indirilir.',
+    desc: 'App Store\'da "Claude by Anthropic", satıcı Anthropic PBC. Ücretsiz indirilir. Apple Watch uygulaması tüm planlarda genel kullanımda.',
     links: [{ label: 'App Store', href: APP_STORE, primary: true }],
   },
   {
@@ -49,7 +49,7 @@ const platforms = [
   {
     name: 'Linux (beta)',
     req: 'Ubuntu 22.04+ veya Debian 12+, x64 ve arm64',
-    desc: 'Anthropic\'in apt deposundan kurulur. Computer use ve dikte henüz yok.',
+    desc: 'Anthropic\'in apt deposundan kurulur. Computer use yok; hızlı yazma diktesi (X11) beta.',
     links: [{ label: 'Linux kurulum belgesi', href: LINUX_DOCS, primary: true }],
   },
 ];
@@ -149,7 +149,7 @@ const breadcrumbSchema = {
     <div class="container">
       <h2 class="section-title center">Platformunuzu seçin</h2>
       <p class="lead center">
-        Gereksinimler 18 Kasım 2026'da Anthropic'in kurulum sayfası ve mağaza kayıtlarından alındı.
+        Gereksinimler 19 Aralık 2026'da Anthropic'in kurulum sayfası ve mağaza kayıtlarından alındı.
       </p>
       <div class="platform-grid">
         {platforms.map((p) => (

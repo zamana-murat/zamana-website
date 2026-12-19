@@ -3,11 +3,11 @@ title: "@Claude: Slack'te Claude'u ekibinize etiketleyin"
 seoTitle: "@Claude (Claude Tag): Slack'te Claude Kullanımı"
 description: "Claude Tag ile Slack kanalında @Claude yazarak ekip arkadaşı gibi görev verirsiniz. Nasıl çalışır, hangi planlarda, güvenlik ve KVKK notları."
 eyebrow: "Ürün"
-lead: "@Claude, Slack konuşmasına etiketlediğiniz bir Claude'dur. Konuşmanın bağlamını okur, işi yapar ve sonucu herkesin göreceği şekilde aynı kanala yazar. Team ve Enterprise planlarında beta."
+lead: "@Claude, Slack konuşmasına etiketlediğiniz bir Claude'dur. Konuşmanın bağlamını okur, işi yapar ve sonucu herkesin göreceği şekilde aynı kanala yazar. Team ve Enterprise planlarında genel kullanımda."
 heroImage: "/images/claude/tag/hero.webp"
 heroAnimation: "tag"
 heroAlt: "Satış ekibi kanalında bir çalışan @Claude'u etiketliyor; Claude iş parçacığında konuşmayı okuyup çalışıyor ve alıcı görüşmesi için hazırlık özetini aynı iş parçacığına yazıyor."
-availability: "Team ve Enterprise planlarında beta, Slack üzerinde; Free, Pro, Max ve Ultra'da yok. Microsoft Teams sürümü beklemede"
+availability: "Team ve Enterprise planlarında genel kullanımda, Slack üzerinde; Free, Pro, Max ve Ultra'da yok. Microsoft Teams sürümü beklemede"
 sourceUrl: "https://claude.com/product/tag"
 sourceTitle: "Claude in Slack: Tag @Claude in any thread"
 related:
@@ -17,7 +17,7 @@ related:
   - { label: "MCP güvenliği (wiki)", href: "/wiki/mcp/guvenlik/" }
   - { label: "Gizlilik ve KVKK (wiki)", href: "/wiki/temeller/gizlilik-kvkk/" }
 order: 30
-lastUpdated: "2026-11-26"
+lastUpdated: "2026-12-19"
 ---
 
 ## Nedir?
@@ -60,7 +60,7 @@ Ekibinizin Slack ve Claude kurulumunu iş akışına yerleştirirken eğitim des
 
 ## Hangi planda, nelere dikkat?
 
-- **Plan ve durum:** Team ve Enterprise planlarında, beta olarak. Haziran 2026'da çıktı. Free, Pro, Max ve Ultra'da yok.
+- **Plan ve durum:** Team ve Enterprise planlarında genel kullanımda (Haziran 2026'da beta olarak çıktı, 8 Aralık'ta genel açıldı). Free, Pro, Max ve Ultra'da yok.
 - **Microsoft Teams:** Kaynak sayfada Teams sürümü "yakında" olarak duyurulmuş ve bekleme listesi açılmış. Şu an Teams içinde resmi bir @Claude uygulaması yok.
 - **Kullanım:** Kaynak sayfa Slack'teki kullanımın nasıl hesaplandığına dair rakam vermiyor. Kullanım bazlı Enterprise planında tüm kullanım API fiyatıyla faturalanır; ayrıntıyı satış ekibinden veya yöneticinizden teyit edin.
 - **Veri ve KVKK:** Kanalda yazılanlar, bağlı araçlardan çekilen veriler ve Claude'un cevapları model işlemesi için Anthropic'e gider. Team ve Enterprise'ta girdi ve çıktılar varsayılan olarak eğitimde kullanılmaz ve DPA ticari şartlara dahildir. Kişisel veri içeren kanallarda @Claude'u açmadan önce aydınlatma ve yurt dışı aktarım konusunu şirket içinde değerlendirin: [Gizlilik ve KVKK](/wiki/temeller/gizlilik-kvkk/).

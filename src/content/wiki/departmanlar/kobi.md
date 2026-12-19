@@ -8,7 +8,7 @@ tags:
   - kucuk-isletme
   - nakit-akisi
   - otomasyon
-lastUpdated: "2026-11-26"
+lastUpdated: "2026-12-19"
 ---
 
 Bu sayfa bir departmanı değil, bir senaryoyu anlatıyor: satışı da pazarlamayı da muhasebeyi de tek başına yürüten küçük işletme sahibini. Diğer departman sayfaları tek bir role bakar; KOBİ sahibi hepsini aynı gün yapar. Claude burada işe çok yarar, çünkü ayrı ekiplerin yaptığı işi tek kişiye sığdırmaya yardım eder.
@@ -67,7 +67,7 @@ KOBİ sahibinin en sevmediği iş. Claude, ön muhasebe kayıtlarını banka ve 
 |---|---|---|
 | Pazartesi sabah | Hafta brifingi + 3 öncelik | Scheduled Task ile otomatik |
 | Gün içi | Müşteri yazışması, teklif | Claude sohbetinde hızlı taslak |
-| Dükkândan ayrıyken | Teklif taslağı, müşteriye yanıt | Telefondan görev atama ([Claude Mobil](/wiki/araclar/claude-mobil/#telefondan-görev-mobil-cowork-ve-dispatch)) ya da [sesli mod](/wiki/araclar/voice-mode/) |
+| Dükkândan ayrıyken | Teklif taslağı, müşteriye yanıt | Telefondan görev atama ([Claude Mobil](/wiki/araclar/claude-mobil/#telefondan-görev-mobil-cowork)) ya da [sesli mod](/wiki/araclar/voice-mode/) |
 | Ay sonu | Kapanış ön hazırlığı | Muhasebe + banka mutabakatı |
 | Haftalık | Geciken tahsilat hatırlatmaları | Vade + ödeme geçmişi analizi |
 | Durgun dönem | Kampanya | Strateji + görsel + segment |

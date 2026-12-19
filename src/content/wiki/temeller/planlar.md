@@ -9,7 +9,7 @@ tags:
   - pro
   - team
   - enterprise
-lastUpdated: "2026-11-26"
+lastUpdated: "2026-12-19"
 ---
 
 Claude'un altı ana planı vardır: Free, Pro, Max, Ultra, Team ve Enterprise. Plan fiyatın yanında hangi özelliklerin kullanılabileceğini de belirler: hangi modellere erişildiğini, connector'ları, paylaşılan projeleri ve kurumsal uyum araçlarını.
@@ -32,7 +32,7 @@ Anthropic fiyatları USD ile gösterir. Türkiye'den ödeme yapan biri için pra
 1. **Liste fiyatı (USD, vergi hariç):** Pro $20, Max $100, Ultra $200.
 2. **KDV:** Türkiye faturalama adresiyle ödemede %20 KDV'nin eklendiği bildiriliyor (ikincil kaynaklara göre Pro için $20 yerine $24). Anthropic'in Türkiye'ye özel resmi bir KDV sayfası yok; ödeme ekranındaki toplam tutar esastır.
 3. **Kur:** Kartınızdan çekilen USD tutarı bankanız kendi kuruyla TL'ye çevirir. Örnek: 1 USD = 40 TL varsayımıyla Pro'nun KDV dahil karşılığı yaklaşık 960 TL olur. Kur değiştikçe bu rakam da değişir, güncel kuru kontrol edin.
-4. **Mobil uygulama mağazası:** App Store ve Google Play'de TL fiyat doğrudan gösterilir ve web fiyatından farklıdır (Ağustos 2026'da Pro için yaklaşık 999,99 TL/ay bildirilmişti, ikincil kaynak). Fiyat farkı mağaza komisyonundan kaynaklanır; en şeffaf yol web'den almaktır.
+4. **Mobil uygulama mağazası:** App Store ve Google Play'de TL fiyat doğrudan gösterilir ve web fiyatından farklıdır (29 Kasım 2026 App Store kontrolüne göre Pro yaklaşık 999,99 TL/ay ya da 11.999,99 TL/yıl, Max 6.999,99 TL/ay, Ultra 12.999,99 TL/ay; Max ve Ultra rakamları ikincil kaynaktan, yaklaşık ve değişebilir). Fiyat farkı mağaza komisyonundan kaynaklanır; en şeffaf yol web'den almaktır.
 
 Şirket olarak alıyorsanız KDV mahsubu ve stopaj sorusu için [Fatura ve KDV](/wiki/temeller/fatura-ve-kdv/) sayfasına, kesin sonuç için mali müşavirinize bakın.
 
@@ -53,7 +53,7 @@ Claude'u hiç kullanmamış bir kişi için giriş kapısıdır. Kayıttan verim
 - Web araması, belge analizi, görsel anlama, içerik üretimi
 - Connector'lar ve skills (özel connector en çok 1)
 - 5 adete kadar Project oluşturma
-- Claude Design, Slides ve Docs (8 Ekim 2026'dan beri Free'de de açık)
+- Claude Design, Slides, Docs, Sheets ve Whiteboards (hepsi Free'de de açık; Free'de whiteboard paylaşımı yok)
 
 **Sınırlar:** Kullanım kotası dardır. Aktif bir kullanıcı kısa sürede limite ulaşır. Opus ve Fable erişimi yoktur. **Ciddi iş kullanımına uygun değildir**, Claude'u denemek ve "ne kadar faydalı olur" sorusuna cevap aramak için vardır.
 
@@ -69,10 +69,10 @@ Pro planında neler vardır:
 - Free'ye göre çok daha yüksek limit (5 saatlik pencere + haftalık limit; Ultra'da doğrulanmış hesapta 5 saatlik pencere yok) ve yoğun saatlerde öncelikli erişim
 - Sınırsız Project + her projede RAG zenginleştirmeli bilgi tabanı
 - **Cowork'e tam erişim** (skills, plugins, connector'lar, scheduled tasks, workspace klasörü). Cowork ve sohbet 16 Eylül 2026'dan beri tek Claude'da birleşiyor, Pro, Max ve Ultra'da kademeli açılıyor ([haber](/haberler/2026-09-16-cowork-ve-sohbet-tek-claude-oldu/)). 6 Ekim 2026'dan itibaren yeni Cowork görevleri bulutta çalışır
-- Claude Design, Slides ve Docs (8 Ekim 2026'dan beri beta değil, Free dahil tüm planlarda) ve **Claude Dashboards** (bağlı veriden canlı pano, ücretli planlarda beta)
-- Computer use (**beta**, yalnızca Pro, Max ve Ultra; Team ve Enterprise'ta yok), telefondan Cowork'e görev atama (otomatik açık) ve eski Dispatch (Pro, Max ve Ultra için sınırlı beta, yeni kullanıcıya kapalı); kullanmadan önce [Dispatch](/wiki/araclar/claude-mobil/#telefondan-görev-mobil-cowork-ve-dispatch) ve [Cowork Modu](/wiki/araclar/cowork-modu/) sayfalarına bakın
+- Claude Design, Slides, Docs, Sheets ve Whiteboards (Free dahil tüm planlarda genel kullanımda) ve **Claude Dashboards** (bağlı veriden canlı pano, ücretli planlarda beta)
+- Computer use (**beta**, claude.ai ve Cowork'te yalnızca Pro, Max ve Ultra; Team ve Enterprise'ta yalnız Claude Code içinde, beta) ve telefondan Cowork'e görev atama (otomatik açık); eski Dispatch özelliği 11 Aralık 2026'da kapandı. Kullanmadan önce [telefondan görev](/wiki/araclar/claude-mobil/#telefondan-görev-mobil-cowork) ve [Cowork Modu](/wiki/araclar/cowork-modu/) sayfalarına bakın
 - Claude Code (geliştirici aracı) **tüm ücretli planlarda** dahildir; kotası sohbetle ortaktır. Müfredatımızın kapsamı dışındadır, geliştirici ekipler içindir
-- Excel, PowerPoint ve Word içinde Claude (genel kullanıma açık), Outlook için public beta
+- Excel, PowerPoint ve Word içinde Claude (genel kullanıma açık), Outlook eklentisi de genel kullanımda
 - Google Dokümanlar, E-Tablolar ve Slaytlar içinde Claude (Google Workspace eklentisi, 6 Ekim 2026'dan beri genel beta; Free'de yok)
 - Research (derin araştırma; Free'de yok)
 - Yeni özelliklere erken erişim
@@ -109,9 +109,9 @@ Yani yıllık taahhüt, aylık ödemeye göre koltuk başına tasarruf sağlar.
 **Team Standard koltukta neler var:**
 
 - Pro'nun özellikleri + Pro'nun oturum başına kullanımının **1,25 katı** limit
-- **Paylaşılan Project'ler**, ekip üyeleri aynı proje üzerinde birlikte çalışır
+- **Paylaşılan Project'ler**, ekip üyeleri aynı proje üzerinde birlikte çalışır. Paralel iş parçacıklı yeni Projects Team'de beta (30 Kasım 2026); owner Organization settings > Projects'ten açar, eski projeler çalışmaya devam eder
 - Microsoft 365 ve Slack entegrasyonları, Slack'te Claude'u etiketleme (Claude Tag)
-- **SSO (Single Sign-On), SCIM/JIT ve domain capture**
+- **SSO (Single Sign-On), JIT ve alan adı doğrulama** (SCIM yalnız Enterprise'ta)
 - Merkezi faturalama, yönetim panosu ve harcama tavanı
 - Yönetici denetimi, kullanıcı ekleme/çıkarma
 - Kurumsal masaüstü dağıtımı
@@ -262,20 +262,20 @@ Tüm planların tüm özelliklerini tek tabloda görebilmek için:
 | Scheduled Tasks | ❌ | ✅ | ✅ | ✅ | ✅ |
 | Research (derin araştırma) | ❌ | ✅ | ✅ | ✅ | ✅ |
 | Telefondan Cowork'e görev | ❌ | ✅ otomatik açık | ✅ otomatik açık | ✅ otomatik açık | Kurum isterse açılır |
-| Dispatch (eski özellik) | ❌ | Sınırlı beta (yeni kullanıcıya kapalı) | Sınırlı beta (yeni kullanıcıya kapalı) | ❌ | ❌ |
-| Voice Mode (beta; Türkçe desteği doğrulanmadı) | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Computer Use (beta) | ❌ | ✅ | ✅ | ❌ | ❌ |
-| Excel, PowerPoint, Word eklentileri (Outlook beta) | ❌ | ✅ | ✅ | ✅ | ✅ |
+| Voice Mode (Türkçe dahil 50 dil; İngilizce dışı diller beta) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Computer Use (beta; Team ve Enterprise'ta yalnız Claude Code'da) | ❌ | ✅ | ✅ | Claude Code | Claude Code |
+| Excel, PowerPoint, Word, Outlook eklentileri | ❌ | ✅ | ✅ | ✅ | ✅ |
 | Google Docs, Sheets, Slides eklentisi (beta) | ❌ | ✅ | ✅ | ✅ | ✅ |
 | Claude Design / Slides / Docs | ✅ | ✅ | ✅ | ✅ | ✅ (15 Eki 2026'dan beri varsayılan açık, HIPAA etkin kuruluş hariç; owner kapatabilir) |
 | Claude Dashboards (beta) | ❌ | ✅ | ✅ | ✅ | ✅ (admin açana kadar kapalı) |
-| Claude Motion (beta, animasyonlu anlatım) | ❌ | ❌ | ❌ | ✅ | ✅ |
+| Claude Motion (animasyonlu anlatım, genel kullanımda) | ❌ | ❌ | ❌ | ✅ | ✅ |
 | **Eğitim verisinde kullanım** | Kullanıcı seçer | Kullanıcı seçer | Kullanıcı seçer | Varsayılan hayır | Varsayılan hayır |
 | Veri saklama | Standart | Standart | Standart | Standart | Özelleştirilebilir |
 | **DPA (Data Processing Agreement)** | ❌ | ❌ | ❌ | ✅ | ✅ standart |
 | Zero Data Retention | ❌ | ❌ | ❌ | ❌ | Plana dahil değil (API için satış ekibiyle kuruluş başına talep edilir) |
-| Paylaşılan Project'ler | ❌ | ❌ | ❌ | ✅ | ✅ |
-| SSO (Single Sign-On), SCIM/JIT | ❌ | ❌ | ❌ | ✅ | ✅ |
+| Paylaşılan Project'ler (yeni Projects beta) | ❌ | ❌ | ❌ | ✅ | ✅ |
+| SSO (Single Sign-On), JIT | ❌ | ❌ | ❌ | ✅ | ✅ |
+| SCIM (otomatik kullanıcı sağlama) | ❌ | ❌ | ❌ | ❌ | ✅ |
 | Harcama tavanı | ❌ | ❌ | ❌ | ✅ | ✅ |
 | Yönetici paneli | ❌ | ❌ | ❌ | ✅ | ✅ gelişmiş |
 | Merkezi faturalama | ❌ | ❌ | ❌ | ✅ | ✅ |
@@ -285,7 +285,7 @@ Tüm planların tüm özelliklerini tek tabloda görebilmek için:
 | HIPAA yapılandırması (BAA) | ❌ | ❌ | ❌ | ❌ | ✅ (14 Tem 2026'dan beri self-serve) |
 | Özel veri saklama politikası | ❌ | ❌ | ❌ | ❌ | ✅ müzakereli |
 
-**Not:** Cowork yalnız ücretli planlarda var. Sohbet ve Cowork'ün birleşik arayüzü Pro, Max ve Ultra'da kademeli açılıyor; Team ve Enterprise'ta yöneticinin "Chat and Cowork unified" ayarını açtığı kuruluşlarda görünür (Enterprise'ta 23 Ekim 2026'dan beri genel kullanımda). *Bağlam penceresi plana değil modele bağlıdır: yeni modellerde (Fable 5.1, Opus 5.5, Sonnet 5.5) 1M, Haiku 5.5'te 1M, legacy Haiku 4.5'te 200K'dır. Anthropic'in Team yardım sayfası hâlâ eski "200K" değerini gösterebilir.
+**Not:** Cowork yalnız ücretli planlarda var. Sohbet ve Cowork'ün birleşik arayüzü Pro, Max ve Ultra'da kademeli açılıyor; Team ve Enterprise'ta yöneticinin "Chat and Cowork unified" ayarını açtığı kuruluşlarda görünür (Enterprise'ta 23 Ekim 2026'dan beri genel kullanımda). *Bağlam penceresi plana değil modele bağlıdır: yeni modellerde (Fable 5.2, Opus 5.5, Sonnet 5.5) 1M, Haiku 5.5'te 1M, legacy Haiku 4.5'te 200K'dır. Anthropic'in Team yardım sayfası hâlâ eski "200K" değerini gösterebilir.
 
 ## Plan Seçici Karar Ağacı
 

@@ -5,7 +5,7 @@ description: "Claude'u nerede kullanırsınız: Chat, Projects, Desktop, Cowork,
 tags:
   - araclar
   - giris
-lastUpdated: "2026-11-26"
+lastUpdated: "2026-12-19"
 ---
 
 Claude'u kullanmanın birden fazla yolu var ve her biri farklı bir iş için uygun. Aşağıda temel araçlar ve hangi iş için hangisini seçeceğiniz var.
@@ -50,7 +50,7 @@ Claude'u kullanmanın birden fazla yolu var ve her biri farklı bir iş için uy
 
     ---
 
-    iOS ve Android uygulaması, telefondan görev atma (Cowork; eski Dispatch yalnız mevcut kullanıcılarda) ve sesli giriş notları.
+    iOS ve Android uygulaması, telefondan görev atma (Cowork) ve sesli giriş notları.
 
     [→ Claude Mobil](/wiki/araclar/claude-mobil/)
 
@@ -125,10 +125,10 @@ Başlangıç için basit bir karar ağacı:
 | Bir web sitesinde form doldurmak, API'si olmayan portalda iş yapmak | **Claude in Chrome** (veya Cowork'ün yerleşik tarayıcısı) |
 | Şirket araçlarına bağlanmak (Slack, Drive, CRM) | **Connector'lar**, bkz. [Connectors](/wiki/araclar/connectors/) |
 | Slack kanalında ekiple birlikte Claude kullanmak | **Claude Tag** (Team/Enterprise), bkz. [Slack ve Teams](/wiki/araclar/slack-teams-entegrasyon/) |
-| Yolda telefondan iş atmak, masada bitmiş bulmak | **Cowork'te telefondan görev** (Pro, Max, Ultra ve Team'de otomatik açık, Enterprise'ta kurum açarsa; eski Dispatch yeni kullanıcıya kapalı), bkz. [Claude Mobil](/wiki/araclar/claude-mobil/) |
+| Yolda telefondan iş atmak, masada bitmiş bulmak | **Cowork'te telefondan görev** (Pro, Max, Ultra ve Team'de otomatik açık, Enterprise'ta kurum açarsa), bkz. [Claude Mobil](/wiki/araclar/claude-mobil/) |
 | Tekrar eden haftalık/aylık bir görevi otomatikleştirmek | **Scheduled Tasks** (Pro, Max ve Ultra'da yeni görevler bulutta çalışır) |
 | Güncel bilgi, mevzuat ya da fiyat araştırması | **Web Arama**, bkz. [Web Arama](/wiki/araclar/web-arama/) |
-| Yazmaktansa konuşmayı tercih ediyorsanız | **Voice Mode** (Türkçe desteği doğrulanmadı, bkz. [Voice Mode](/wiki/araclar/voice-mode/)) |
+| Yazmaktansa konuşmayı tercih ediyorsanız | **Voice Mode** (Türkçe dahil 50 dil, beta; bkz. [Voice Mode](/wiki/araclar/voice-mode/)) |
 
 ![Hangi araç ne zaman: altı ihtiyaç ve karşılık gelen araç; sohbet, masaüstü ve Cowork, Office eklentileri, Claude in Chrome, mobil Cowork, zamanlanmış görevler](/images/wiki/araclar-hangi-arac.svg)
 
@@ -144,7 +144,7 @@ Yeni bir kullanıcı için tipik sıra şöyle:
 
 1. **Hafta 1:** Claude Desktop kurulur, Cowork açılır, klasöre CLAUDE.md yazılır (ve profil talimatı doldurulur), ilk gerçek iş çıktısı üretilir
 2. **Hafta 2:** Role göre skill'ler ve plugin'ler keşfedilir → ilk connector kurulur (Slack, Drive ya da CRM)
-3. **Hafta 3-4:** İlk zamanlanmış görev (haftalık rapor), ardından telefondan görev atma (Cowork'ün telefondan görev özelliğiyle; eski Dispatch yeni kullanıcılara kapalı, bkz. [Claude Mobil](/wiki/araclar/claude-mobil/))
+3. **Hafta 3-4:** İlk zamanlanmış görev (haftalık rapor), ardından telefondan görev atma (Cowork'ün telefondan görev özelliğiyle; bkz. [Claude Mobil](/wiki/araclar/claude-mobil/))
 4. **Ay 2-3:** Prompt kütüphanesi büyür, iş akışlarının 2-3 tanesi tamamen otomatikleşir, çalışan işi yeniden tasarlar
 
 Önce temel, sonra genişleme, en sonda otomasyon gelir; her adım bir öncekinin üstüne kurulur.

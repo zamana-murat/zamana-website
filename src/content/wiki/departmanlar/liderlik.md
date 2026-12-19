@@ -8,7 +8,7 @@ tags:
   - yonetim
   - strateji
   - ma
-lastUpdated: "2026-11-26"
+lastUpdated: "2026-12-19"
 ---
 
 Yöneticinin günü büyük ölçüde bilgi tüketmek, karar vermek ve iletişim kurmakla geçer; Claude bu üç işte güçlüdür. Bu yüzden üst yönetimde zaman kazancı belirgindir.
@@ -26,7 +26,7 @@ Yöneticinin günü büyük ölçüde bilgi tüketmek, karar vermek ve iletişim
 
 ### Claude Düşünme Ortağı Olarak
 
-Kararları test etmek, kör noktaları belirlemek, varsayımları stres testine sokmak. Bir lider için cevapta politik çıkarı olmayan, dürüst ve bilgili bir muhatap bulmak zordur. Claude bu role yaklaşabilir, ama onaylama eğilimine (sycophancy) karşı dikkatli olun: ondan açıkça itiraz isteyin. Araçta ya da yolda düşünmek istiyorsanız mobil uygulamadaki [sesli mod](/wiki/araclar/voice-mode/) bu iş için kullanışlıdır (beta; Türkçe desteği belgelenmemiştir, önce deneyin).
+Kararları test etmek, kör noktaları belirlemek, varsayımları stres testine sokmak. Bir lider için cevapta politik çıkarı olmayan, dürüst ve bilgili bir muhatap bulmak zordur. Claude bu role yaklaşabilir, ama onaylama eğilimine (sycophancy) karşı dikkatli olun: ondan açıkça itiraz isteyin. Araçta ya da yolda düşünmek istiyorsanız mobil uygulamadaki [sesli mod](/wiki/araclar/voice-mode/) bu iş için kullanışlıdır (Türkçe dahil 50 dilde, İngilizce dışı diller beta).
 
 ### Senaryo Planlama
 
@@ -105,7 +105,7 @@ Claude düşünmeyi yapılandırır ve ön değerlendirmeyi yazar.
 - [Hafıza (Memory)](/wiki/yetenekler/memory/): organizasyonel bağlam (org chart, kilit paydaşlar, stratejik öncelikler)
 - Web search: pazar istihbaratı
 - Tüm ilgili departman [skill](/wiki/sozluk/#skill)'leri (denetim sorumluluklarına göre)
-- **Claude Dashboards** (beta, ücretli planlar; Enterprise'ta yönetici açar): bağlı veri kaynağından sade bir soruyla canlı yönetim panosu. Hızlı soru içindir, onaylı raporlamanın yerine geçmez ([Claude Dashboards](/wiki/yetenekler/claude-design/#claude-dashboards-ve-claude-motion-beta))
+- **Claude Dashboards** (beta, ücretli planlar; Enterprise'ta yönetici açar): bağlı veri kaynağından sade bir soruyla canlı yönetim panosu. Hızlı soru içindir, onaylı raporlamanın yerine geçmez ([Claude Dashboards](/wiki/yetenekler/claude-design/#claude-dashboards-ve-claude-motion))
 
 **Connector'lar:**
 1. **Microsoft 365 / Google Workspace**: belgeler

@@ -6,7 +6,7 @@ tags:
   - araclar
   - claude-chat
   - web
-lastUpdated: "2026-11-26"
+lastUpdated: "2026-12-19"
 ---
 
 Claude Chat, Claude'un tarayıcı ve mobil uygulamalardaki standart arayüzü ve çoğu kişinin Claude'la ilk tanıştığı yer. [claude.ai](https://claude.ai) adresinden ve iOS / Android uygulamalarından girersiniz.
@@ -43,7 +43,7 @@ Bir konuşmaya doğrudan dosya ekleyebilirsiniz: PDF, Word, görsel, Excel, CSV 
 
 ### Web Araması
 
-Claude, ihtiyaç duyduğunda gerçek zamanlı olarak web'de arama yapar: güncel fiyatlar, haberler, şirket bilgileri, yeni çıkan yönetmelikler. Birleşik arayüzde gerektiğinde kendiliğinden devreye girer; klasik arayüzde "+" menüsündeki "Web search" ile açılır. Team ve Enterprise'ta önce yönetici kuruluş için açar. Ayrıntı: [Web Arama](/wiki/araclar/web-arama/).
+Claude, ihtiyaç duyduğunda gerçek zamanlı olarak web'de arama yapar: güncel fiyatlar, haberler, şirket bilgileri, yeni çıkan yönetmelikler. Birleşik arayüzde gerektiğinde kendiliğinden devreye girer; klasik arayüzde "+" menüsündeki "Web search" ile açılır. Enterprise'ta yeni kuruluşlarda varsayılan olarak açıktır; yönetici isterse kapalı tutar. Ayrıntı: [Web Arama](/wiki/araclar/web-arama/).
 
 ### Görsel Anlama
 
@@ -51,7 +51,7 @@ Claude görselleri okur, analiz eder ve tarif eder. Ürün fotoğrafı, grafik, 
 
 ### Sesli Giriş
 
-Voice mode beta olarak tüm planlarda, mobilde, masaüstünde ve web'de var; Türkçe desteği doğrulanmadı. Türkçe konuşmak için şimdilik cihazınızın dikte özelliğini kullanın. Ayrıntı: [Voice Mode](/wiki/araclar/voice-mode/).
+Voice mode beta olarak tüm planlarda, mobilde, masaüstünde ve web'de var; Türkçe dahil 50 dili destekler (İngilizce dışındakiler beta). Ayrıntı: [Voice Mode](/wiki/araclar/voice-mode/).
 
 ### Artifacts
 

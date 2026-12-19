@@ -7,7 +7,7 @@ tags:
   - kurulum
   - baslangic
   - claude-desktop
-lastUpdated: "2026-11-26"
+lastUpdated: "2026-12-19"
 ---
 
 Bu sayfa hiç Claude kullanmamış biri için. Her adımı tek tek anlatıyoruz; bilgisayar bilgisi gerekmez, "şuraya tıkla, bunu seç" düzeyinde ilerliyoruz.
@@ -455,7 +455,7 @@ Cowork görünmüyor, workspace klasörü bağlanmıyor, connector girişi tamam
 
 Temel kurulum bitti. İlk haftadan sonra bakabileceğiniz güncel özellikler:
 
-- **Telefondan görev atma:** Pro, Max, Ultra ve Team'de otomatik açık. Mobil uygulamadan Cowork'e iş verirsiniz, yeni görevler bulutta çalışır. Adımlar: [Claude Mobil](/wiki/araclar/claude-mobil/#telefondan-görev-mobil-cowork-ve-dispatch).
+- **Telefondan görev atma:** Pro, Max, Ultra ve Team'de otomatik açık. Mobil uygulamadan Cowork'e iş verirsiniz, yeni görevler bulutta çalışır. Adımlar: [Claude Mobil](/wiki/araclar/claude-mobil/#telefondan-görev-mobil-cowork).
 - **Google Docs, Sheets, Slides eklentisi:** Google Workspace Marketplace'ten bir kez kurulur, yan panelde açık dosyayı okur ve düzenler. Ayrıntı: [Office, Google ve Chrome](/wiki/araclar/office-ve-chrome/#google-docs-sheets-ve-slides-eklentisi).
 - **Dashboards (beta):** Bağlı bir veri kaynağından kendiliğinden güncellenen pano. Ayrıntı: [Claude Design, Dashboards ve Motion](/wiki/yetenekler/claude-design/).
 

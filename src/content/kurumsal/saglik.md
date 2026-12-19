@@ -18,7 +18,7 @@ related:
   - { label: "Yaşam bilimleri için Claude", href: "/kurumsal/yasam-bilimleri/" }
   - { label: "Kurumsal program", href: "/programlar/kurumsal/" }
 order: 120
-lastUpdated: "2026-11-26"
+lastUpdated: "2026-12-19"
 ---
 
 ## Kaynak sayfa ne anlatıyor?
@@ -52,7 +52,7 @@ Kaynak sayfa, Claude'un sağlık veri kaynaklarına bağlandığını anlatıyor
 
 e-Nabız, MEDULA, hastane bilgi yönetim sistemleri (HBYS) gibi Türkiye'ye özgü sistemler için resmi bir Claude connector'ı yok. Bunlara bağlanmak kurumun kendi BT ekibinin işidir ve hasta verisini dışarı çıkaracağı için önce hukuki değerlendirme gerekir.
 
-Araştırma tarafında Anthropic'in ayrı bir ürünü var: veri analizi ve bilimsel çalışma için [Claude Science](/claude/science/) (beta). İlaç ve klinik araştırma kuruluşları için: [Yaşam bilimleri](/kurumsal/yasam-bilimleri/).
+Araştırma tarafında Anthropic'in ayrı bir ürünü var: veri analizi ve bilimsel çalışma için [Claude Science](/claude/science/) (beta, Claude'un içinde bir çalışma alanı). İlaç ve klinik araştırma kuruluşları için: [Yaşam bilimleri](/kurumsal/yasam-bilimleri/).
 
 ## HIPAA ve KVKK: aynı şey değil
 

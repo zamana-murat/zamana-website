@@ -1,13 +1,13 @@
 ---
 title: "Voice Mode: Claude ile Sesli Etkileşim"
-seoTitle: "Claude Sesli Mod: Açma ve Türkçe Durumu"
-description: "Claude sesli mod nasıl açılır, hangi planlarda var, Türkçe destekliyor mu? Desteklenen diller, sınırlar ve Türkçe için dikte alternatifi."
+seoTitle: "Claude Sesli Mod: Açma, Türkçe ve Dikte"
+description: "Claude sesli mod nasıl açılır, hangi planlarda var? Türkçe dahil 50 dil, 60 dilli dikte, telefonda canlı çeviri ve sınırlar."
 tags:
   - araclar
   - voice-mode
   - mobil
   - dikte
-lastUpdated: "2026-11-26"
+lastUpdated: "2026-12-19"
 ---
 
 Claude'un ses özelliği, yazmak yerine konuşarak Claude'la çalışmanıza izin verir. Beta olarak tüm planlarda (Free, Pro, Max, Ultra, Team, Enterprise) mobil uygulamalarda, masaüstünde ve web'de çalışır; elleriniz serbest kalır.
@@ -47,23 +47,25 @@ Aynı konuşma içinde her an metinden sese veya tersine geçiş yapabilirsiniz,
 
 ## Voice Mode Neye Uygundur?
 
-- Yazmanın zor olduğu anlarda dikte: yürüyüş, elleriniz doluyken (desteklenen dillerde, Türkçe için aşağıya bakın)
+- Yazmanın zor olduğu anlarda dikte: yürüyüş, elleriniz doluyken (Türkçe dahil desteklenen dillerde)
 - Uzun sözlü açıklamalar: yazması dakikalar alacak karmaşık bir bağlamı 30 saniyede anlatmak
 - Başka iş yaparken hızlı beyin fırtınası: Claude'la akıcı bir konuşma
 - Eller serbest belge incelemesi: "Bu raporun özetini söyle": dinlerken başka iş yaparsınız
 - Mobil kullanım: yoldayken Claude'la sesli konuşmak ([Claude Mobil](/wiki/araclar/claude-mobil/))
 
-## Türkçe Desteği
+## Türkçe sesli mod, dikte ve canlı çeviri
 
-Voice mode'un Türkçe desteği doğrulanmadı. Daha önce yayımlanan dil listesinde (İngilizce, Fransızca, Almanca, Hintçe, Endonezyaca, İtalyanca, Japonca, Korece, Brezilya Portekizcesi, İspanyolca) Türkçe yoktu; bu liste bir arama özetinden alınmıştı. Anthropic'in yardım sayfası Kasım 2026'da artık tam liste vermiyor, "çok daha fazla dil" destekleniyor ve İngilizce dışındaki dillerin beta olduğunu söylüyor. Kendi hesabınızda Settings > Capabilities > Voice > Spoken language (ya da Settings > General > Voice > Language) menüsünde Türkçe çıkıyor mu bakın; çıkmıyorsa aşağıdaki dikte yolunu kullanın. Claude yazılı Türkçeyi iyi anlar ve yazar; belirsizlik yalnız sesli konuşma tarafında.
+Sesli mod 17 Aralık 2026'dan beri 50 dili destekliyor ve Türkçe bu listede; İngilizce dışındaki diller beta. Dil seçimi Settings > Capabilities > Voice > Spoken language (ya da Settings > General > Voice > Language) altında. Kendi sesinizle, kendi iş kelimelerinizle deneyin; özel isimler ve teknik terimler yanlış yazılabilir, önemli bir metinde çıktıyı kontrol edin.
 
-Türkçe için alternatif: telefonun klavye dikte özelliğiyle (iOS ve Android'de klavyedeki mikrofon simgesi) konuşup metni Claude'a yazılı göndermek. Dikteyi telefon yapar, Claude yazılı metinle çalışır; Türkçede kalite telefonun dikteine bağlıdır. İngilizce çalışıyorsanız aşağıdaki notlar geçerli.
+Dikte ayrı bir özellik ve 60 dili kapsıyor. Masaüstünde diğer uygulamalara yazdıran hızlı dikte de var (beta). Telefonun klavye diktesi de çalışmaya devam eder: klavyedeki mikrofon simgesiyle konuşur, metni yazılı gönderirsiniz.
 
-İngilizce sesli kullanım için birkaç pratik not:
+Canlı sesli çeviri iPhone ve Android'de, Pro, Max ve Ultra planlarında beta olarak açık. Tek telefonu masaya koyup yüz yüze konuşmayı iki yönde çevirmek için kullanılır; yabancı bir tedarikçiyle ilk görüşmede işe yarar. Pro, Max, Ultra ve Team'de sesli modda belge, sunum ve tablo da hazırlatabilirsiniz (beta).
+
+Sesli kullanım için birkaç pratik not:
 
 - Normal hızda konuşun, çok yavaş ya da çok hızlı konuşmak transkripsiyon kalitesini düşürür
-- Özel isimler (şirket adı, kişi adı, teknik terim) bazen yanlış yazılabilir, konuşma sonrası metni kontrol edin veya yazıya geçip düzeltin
 - Gürültülü ortamlarda push-to-talk kullanın
+- Sesle verdiğiniz işin sonucunu yazılı kontrol edin
 
 ## Sınırlamalar
 
@@ -78,7 +80,7 @@ Voice mode sohbetin sesli sürümüdür. Cowork ve sohbet 16 Eylül 2026'dan iti
 
 ## Sesle Görev Vermek (Telefondan Görev)
 
-Konuşarak iş vermek kullanışlıdır; Türkçede bunu şimdilik Claude'un sesli modu değil, telefonun klavye diktesi sağlıyor. Diktesiyle yazdırdığınız görevi Cowork'ün telefondan görev özelliğine gönderirsiniz (Pro, Max, Ultra ve Team'de otomatik açık; eski Dispatch yeni kullanıcılara kapalı). Ayrıntı: [Telefondan görev: mobil Cowork ve Dispatch](/wiki/araclar/claude-mobil/#telefondan-görev-mobil-cowork-ve-dispatch).
+Konuşarak iş vermek kullanışlıdır. Diktesiyle ya da sesli modla anlattığınız görevi Cowork'ün telefondan görev özelliğine gönderirsiniz (Pro, Max, Ultra ve Team'de otomatik açık). Ayrıntı: [Telefondan görev: mobil Cowork](/wiki/araclar/claude-mobil/#telefondan-görev-mobil-cowork).
 
 Örnek: yolda direksiyondasınız, aklınıza bir iş gelir. Kenara çekince dikte edin:
 
@@ -95,7 +97,7 @@ Konuşmak size doğal geliyorsa kullanın, gelmiyorsa yazıyla devam edin.
 ## İlgili Sayfalar
 
 - [Claude Chat](/wiki/araclar/claude-chat/): Voice mode'un içinde yaşadığı ana arayüz
-- [Claude Mobil](/wiki/araclar/claude-mobil/): Mobil uygulama, telefondan görev ve eski Dispatch (yeni kullanıcılara kapalı)
+- [Claude Mobil](/wiki/araclar/claude-mobil/): Mobil uygulama ve telefondan görev
 - [Claude Nedir?](/wiki/temeller/claude-nedir/): Temel yetenek seti
 - [Araçlar Ana Sayfası](/wiki/araclar/): Tüm Claude araçlarının karar tablosu
 

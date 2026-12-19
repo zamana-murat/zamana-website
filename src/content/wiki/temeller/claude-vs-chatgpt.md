@@ -7,7 +7,7 @@ tags:
   - claude
   - chatgpt
   - karsilastirma
-lastUpdated: "2026-11-26"
+lastUpdated: "2026-12-19"
 ---
 
 "Claude mu ChatGPT mi?" sorusu en çok sorulan sorulardan biridir. Kısa ve dürüst cevap:
@@ -43,7 +43,7 @@ Pratikte fark şu: Claude, emin olmadığında size bunu söyler. "Bu konuda kes
 
 Claude'un güçlü olduğu alanlardan biri, ama fark eskisi kadar büyük değil.
 
-- Claude'un güncel modellerinde (Fable 5.1, Opus 5.5, Sonnet 5.5) bağlam penceresi (context window) tüm ücretli planlarda **1.000.000 token**'dır; plana göre fark yoktur. Bu, 150 sayfalık bir raporu tek oturumda okuyup tartışabilmek demektir.
+- Claude'un güncel modellerinde (Fable 5.2, Opus 5.5, Sonnet 5.5) bağlam penceresi (context window) tüm ücretli planlarda **1.000.000 token**'dır; plana göre fark yoktur. Bu, 150 sayfalık bir raporu tek oturumda okuyup tartışabilmek demektir.
 - OpenAI'nin güncel GPT-6 ailesi de API'de 1,05 milyon token bağlam sunuyor (Ekim 2026 itibarıyla). ChatGPT uygulamasında plana göre bağlam penceresini doğrulayamadık, güncel değer için OpenAI'nin sayfasına bakın. Pencere büyüklüğü artık belirleyici değil; asıl fark uzun belgede tutarlılık. Deneyimimizde Claude uzun belgelerde daha tutarlı özet çıkarıyor, ama bu sürümden sürüme değişir, kendi belgenizle deneyin.
 
 **Kimler için önemli:** Hukuk (uzun sözleşme analizi), finans (yıllık rapor incelemesi), operasyon (SOP arşivi), ihracat (uzun SPA dokümanları), üst yönetim (board paketleri).
@@ -66,7 +66,7 @@ Claude'un güçlü olduğu alanlardan biri, ama fark eskisi kadar büyük değil
 | Hazır uzmanlık | Skills (PDF, Excel, marketing, sales, legal, vb.) | GPTs (topluluk yapımı) |
 | Dış araç bağlantısı | MCP (açık standart), resmi dizinde 1.000'den fazla connector | Kendi uygulama ve bağlayıcı kataloğu + GPT Actions |
 | Proje alanları | Projects (claude.ai, 17 Eylül 2026'da yeniden tasarlandı) | Projects (ChatGPT) |
-| Zamanlanmış ve uzaktan görev | Scheduled Tasks; telefondan Cowork'e görev atama (Pro, Max, Ultra ve Team'de otomatik açık; eski Dispatch yeni kullanıcıya kapalı) | Zamanlanmış görevler |
+| Zamanlanmış ve uzaktan görev | Scheduled Tasks; telefondan Cowork'e görev atama (Pro, Max, Ultra ve Team'de otomatik açık) | Zamanlanmış görevler |
 
 **Önemli fark:** Claude'un kalıcı talimatları düz metindir: profil talimatını ayarlardan, Cowork klasörünüzdeki CLAUDE.md dosyasını bir editörle düzenlersiniz (sıradan sohbet CLAUDE.md okumaz, orada profil ve proje talimatı geçerlidir). ChatGPT de kaydettiklerini gösterir, ama onun hafızası proje klasöründe yaşayan, ekiple paylaşılıp sürüm kontrolüne alınabilen bir dosya değildir. Kurumsal kullanımda şeffaflık önemlidir: çalışanın Claude'a ne öğrettiği görülebilir olmalı.
 
@@ -231,7 +231,7 @@ Bu tek bir örnek; 20 farklı resmi yazışma tipinde fark daha incelikli. Genel
 
 Kasım 2026 itibarıyla başlıca gelişmeler:
 
-### Claude tarafı (Nisan-Kasım 2026)
+### Claude tarafı (Nisan-Aralık 2026)
 
 - 9 Nisan: **Cowork** masaüstünde genel kullanıma açıldı
 - 16 Nisan: **Claude Opus 4.7** yayınlandı
@@ -246,11 +246,12 @@ Kasım 2026 itibarıyla başlıca gelişmeler:
 - 6 Ekim: **Claude for Google Workspace** (Docs, Sheets, Slides eklentisi, genel beta)
 - 7 Ekim: **Haiku 5.5**; Max ve Team planlarına aylık API kredisi
 - 8 Ekim: Design, Slides ve Docs betadan çıktı, **Free dahil** tüm planlarda
-- Ekim-Kasım: **Claude Dashboards** (ücretli planlar) ve **Claude Motion** (Team, Enterprise) beta olarak geldi
+- Ekim-Kasım: **Claude Dashboards** (ücretli planlar) ve **Claude Motion** (Team, Enterprise) geldi; Motion Aralık'ta genel kullanıma açıldı
 - 9 Kasım: **Fable 5.2** ve **Mythos 5.2** (Mythos doğrulama programlarıyla sınırlı). Ayrıntı: [haber](/haberler/2026-11-09-claude-fable-5-2-mythos-5-2/)
 - 23 Ekim: Enterprise'ta birleşik Cowork ve sohbet arayüzü genel kullanıma açıldı
 - 30 Ekim dolayı: Max 20x'in yeni adı **Ultra**, Max 5x'in yeni adı **Max**
 - 5 Kasım: Enterprise için güvenlik merkezi ve ek erişim kontrolleri (kısmen beta)
+- Aralık: Claude Design her konuşmanın içine taşındı (ayrı claude.ai/design 14 Aralık'ta kapandı), eski Dispatch 11 Aralık'ta emekli oldu, Sheets, Whiteboards ve Motion 17 Aralık'ta genel kullanıma açıldı, Claude Tag Slack'te genel kullanımda, Apple Watch uygulaması geldi
 
 ### ChatGPT tarafı (Ekim 2026 itibarıyla)
 

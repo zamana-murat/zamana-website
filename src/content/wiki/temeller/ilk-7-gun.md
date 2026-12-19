@@ -7,7 +7,7 @@ tags:
   - baslangic
   - checklist
   - onboarding
-lastUpdated: "2026-11-26"
+lastUpdated: "2026-12-19"
 ---
 
 [İlk Kurulum](/wiki/temeller/ilk-kurulum/) tamam. Claude Desktop kurulu, abonelik aktif, Cowork çalışıyor. Şimdi asıl iş başlıyor: bilgiyi alışkanlığa çevirmek.
@@ -506,7 +506,7 @@ Dürüstçe cevaplayın:
 
 ### Daha Detay
 
-[Scheduled Tasks](/wiki/araclar/scheduled-tasks/) | [Telefondan görev](/wiki/araclar/claude-mobil/#telefondan-görev-mobil-cowork-ve-dispatch): Cowork'e telefondan görev atama (Pro, Max, Ultra ve Team'de otomatik açık; eski Dispatch yeni kullanıcılara kapalı) | İkinci hafta için: bağlı veriden kendiliğinden güncellenen pano isterseniz [Dashboards (beta)](/wiki/yetenekler/claude-design/)
+[Scheduled Tasks](/wiki/araclar/scheduled-tasks/) | [Telefondan görev](/wiki/araclar/claude-mobil/#telefondan-görev-mobil-cowork): Cowork'e telefondan görev atama (Pro, Max, Ultra ve Team'de otomatik açık) | İkinci hafta için: bağlı veriden kendiliğinden güncellenen pano isterseniz [Dashboards (beta)](/wiki/yetenekler/claude-design/)
 
 ---
 
