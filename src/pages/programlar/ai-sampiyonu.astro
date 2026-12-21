@@ -2,6 +2,7 @@
 import Layout from '../../layouts/Layout.astro';
 import ProgramSchema from '../../components/ProgramSchema.astro';
 import Price from '../../components/Price.astro';
+import UygulamaModulleri from '../../components/UygulamaModulleri.astro';
 import { LIST, nowText, priceHtml, priceText, campaign, campaignOn } from '../../data/pricing';
 ---
 
@@ -295,6 +296,8 @@ import { LIST, nowText, priceHtml, priceText, campaign, campaignOn } from '../..
     </div>
   </section>
 
+  <UygulamaModulleri sahip="kurumunuzun" kapsam="Hangisinin önce geleceğini keşif görüşmesinde seçeriz. Birini program sırasında kurarız, diğer ikisini 3 aylık destek süresinde birer uzaktan görüşmeyle tamamlarız." yazilimOrnek="eğitim takip listesi, soru cevap aracı, departman raporu" />
+
   <section class="section outcome">
     <div class="container container-narrow">
       <span class="eyebrow">Program Sonunda</span>
@@ -387,7 +390,7 @@ import { LIST, nowText, priceHtml, priceText, campaign, campaignOn } from '../..
               <span class="mfq-toggle" aria-hidden="true">+</span>
             </summary>
             <p>
-              Hayır. Program iş odaklıdır, API ve Claude Code öğretilmez. Şampiyonda teknik geçmiş aramıyoruz;
+              Hayır. Program iş odaklıdır, kod dersi verilmez; araçları Claude'a tarif ederek yaparız. Şampiyonda teknik geçmiş aramıyoruz;
               Claude'u kendi işinde kullanmaya istekli, meslektaşlarının sorusuna sabırla cevap verebilen, kurumda güvenilen biri arıyoruz.
             </p>
           </details>

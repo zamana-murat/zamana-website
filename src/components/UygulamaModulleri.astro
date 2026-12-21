@@ -1,0 +1,118 @@
+---
+// The three hands-on applications included in every program (social media, website, own software).
+// mode "tam": built together during the program. mode "gosterim": shown live, no setup promised.
+interface Props {
+  mode?: 'tam' | 'gosterim';
+  /** Who owns the accounts and the site, in the possessive: "firmanızın", "büronuzun"... */
+  sahip?: string;
+  /** Example tools for the software card, one phrase. */
+  yazilimOrnek?: string;
+  /** Card text overrides for professions whose advertising rules limit accounts and sites (lawyers, accountants). */
+  sosyalMetin?: string;
+  siteMetin?: string;
+  /** Extra sentence for professions with advertising rules. */
+  reklamNotu?: string;
+  /** What is set up when. Default fits programs whose sessions have room for one application. */
+  kapsam?: string;
+  /** Where the remaining work is finished, "tam" mode only. */
+  destek?: string;
+  alt?: boolean;
+}
+const {
+  mode = 'tam',
+  sahip = 'firmanızın',
+  yazilimOrnek = 'teklif hazırlama aracı, sipariş takibi, randevu listesi',
+  sosyalMetin,
+  siteMetin,
+  reklamNotu,
+  kapsam = 'Hangisinin önce geleceğini keşif görüşmesinde seçeriz. Birini oturumda kurarız, diğer ikisini 3 aylık destek süresinde birer uzaktan görüşmeyle tamamlarız.',
+  destek = '3 aylık destek süresinde',
+  alt = false,
+} = Astro.props;
+const tam = mode === 'tam';
+---
+
+<section class={`section${alt ? ' section--alt' : ''}`} id="uygulamalar">
+  <div class="container container-narrow">
+    <span class="eyebrow">{tam ? 'Programa Dahil' : 'Canlı Gösterim'}</span>
+    <h2 class="section-title">{tam ? 'Üç uygulamayı birlikte kuruyoruz' : 'Üç uygulamayı canlı görüyorsunuz'}</h2>
+    <p class="text-muted">
+      {tam
+        ? 'Öğrendiklerinizi gerçek işler üzerinde pekiştiriyoruz. Kurulumu kendi hesaplarınızda, sizinle birlikte yapıyoruz; program bitince siz yürütüyorsunuz.'
+        : 'Oturumda her birinin çalışan bir örneğini gösteriyoruz ve hangisinin size uyduğunu birlikte konuşup yol haritanıza yazıyoruz.'}
+    </p>
+
+    <div class="uyg-grid">
+      <div class="uyg-card">
+        <h3>Instagram ve Facebook</h3>
+        <p>
+          {sosyalMetin ?? 'Claude gelen mesajlara cevap yazar, gönderi ve hikaye hazırlar. Paylaşımlar siz onaylayınca yayınlanır. Emin olmadığı mesajı size bırakır.'}
+          {' '}<a href="/haberler/2026-12-10-saytad-baklava-instagram-ajani/">Çalışan bir örnek</a>
+        </p>
+      </div>
+      <div class="uyg-card">
+        <h3>Web sitesi</h3>
+        <p>
+          {siteMetin ?? `${sahip.charAt(0).toLocaleUpperCase('tr-TR') + sahip.slice(1)} sitesi baştan sona ele alınır: sayfa yapısı, metinler, telefonda görünüm ve Google için temel ayarlar.`}
+          {tam ? ' Sonraki güncellemeleri Claude ile kendiniz yaparsınız. Siteniz yoksa sıfırdan kurarız.' : ' Sitenizin hangi bölümünden başlanacağı belli olur.'}
+        </p>
+      </div>
+      <div class="uyg-card">
+        <h3>Kendi yazılımınız</h3>
+        <p>
+          İhtiyaç duyduğunuz küçük bir iş aracı, kod bilmeden, Claude'a tarif edilerek yapılır. Örnek: {yazilimOrnek}.
+        </p>
+      </div>
+    </div>
+
+    {tam ? (
+      <ul class="uyg-notes">
+        <li><strong>Sıra ve kapsam:</strong> {kapsam}</li>
+        <li><strong>Mesajlarda iki aşama:</strong> Önce Claude taslak yazar, siz gönderirsiniz. Cevaplar denemeden geçince, isterseniz otomatik cevap {destek} açılır.</li>
+        <li><strong>Dış ücretler size ait:</strong> Alan adı, barındırma ve mesajlara otomatik cevap için Claude API kullanımı ayrıca ödenir. Tutarı kurulumdan önce konuşuruz.</li>
+        <li><strong>Gerekenler:</strong> Instagram hesabınızın profesyonel hesap olması, Facebook sayfanızın ve sitenizin yönetici erişiminin sizde olması.</li>
+        <li><strong>Kapsam dışı:</strong> Büyük e-ticaret siteleri, ERP ve muhasebe programı entegrasyonu, sürekli bakım hizmeti. Bunlar ayrıca konuşulur.</li>
+        {reklamNotu && <li><strong>Meslek kuralları:</strong> {reklamNotu}</li>}
+      </ul>
+    ) : (
+      <p class="uyg-foot">
+        Kurulum bu programa dahil değildir. Birlikte kurmak isterseniz <a href="/programlar/firma-donusumu/">Firma Dönüşümü</a>,
+        {' '}<a href="/programlar/bireysel/">Bireysel</a> ya da <a href="/programlar/kurumsal/">Kurumsal Program</a>'da yapıyoruz.
+        {reklamNotu && ` ${reklamNotu}`}
+      </p>
+    )}
+  </div>
+</section>
+
+<style>
+  .uyg-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: var(--s-4);
+    margin-top: var(--s-4);
+  }
+  .uyg-card {
+    background: var(--c-white);
+    border: 1px solid var(--c-border);
+    border-top: 3px solid var(--c-gold);
+    border-radius: var(--r-card);
+    padding: var(--s-4);
+  }
+  .uyg-card h3 { margin-bottom: 0.4rem; font-size: 1.1rem; }
+  .uyg-card p { font-size: 0.95rem; line-height: 1.65; margin: 0; }
+  .uyg-card a, .uyg-foot a {
+    color: var(--c-navy);
+    text-decoration: underline;
+    text-decoration-color: var(--c-gold);
+    text-underline-offset: 3px;
+  }
+  .uyg-notes {
+    display: grid;
+    gap: var(--s-2);
+    margin-top: var(--s-4);
+    font-size: 0.95rem;
+    color: var(--c-text-muted);
+  }
+  .uyg-notes strong { color: var(--c-navy); }
+  .uyg-foot { margin-top: var(--s-4); font-size: 0.95rem; color: var(--c-text-muted); }
+</style>

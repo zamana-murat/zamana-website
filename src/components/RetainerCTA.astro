@@ -29,9 +29,10 @@ const VAT = 'Fiyatlara KDV dahil değildir.';
 const VARIANTS: Record<RetainerVariant, VariantCopy> = {
   default: {
     heading: "Claude'u şirketinize entegre edelim.",
-    body: `Zamana, <a href="/yapay-zeka-egitimi/">kurumsal yapay zeka eğitimi</a> için üç program sunuyor:
+    body: `Zamana, <a href="/yapay-zeka-egitimi/">kurumsal yapay zeka eğitimi</a> için dört ana program sunuyor:
       <strong>Yönetici AI Hazırlık</strong> (3 saat, ${priceHtml(LIST.yonetici)}),
-      <strong>Bireysel Program</strong> (3 hafta birebir, ${priceHtml(LIST.bireysel)}) veya
+      <strong>Bireysel Program</strong> (3 hafta birebir, ${priceHtml(LIST.bireysel)}),
+      <strong>Firma Dönüşümü</strong> (2 kişi, 3 hafta, ${priceHtml(LIST.firma)}) veya
       <strong>Kurumsal Retainer</strong> (6 çalışan, aylık ${priceHtml(LIST.retainer6)}, minimum 3 ay). ${VAT}`,
     primary: { label: 'Programları İncele', href: '/programlar/' },
   },
@@ -53,14 +54,14 @@ const VARIANTS: Record<RetainerVariant, VariantCopy> = {
     heading: "Claude'u büronuzun işine uyarlayalım.",
     body: `<a href="/programlar/hukuk-burolari/">Hukuk Büroları programı</a>: 3 hafta, sözleşme inceleme,
       dilekçe taslağı, atıf doğrulama ve müvekkil sırrı üzerine, 3 ay destekle.
-      Tek avukat <strong>${priceHtml(LIST.hukuk)}</strong>, her ek kişi ${priceHtml(LIST.ekKisi)} (2-4 kişi). ${VAT}`,
+      Tek avukat <strong>${priceHtml(LIST.hukuk)}</strong>, 2 kişi ${priceHtml(LIST.firma)}, sonraki her kişi ${priceHtml(LIST.ekKisi)}. ${VAT}`,
     primary: { label: 'Programı İncele', href: '/programlar/hukuk-burolari/' },
   },
   ihracat: {
     heading: "Claude'u ihracat ekibinize uyarlayalım.",
     body: `<a href="/programlar/ihracatcilar/">İhracatçılar programı</a>: teklif, proforma, yabancı dilde yazışma
       ve belge kontrolü üzerine Claude eğitimi, 3 ay destekle.
-      Tek kişi <strong>${priceHtml(LIST.ihracatci)}</strong>, her ek kişi ${priceHtml(LIST.ekKisi)} (2-4 kişi). ${VAT}`,
+      Tek kişi <strong>${priceHtml(LIST.ihracatci)}</strong>, 2 kişi ${priceHtml(LIST.firma)}, sonraki her kişi ${priceHtml(LIST.ekKisi)}. ${VAT}`,
     primary: { label: 'Programı İncele', href: '/programlar/ihracatcilar/' },
   },
   kamu: {

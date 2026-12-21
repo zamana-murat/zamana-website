@@ -2,6 +2,7 @@
 import Layout from '../../layouts/Layout.astro';
 import ProgramSchema from '../../components/ProgramSchema.astro';
 import Price from '../../components/Price.astro';
+import UygulamaModulleri from '../../components/UygulamaModulleri.astro';
 import { LIST, nowText, priceHtml, priceText, campaign, campaignOn } from '../../data/pricing';
 ---
 
@@ -52,7 +53,7 @@ import { LIST, nowText, priceHtml, priceText, campaign, campaignOn } from '../..
       </ul>
       <p class="text-muted" style="margin-top: var(--s-3);">
         Bu program metni sizin yerinize yazdırmak isteyenler için uygun değil; amaç akademik dürüstlüğü koruyarak hızlanmak.
-        Kod yazarak analiz, API ya da Claude Code öğretmiyoruz. Üniversite çapında idari birimleri de kapsayan bir yaygınlaştırma düşünüyorsanız
+        Kod yazarak analiz öğretmiyoruz; küçük araçları Claude'a tarif ederek yaparız. Üniversite çapında idari birimleri de kapsayan bir yaygınlaştırma düşünüyorsanız
         <a href="/programlar/kurumsal/">Kurumsal Retainer</a>, lisans öğrencileri ve yeni mezunlar için <a href="/programlar/yeni-mezun/">Yeni Mezun ve Kariyer Programı</a> daha uygun.
       </p>
     </div>
@@ -190,6 +191,8 @@ import { LIST, nowText, priceHtml, priceText, campaign, campaignOn } from '../..
     </div>
   </section>
 
+  <UygulamaModulleri sahip="akademik profilinizin ya da araştırma grubunuzun" yazilimOrnek="kaynak takip listesi, anket veri temizleme aracı, ders materyali düzenleyici" />
+
   <section class="section outcome">
     <div class="container container-narrow">
       <span class="eyebrow">Üç Hafta Sonunda</span>
@@ -286,7 +289,7 @@ import { LIST, nowText, priceHtml, priceText, campaign, campaignOn } from '../..
             </summary>
             <p>
               Evet, bu programda kod yazmıyorsunuz. Tabloyu yüklüyorsunuz, Claude analizi kendi ortamında yapıyor, siz sonucu ve yöntemi sorguluyorsunuz.
-              Ama sınırı açık söyleyelim: bu bir istatistik kursu değil ve yayına girecek analizin sorumluluğu sizde. Kod, API ya da Claude Code öğretmiyoruz.
+              Ama sınırı açık söyleyelim: bu bir istatistik kursu değil ve yayına girecek analizin sorumluluğu sizde. Kod dersi vermiyoruz.
             </p>
           </details>
         </li>

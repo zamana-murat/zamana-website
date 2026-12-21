@@ -110,7 +110,7 @@ Eskiden bu iş ya hiç yapılmıyordu ya da yarım saat üzülerek yazılıyordu
 - Tahsilat takibi: haftalık otomatik geciken-fatura taraması + taslak hatırlatma
 - Durgun dönem kampanyası: tetik bazlı (satış düşünce öneri gelsin)
 
-Tek başınıza ya da küçük bir ekiple çalışıyorsanız [Bireysel Program](/programlar/bireysel/) 3 hafta boyunca kendi işiniz üzerinden ilerler; ekip büyüdüğünde [ekibinizle 3 aylık Claude programı](/programlar/kurumsal/) devreye girer.
+Tek başınıza çalışıyorsanız [Bireysel Program](/programlar/bireysel/) 3 hafta boyunca kendi işiniz üzerinden ilerler. 2-5 kişilik bir ekipseniz [Firma Dönüşümü](/programlar/firma-donusumu/) sosyal medya hesaplarınızı, web sitenizi ve küçük bir iş aracını sizinle birlikte kurar. Ekip büyüdüğünde [ekibinizle 3 aylık Claude programı](/programlar/kurumsal/) devreye girer.
 
 ## İlgili Sayfalar
 

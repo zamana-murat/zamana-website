@@ -1,5 +1,5 @@
 ---
-import { LIST } from '../data/pricing';
+import { LIST, priceHtml } from '../data/pricing';
 import Layout from '../layouts/Layout.astro';
 import ProgramCard from '../components/ProgramCard.astro';
 import { claudeNavColumns } from '../data/claude-nav';
@@ -177,17 +177,17 @@ const websiteSchema = {
   <section class="section section--alt" id="programlar">
     <div class="container">
       <div class="text-center" style="margin-bottom: var(--s-6);">
-        <span class="eyebrow">Üç Program</span>
+        <span class="eyebrow">Dört Program</span>
         <h2 class="section-title center">Size Uygun Olanı Seçin</h2>
         <p class="lead center">
-          Aynı yaklaşım, üç ölçek: yöneticiler için 3 saatlik anlama oturumu, bireysel profesyoneller için 3 hafta, şirketler için 3 aylık tam dönüşüm.
+          Aynı yaklaşım, dört ölçek: yöneticiler için 3 saatlik anlama oturumu, bireysel profesyoneller ve küçük firmalar için 3 hafta, 6 ve üzeri çalışanı olan şirketler için 3 ay.
         </p>
         <p class="text-muted" style="margin-top: var(--s-3);">
           Eğitim seçerken neye bakılır? <a href="/yapay-zeka-egitimi/" style="text-decoration: underline;">Kurumsal yapay zeka eğitimi rehberi</a>
         </p>
       </div>
 
-      <div class="grid grid-3" style="max-width: 1200px; margin: 0 auto;">
+      <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); max-width: 1320px; margin: 0 auto;">
         <ProgramCard
           title="Bireysel Program"
           badge="Hızlı Başlangıç"
@@ -202,10 +202,30 @@ const websiteSchema = {
             "İstanbul dışı: Zoom/Google Meet",
             "3 ay sınırsız telefon desteği",
             "30 dakika cevap garantisi",
+            "Sosyal medya, web sitesi ve kendi yazılımınız birlikte kurulur",
             "Gerek görülürse ücretsiz ek ders saati",
           ]}
           ctaHref="/programlar/bireysel/"
-          ctaText="Bireysel Programı İncele"
+          ctaText="Detayları Gör"
+        />
+        <ProgramCard
+          title="Firma Dönüşümü"
+          badge="2-5 Kişi"
+          price={LIST.firma}
+          duration="2 kişi · 3 hafta · 3 ay destek"
+          priceSubtext={`Her ek kişi +${priceHtml(LIST.ekKisi)} + KDV`}
+          audience="Küçük işletmeler: firma sahibi ve işi yürüten çalışanlar."
+          features={[
+            "3 hafta × 3 saat grup oturumu",
+            "Instagram ve Facebook: mesaj cevabı ve onaylı paylaşım",
+            "Web sitenizin baştan sona yenilenmesi",
+            "İhtiyacınız olan küçük bir yazılımın yapılması",
+            "Teklif, yazışma ve Excel işleri",
+            "Hepsi sizinle birlikte, kendi hesaplarınızda",
+            "3 ay sınırsız telefon desteği",
+          ]}
+          ctaHref="/programlar/firma-donusumu/"
+          ctaText="Detayları Gör"
         />
         <ProgramCard
           title="Kurumsal Program"
@@ -218,6 +238,7 @@ const websiteSchema = {
           features={[
             "Çalışan başı 6 saat eğitim",
             "Departmana özel müfredat (12 rol kapsamı)",
+            "Sosyal medya, web sitesi ve kendi yazılımınız birlikte kurulur",
             "İstanbul içi: yerinde yüz yüze",
             "İstanbul dışı: yerinde ya da online (firma tercihi)",
             "Tüm ekip için sınırsız telefon desteği",
@@ -226,7 +247,7 @@ const websiteSchema = {
             "Gerek görülürse ücretsiz ek ders saati",
           ]}
           ctaHref="/programlar/kurumsal/"
-          ctaText="Kurumsal Programı İncele"
+          ctaText="Detayları Gör"
           highlighted={true}
         />
         <ProgramCard
@@ -242,19 +263,20 @@ const websiteSchema = {
             "AI nedir, ne değildir",
             "Anonim vaka üzerinden çalışma",
             "Şirketinize özel use case haritası",
+            "Sosyal medya, web sitesi ve yazılım için canlı gösterim",
             "30/60/90 günlük yol haritası çıktısı",
             "Claude aboneliği zorunlu değil, tavsiye",
           ]}
           ctaHref="/programlar/ceo-brifing/"
-          ctaText="Yönetici AI Hazırlık'ı İncele"
+          ctaText="Detayları Gör"
         />
       </div>
 
       <p class="text-center" style="margin-top: var(--s-5);">
-        <a href="/programlar/karsilastirma/" class="link-arrow">Üç programı karşılaştır <span aria-hidden="true">→</span></a>
+        <a href="/programlar/karsilastirma/" class="link-arrow">Programları karşılaştır <span aria-hidden="true">→</span></a>
       </p>
       <p class="text-center" style="margin-top: var(--s-2);">
-        <a href="/programlar/#uzman-programlar" class="link-arrow">Uzman programlar: AI şampiyonu, ihracat, hukuk, kamu, akademi, yeni mezun <span aria-hidden="true">→</span></a>
+        <a href="/programlar/#uzman-programlar" class="link-arrow">Uzman programlar: AI şampiyonu, ihracat, hukuk, muhasebe, kamu, akademi, yeni mezun <span aria-hidden="true">→</span></a>
       </p>
     </div>
   </section>

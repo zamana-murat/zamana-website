@@ -6,7 +6,7 @@ import Layout from '../layouts/Layout.astro';
 const faqs = [
   {
     q: 'Claude eğitimi için yazılımcı olmak gerekir mi?',
-    a: 'Hayır. Zamana\'nın Claude eğitimi iş eğitimidir: kod yazmayan roller için tasarlanmıştır ve API ya da Claude Code içermez. Dosya açıp kaydedebiliyor ve ne istediğinizi yazıyla anlatabiliyorsanız yeterlidir.',
+    a: 'Hayır. Zamana\'nın Claude eğitimi iş eğitimidir: kod yazmayan roller için tasarlanmıştır, kod dersi içermez. Küçük iş araçlarını Claude\'a tarif ederek birlikte yaparız. Dosya açıp kaydedebiliyor ve ne istediğinizi yazıyla anlatabiliyorsanız yeterlidir.',
   },
   {
     q: 'Claude kursu online olarak alınabilir mi?',
@@ -73,7 +73,7 @@ const faqSchema = {
       <div class="tldr-card">
         <span class="tldr-label">Kısaca</span>
         <p>
-          Zamana'nın Claude eğitimi, Türkiye'deki profesyoneller ve ekipler için Türkçe verilen, sizin gerçek işiniz üzerinden ilerleyen bir iş eğitimidir. Satış, finans, hukuk, İK, operasyon ve yönetim gibi kod yazmayan rollere yöneliktir; API ve Claude Code eğitimi değildir. Oturumlarda şirket bilgisini Projects ile Claude'a tanıtmayı, tekrar eden işleri Skills ile standartlaştırmayı, dosya ve görev odaklı çalışmak için Cowork'ü, tablo ve belge işini hızlandırmak için Claude in Excel ve Office'i, iyi prompt yazmayı ve KVKK açısından hangi veriyi paylaşabileceğinizi öğrenirsiniz. Oturum aralarında öğrendiklerinizi kendi işinizde uygularsınız; program bitince elinizde prompt kütüphaneniz ve çalışan bir kurulum kalır. Örnekler sizin sektörünüzden ve dosyalarınızdan gelir. Formatlar: tek kişilik Bireysel Program (3 hafta), ekipler için Kurumsal Program (en az 3 ay), yöneticiler için 3 saatlik tek oturum ve uzman programlar. İstanbul'da yüz yüze, diğer şehirlerde Zoom veya Google Meet ile çalışılır.
+          Zamana'nın Claude eğitimi, Türkiye'deki profesyoneller ve ekipler için Türkçe verilen, sizin gerçek işiniz üzerinden ilerleyen bir iş eğitimidir. Satış, finans, hukuk, İK, operasyon ve yönetim gibi kod yazmayan rollere yöneliktir. Sosyal medya hesaplarınız, web siteniz ve küçük bir iş yazılımı eğitim sırasında birlikte kurulur. Oturumlarda şirket bilgisini Projects ile Claude'a tanıtmayı, tekrar eden işleri Skills ile standartlaştırmayı, dosya ve görev odaklı çalışmak için Cowork'ü, tablo ve belge işini hızlandırmak için Claude in Excel ve Office'i, iyi prompt yazmayı ve KVKK açısından hangi veriyi paylaşabileceğinizi öğrenirsiniz. Oturum aralarında öğrendiklerinizi kendi işinizde uygularsınız; program bitince elinizde prompt kütüphaneniz ve çalışan bir kurulum kalır. Örnekler sizin sektörünüzden ve dosyalarınızdan gelir. Formatlar: tek kişilik Bireysel Program (3 hafta), 2-5 kişilik firmalar için Firma Dönüşümü (3 hafta), ekipler için Kurumsal Program (en az 3 ay), yöneticiler için 3 saatlik tek oturum ve uzman programlar. İstanbul'da yüz yüze, diğer şehirlerde Zoom veya Google Meet ile çalışılır.
         </p>
       </div>
     </div>
@@ -93,6 +93,12 @@ const faqSchema = {
           <p class="prog-desc">Tek kişi için 3 hafta, haftada 2 saat birebir (6 saat), kendi işiniz üzerinden. 3 ay telefon desteği, size özel CLAUDE.md. Sonrası aylık devam desteği <Price amount={LIST.devamDestegi} /> + KDV.</p>
           <a href="/programlar/bireysel/" class="btn btn--secondary">Bireysel Programı İncele</a>
         </div>
+        <div class="prog-card">
+          <span class="prog-eyebrow">Firma Dönüşümü</span>
+          <p class="prog-price"><Price amount={LIST.firma} /> <span>+ KDV</span></p>
+          <p class="prog-desc">2 kişi için 3 hafta, haftada 3 saat; her ek kişi <Price amount={LIST.ekKisi} />. Sosyal medya hesaplarınız, web siteniz ve ihtiyacınız olan küçük bir yazılım birlikte kurulur, 3 ay destek.</p>
+          <a href="/programlar/firma-donusumu/" class="btn btn--secondary">Programı İncele</a>
+        </div>
         <div class="prog-card prog-card--gold">
           <span class="prog-eyebrow">Kurumsal Program</span>
           <p class="prog-price"><Price amount={LIST.retainer6} /> <span>+ KDV / ay</span></p>
@@ -108,7 +114,7 @@ const faqSchema = {
         <div class="prog-card">
           <span class="prog-eyebrow">Uzman programlar</span>
           <p class="prog-price"><Price amount={LIST.yeniMezun} />'den <span>+ KDV</span></p>
-          <p class="prog-desc">AI Şampiyonu, İhracatçılar, Hukuk Büroları, Kamu Kurumları, Akademisyenler ve Yeni Mezun programları. Fiyat programa ve kişi sayısına göre değişir.</p>
+          <p class="prog-desc">AI Şampiyonu, İhracatçılar, Hukuk Büroları, Muhasebe Büroları, Kamu Kurumları, Akademisyenler ve Yeni Mezun programları. Fiyat programa ve kişi sayısına göre değişir.</p>
           <a href="/programlar/" class="btn btn--secondary">Tüm Programları Gör</a>
         </div>
       </div>

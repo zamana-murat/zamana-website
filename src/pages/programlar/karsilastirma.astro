@@ -2,24 +2,25 @@
 import Layout from '../../layouts/Layout.astro';
 
 const rows = [
-  { label: 'Süre',                  ceo: '3 saat tek oturum',              bireysel: '3 hafta + 3 ay destek',     kurumsal: 'Minimum 3 ay, sonra aylık uzar' },
-  { label: 'Katılımcı sayısı',       ceo: '1 kişi (yönetici)',               bireysel: '1 kişi',                    kurumsal: '6 çalışan' },
-  { label: 'Kişi başı eğitim saati', ceo: '3 saat',                          bireysel: '6 saat (3×2)',              kurumsal: '6 saat (2×3)' },
-  { label: 'Toplam eğitim saati',    ceo: '3 saat',                          bireysel: '6 saat',                    kurumsal: '36 saat (6 × 6)' },
-  { label: 'Telefon desteği',        ceo: 'Standart müşteri iletişimi',     bireysel: '3 ay sınırsız',             kurumsal: 'Sınırsız (tüm ekip, eğitim süresince)' },
-  { label: 'Format (İstanbul içi)',   ceo: 'Yerinde yüz yüze',                bireysel: 'Yerinde yüz yüze',          kurumsal: 'Yerinde yüz yüze' },
-  { label: 'Format (İstanbul dışı)',  ceo: 'Yerinde ya da online (kişi tercihi, yerinde seçilirse seyahat masrafı kişiye ait)', bireysel: 'Zoom/Google Meet',          kurumsal: 'Yerinde ya da online (firma tercihi, yerinde seçilirse seyahat masrafı firmaya ait)' },
-  { label: 'Zaman',                  ceo: 'Hafta sonu (Cumartesi/Pazar)',   bireysel: 'Hafta içi veya hafta sonu', kurumsal: 'Hafta içi mesai saatinde' },
-  { label: 'Fiyat',                  ceo: `${priceHtml(LIST.yonetici)} + KDV (tek seferlik)`,  bireysel: `${priceHtml(LIST.bireysel)} + KDV (tek seferlik)`, kurumsal: `${priceHtml(LIST.retainer6)} + KDV / ay (min. 3 ay, ödeme aylık)` },
-  { label: 'Kişi başı maliyet',      ceo: priceHtml(LIST.yonetici),                       bireysel: priceHtml(LIST.bireysel),                 kurumsal: `${priceHtml(LIST.retainerMin / 6)} (3 ay için)` },
-  { label: 'Claude aboneliği',       ceo: 'Zorunlu değil (tavsiye)',         bireysel: 'İlk ay Max önerilir (Pro ile de başlanabilir)', kurumsal: 'İlk ay Max önerilir; Team planı önerilir, zorunlu değil' },
-  { label: 'Ek ders',                ceo: 'Yok',                             bireysel: 'Gerek görülürse ücretsiz',  kurumsal: 'Gerek görülürse ücretsiz' },
-  { label: 'Hedef alıcı',            ceo: 'Yöneticiler',                    bireysel: 'Bireysel profesyonel (B2C)', kurumsal: 'Şirket (B2B)' },
-  { label: 'Müfredat odağı',         ceo: 'Anlama ve karar',                bireysel: 'Kişisel iş akışı',          kurumsal: 'Departman bazlı + ekip dinamiği' },
-  { label: 'Çıktı',                   ceo: 'Yol haritası, karar',            bireysel: 'Çalışan kurulum + otomasyon', kurumsal: '6 Claude şampiyonu, ekip dönüşümü' },
-  { label: 'Şirket içi yayılım',     ceo: "Yok (yöneticiye özel)",              bireysel: 'Yok (kişisel)',             kurumsal: '6 çalışan = kritik kütle' },
-  { label: 'KVKK / politika',        ceo: 'Genel çerçeve, anonim vaka',     bireysel: 'Genel rehberlik',           kurumsal: 'Şirket politika dokümanı' },
-  { label: 'İlerleme raporu',        ceo: 'Yok',                             bireysel: 'Yok',                       kurumsal: '1. ve 2. ay sunumu' },
+  { label: 'Süre',                  ceo: '3 saat tek oturum',              bireysel: '3 hafta + 3 ay destek',     firma: '3 hafta + 3 ay destek', kurumsal: 'Minimum 3 ay, sonra aylık uzar' },
+  { label: 'Katılımcı sayısı',       ceo: '1 kişi (yönetici)',               bireysel: '1 kişi',                    firma: '2-5 kişi', kurumsal: '6 çalışan' },
+  { label: 'Kişi başı eğitim saati', ceo: '3 saat',                          bireysel: '6 saat (3×2)',              firma: '9 saat (3×3, grup)', kurumsal: '6 saat (2×3)' },
+  { label: 'Toplam eğitim saati',    ceo: '3 saat',                          bireysel: '6 saat',                    firma: '9 saat', kurumsal: '36 saat (6 × 6)' },
+  { label: 'Telefon desteği',        ceo: 'Standart müşteri iletişimi',     bireysel: '3 ay sınırsız',             firma: '3 ay sınırsız', kurumsal: 'Sınırsız (tüm ekip, eğitim süresince)' },
+  { label: 'Format (İstanbul içi)',   ceo: 'Yerinde yüz yüze',                bireysel: 'Yerinde yüz yüze',          firma: 'Yerinde yüz yüze', kurumsal: 'Yerinde yüz yüze' },
+  { label: 'Format (İstanbul dışı)',  ceo: 'Yerinde ya da online (kişi tercihi, yerinde seçilirse seyahat masrafı kişiye ait)', bireysel: 'Zoom/Google Meet',          firma: 'Zoom/Google Meet', kurumsal: 'Yerinde ya da online (firma tercihi, yerinde seçilirse seyahat masrafı firmaya ait)' },
+  { label: 'Zaman',                  ceo: 'Hafta sonu (Cumartesi/Pazar)',   bireysel: 'Hafta içi veya hafta sonu', firma: 'Hafta içi veya hafta sonu', kurumsal: 'Hafta içi mesai saatinde' },
+  { label: 'Fiyat',                  ceo: `${priceHtml(LIST.yonetici)} + KDV (tek seferlik)`,  bireysel: `${priceHtml(LIST.bireysel)} + KDV (tek seferlik)`, firma: `${priceHtml(LIST.firma)} + KDV (2 kişi, her ek kişi ${priceHtml(LIST.ekKisi)})`, kurumsal: `${priceHtml(LIST.retainer6)} + KDV / ay (min. 3 ay, ödeme aylık)` },
+  { label: 'Kişi başı maliyet',      ceo: priceHtml(LIST.yonetici),                       bireysel: priceHtml(LIST.bireysel),                 firma: `${priceHtml(LIST.firma / 2)} (2 kişide)`, kurumsal: `${priceHtml(LIST.retainerMin / 6)} (3 ay için)` },
+  { label: 'Claude aboneliği',       ceo: 'Zorunlu değil (tavsiye)',         bireysel: 'İlk ay Max önerilir (Pro ile de başlanabilir)', firma: 'İlk ay Max önerilir (Pro ile de başlanabilir)', kurumsal: 'İlk ay Max önerilir; Team planı önerilir, zorunlu değil' },
+  { label: 'Ek ders',                ceo: 'Yok',                             bireysel: 'Gerek görülürse ücretsiz',  firma: 'Yok, destek süresinde telefonla', kurumsal: 'Gerek görülürse ücretsiz' },
+  { label: 'Sosyal medya, web sitesi, yazılım', ceo: 'Canlı gösterim', bireysel: 'Birlikte kurulur: biri oturumda, ikisi destek süresinde', firma: 'Üçü de oturumlarda, birlikte kurulur', kurumsal: 'Birlikte kurulur, 2. ve 3. ayda' },
+  { label: 'Hedef alıcı',            ceo: 'Yöneticiler',                    bireysel: 'Bireysel profesyonel (B2C)', firma: 'Küçük işletme', kurumsal: 'Şirket (B2B)' },
+  { label: 'Müfredat odağı',         ceo: 'Anlama ve karar',                bireysel: 'Kişisel iş akışı',          firma: 'Günlük işler + üç uygulama', kurumsal: 'Departman bazlı + ekip dinamiği' },
+  { label: 'Çıktı',                   ceo: 'Yol haritası, karar',            bireysel: 'Çalışan kurulum + otomasyon', firma: 'Sosyal medya düzeni, yeni site, küçük iş aracı', kurumsal: '6 Claude şampiyonu, ekip dönüşümü' },
+  { label: 'Şirket içi yayılım',     ceo: "Yok (yöneticiye özel)",              bireysel: 'Yok (kişisel)',             firma: '2-5 kişilik ekip', kurumsal: '6 çalışan = kritik kütle' },
+  { label: 'KVKK / politika',        ceo: 'Genel çerçeve, anonim vaka',     bireysel: 'Genel rehberlik',           firma: 'Bir sayfalık kullanım kuralı', kurumsal: 'Şirket politika dokümanı' },
+  { label: 'İlerleme raporu',        ceo: 'Yok',                             bireysel: 'Yok',                       firma: 'Yok', kurumsal: '1. ve 2. ay sunumu' },
 ];
 
 const recRows: { situation: string; rec: string; href?: string }[] = [
@@ -30,7 +31,9 @@ const recRows: { situation: string; rec: string; href?: string }[] = [
   { situation: 'Şirketiniz kurumsal program almıyor, kendiniz ödüyorsunuz', rec: 'Bireysel' },
   { situation: 'Freelance / bağımsız profesyonel',                   rec: 'Bireysel' },
   { situation: '6+ çalışanı olan şirket, AI dönüşümü istiyor',       rec: 'Kurumsal' },
-  { situation: 'Küçük işletme (1-3 kişi)',                            rec: 'Her kilit kişi için Bireysel' },
+  { situation: 'Küçük işletme, tek kişi katılacak',                    rec: 'Bireysel' },
+  { situation: 'Küçük işletme, 2-5 kişi katılacak',                    rec: 'Firma Dönüşümü', href: '/programlar/firma-donusumu/' },
+  { situation: 'Mali müşavir ya da muhasebe bürosusunuz',             rec: 'Muhasebe Büroları için Claude', href: '/programlar/muhasebe-burolari/' },
   { situation: 'Büyük kurumsal şirket (50+ çalışan)',                rec: 'Genişletilmiş Kurumsal (12, 18 ya da 24 çalışan)' },
   { situation: '"Pazar sabahı evde öğrenmek isterim"',                 rec: 'Bireysel' },
   { situation: "Claude'u kurum içinde başkalarına siz öğreteceksiniz",  rec: 'AI Şampiyonu (şampiyon yolu)', href: '/programlar/ai-sampiyonu/' },
@@ -57,7 +60,7 @@ import { LIST, nowText, priceHtml, priceText, campaign, campaignOn } from '../..
       <h1>Yapay zeka eğitimi ne kadar tutar, nasıl seçilir?</h1>
       <p class="lead">
         Kurumsal yapay zeka eğitimi fiyatları süreye, kişi sayısına ve eğitimin ne kadar sizin işinize göre kurulduğuna göre değişir.
-        Sayfada Zamana fiyatlarını, fiyatı neyin belirlediğini, herhangi bir sağlayıcıya sorabileceğiniz 7 soruyu ve üç ana programın yan yana karşılaştırmasını bulursunuz.
+        Sayfada Zamana fiyatlarını, fiyatı neyin belirlediğini, herhangi bir sağlayıcıya sorabileceğiniz 7 soruyu ve dört ana programın yan yana karşılaştırmasını bulursunuz.
       </p>
     </div>
   </section>
@@ -73,10 +76,11 @@ import { LIST, nowText, priceHtml, priceText, campaign, campaignOn } from '../..
         <tbody>
           <tr><td><a href="/programlar/ceo-brifing/">Yönetici AI Hazırlık</a>, 3 saatlik tek oturum</td><td><strong><Price amount={LIST.yonetici} /></strong></td></tr>
           <tr><td><a href="/programlar/bireysel/">Bireysel Program</a>, 3 hafta, 1 kişi, 3 ay destek dahil</td><td><strong><Price amount={LIST.bireysel} /></strong>, tek seferlik. Sonrası aylık devam desteği <Price amount={LIST.devamDestegi} /></td></tr>
+          <tr><td><a href="/programlar/firma-donusumu/">Firma Dönüşümü</a> ve <a href="/programlar/muhasebe-burolari/">Muhasebe Büroları</a>, 3 hafta, 2 kişi, 3 ay destek dahil</td><td><strong><Price amount={LIST.firma} /></strong>, tek seferlik. Ek kişi + <Price amount={LIST.ekKisi} /> (5 kişiye kadar)</td></tr>
           <tr><td><a href="/programlar/kurumsal/">Kurumsal Program</a>, 6 çalışan, minimum 3 ay</td><td><strong><Price amount={LIST.retainer6} /> / ay</strong> (3 ay için <Price amount={LIST.retainerMin} />)</td></tr>
           <tr><td>Kurumsal Program, 12 / 18 / 24 çalışan</td><td><strong><Price amount={LIST.retainer12} /> / <Price amount={LIST.retainer18} /> / <Price amount={LIST.retainer24} /> / ay</strong></td></tr>
           <tr><td><a href="/programlar/ai-sampiyonu/">AI Şampiyonu</a> (Şampiyon yolu / Eğitmen yolu)</td><td><strong><Price amount={LIST.sampiyon} /></strong> (Kurumsal müşteriye <Price amount={LIST.sampiyonRetainer} />) / <strong><Price amount={LIST.egitmen} /></strong></td></tr>
-          <tr><td><a href="/programlar/ihracatcilar/">İhracatçılar</a> ve <a href="/programlar/hukuk-burolari/">Hukuk Büroları</a></td><td><strong><Price amount={LIST.egitmen} /></strong> tek kişi, ek kişi + <Price amount={LIST.ekKisi} /> (2-4 kişi)</td></tr>
+          <tr><td><a href="/programlar/ihracatcilar/">İhracatçılar</a> ve <a href="/programlar/hukuk-burolari/">Hukuk Büroları</a></td><td><strong><Price amount={LIST.hukuk} /></strong> tek kişi, <Price amount={LIST.firma} /> 2 kişi, sonraki her kişi + <Price amount={LIST.ekKisi} /> (4 kişiye kadar)</td></tr>
           <tr><td><a href="/programlar/kamu-kurumlari/">Kamu Kurumları</a> semineri / atölye</td><td><strong><Price amount={LIST.egitmen} /></strong> (aynı kurumda ikinci seminer <Price amount={LIST.kamuIkinciSeminer} />) / <strong><Price amount={LIST.kamuAtolye} /></strong></td></tr>
           <tr><td><a href="/programlar/akademisyenler/">Akademisyenler</a></td><td><strong><Price amount={LIST.akademisyen} /></strong>, grup (3-6 kişi) <Price amount={LIST.akademisyenGrup} /></td></tr>
           <tr><td><a href="/programlar/yeni-mezun/">Yeni Mezun</a> kohortu</td><td><strong><Price amount={LIST.yeniMezun} /></strong> kişi başı</td></tr>
@@ -134,7 +138,7 @@ import { LIST, nowText, priceHtml, priceText, campaign, campaignOn } from '../..
   <section class="section" style="padding-bottom: 0;">
     <div class="container">
       <span class="eyebrow">Ana Programlar</span>
-      <h2 class="section-title">Üç ana program yan yana</h2>
+      <h2 class="section-title">Dört ana program yan yana</h2>
     </div>
   </section>
 
@@ -150,6 +154,13 @@ import { LIST, nowText, priceHtml, priceText, campaign, campaignOn } from '../..
                   <span class="th-tag">Bireysel</span>
                   <span class="th-price"><Price amount={LIST.bireysel} /> <em>+ KDV</em></span>
                   <a href="/programlar/bireysel/" class="th-link">Detaylar →</a>
+                </div>
+              </th>
+              <th>
+                <div class="th-card">
+                  <span class="th-tag">Firma Dönüşümü</span>
+                  <span class="th-price"><Price amount={LIST.firma} /> <em>+ KDV</em></span>
+                  <a href="/programlar/firma-donusumu/" class="th-link">Detaylar →</a>
                 </div>
               </th>
               <th>
@@ -173,6 +184,7 @@ import { LIST, nowText, priceHtml, priceText, campaign, campaignOn } from '../..
               <tr>
                 <th scope="row">{r.label}</th>
                 <td set:html={r.bireysel} />
+                <td set:html={r.firma} />
                 <td set:html={r.kurumsal} />
                 <td set:html={r.ceo} />
               </tr>

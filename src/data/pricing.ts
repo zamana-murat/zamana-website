@@ -34,7 +34,8 @@ export const LIST = {
   egitmen: 45_000,
   ihracatci: 45_000,
   hukuk: 45_000,
-  ekKisi: 20_000, // ihracatçı / hukuk ekip, kişi başı
+  firma: 50_000, // 2 kişilik ekip: Firma Dönüşümü, Muhasebe, Hukuk büro paketi, İhracat ekibi
+  ekKisi: 20_000, // aynı programlarda 3. kişiden itibaren, kişi başı
   kamuSeminer: 45_000,
   kamuIkinciSeminer: 35_000,
   kamuAtolye: 30_000,

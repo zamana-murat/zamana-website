@@ -90,4 +90,4 @@ Anthropic'in aktardığına göre bir peynir şirketi (Rebel Cheese) kargo fatur
 
 ## Zamana'nın notu
 
-Plugin hazır iş akışı verir. Hangi akışın işletmenizde işe yarayacağını ve verinin hangi programdan nasıl alınacağını belirlemek ise ayrı bir iştir. 1-3 kişilik işletmelerde önce kilit kişinin, genelde işletme sahibinin, Claude'u kendi işine yerleştirmesini öneriyoruz: [Bireysel Program](/programlar/bireysel/). Daha büyük ekipler için: [Kurumsal Program](/programlar/kurumsal/).
+Plugin hazır iş akışı verir. Hangi akışın işletmenizde işe yarayacağını ve verinin hangi programdan nasıl alınacağını belirlemek ise ayrı bir iştir. Tek kişi başlayacaksa [Bireysel Program](/programlar/bireysel/), 2-5 kişi birlikte katılacaksa [Firma Dönüşümü](/programlar/firma-donusumu/) uygun. Daha büyük ekipler için: [Kurumsal Program](/programlar/kurumsal/).

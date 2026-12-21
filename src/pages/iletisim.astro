@@ -53,12 +53,14 @@ const ind = campaignOn() ? `, ${campaign.percentLabel} indirimli` : '';
               <select id="program" name="program">
                 <option value="">Henüz emin değilim, dinleyip karar vermek istiyorum</option>
                 <option value="bireysel">Bireysel Program ({nowText(LIST.bireysel)} + KDV{ind})</option>
+                <option value="firma-donusumu">Firma Dönüşümü ({nowText(LIST.firma)} + KDV, 2 kişi{ind})</option>
                 <option value="kurumsal">Kurumsal Program ({nowText(LIST.retainer6)} + KDV / ay, minimum 3 ay{ind})</option>
                 <option value="ceo-brifing">Yönetici AI Hazırlık ({nowText(LIST.yonetici)} + KDV{ind})</option>
                 <optgroup label="Uzman programlar">
                   <option value="ai-sampiyonu">AI Şampiyonu ve Eğitmen Programı ({nowText(LIST.sampiyon)} / {nowText(LIST.egitmen)} + KDV{ind})</option>
                   <option value="ihracatcilar">İhracatçılar için Claude ({nowText(LIST.ihracatci)} + KDV'den{ind})</option>
                   <option value="hukuk-burolari">Hukuk Büroları için Claude ({nowText(LIST.hukuk)} + KDV'den{ind})</option>
+                  <option value="muhasebe-burolari">Muhasebe Büroları için Claude ({nowText(LIST.firma)} + KDV'den{ind})</option>
                   <option value="kamu-kurumlari">Kamu Kurumları için Güvenli Kullanım ({nowText(LIST.kamuSeminer)} + KDV seminer{ind})</option>
                   <option value="akademisyenler">Akademisyenler için Araştırma ve Yazım ({nowText(LIST.akademisyen)} + KDV'den{ind})</option>
                   <option value="yeni-mezun">Yeni Mezun ve Kariyer Programı ({nowText(LIST.yeniMezun)} + KDV / kişi{ind})</option>

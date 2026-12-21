@@ -2,6 +2,7 @@
 import Layout from '../../layouts/Layout.astro';
 import ProgramSchema from '../../components/ProgramSchema.astro';
 import Price from '../../components/Price.astro';
+import UygulamaModulleri from '../../components/UygulamaModulleri.astro';
 import { LIST, nowText, priceHtml, priceText, campaign, campaignOn } from '../../data/pricing';
 ---
 
@@ -209,6 +210,8 @@ import { LIST, nowText, priceHtml, priceText, campaign, campaignOn } from '../..
       <p class="text-muted" style="margin-top: var(--s-3);">Süreler yaklaşıktır, aralar dahil toplam 4 saattir.</p>
     </div>
   </section>
+
+  <UygulamaModulleri mode="gosterim" sahip="kurumunuzun" yazilimOrnek="başvuru takip listesi, toplantı karar listesi, yazı kontrol aracı" reklamNotu="Kurumunuzda böyle bir kurulum, bilgi işlem ve hukuk birimlerinizin onayına bağlıdır." />
 
   <section class="section outcome">
     <div class="container container-narrow">

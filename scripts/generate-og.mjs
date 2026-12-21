@@ -56,7 +56,7 @@ const pages = [
     slug: 'claude-egitimi',
     eyebrow: 'Claude Eğitimi ve Kursu',
     title: 'İş için, Türkçe, kendi işinizle.',
-    subtitle: 'Yönetici AI Hazırlık · Bireysel · Kurumsal · Uzman programlar',
+    subtitle: 'Bireysel · Firma Dönüşümü · Kurumsal · Yönetici · Uzman programlar',
   },
   {
     slug: 'hazirlik-degerlendirmesi',
@@ -67,14 +67,26 @@ const pages = [
   {
     slug: 'programlar',
     eyebrow: 'Eğitim',
-    title: 'Üç ana yol, altı uzman program.',
-    subtitle: 'Yönetici AI Hazırlık · Bireysel · Kurumsal · Uzman programlar',
+    title: 'Dört ana yol, yedi uzman program.',
+    subtitle: 'Bireysel · Firma Dönüşümü · Kurumsal · Yönetici · Uzman programlar',
   },
   {
     slug: 'programlar-bireysel',
     eyebrow: 'Bireysel Program',
     title: '3 hafta. Birebir. Kendi işinizle.',
     subtitle: '40.000 TL + KDV · 6 saat eğitim · 3 ay destek',
+  },
+  {
+    slug: 'programlar-firma-donusumu',
+    eyebrow: 'Firma Dönüşümü Programı',
+    title: '3 haftada firmanızın işini Claude ile kurun.',
+    subtitle: '50.000 TL + KDV · 2 kişi · 3 ay destek',
+  },
+  {
+    slug: 'programlar-muhasebe-burolari',
+    eyebrow: 'Muhasebe Büroları için Claude',
+    title: 'Kontrol listesi Claude\'dan. İmza sizden.',
+    subtitle: '50.000 TL + KDV · 2 kişi · 3 ay destek',
   },
   {
     slug: 'programlar-kurumsal',
@@ -263,7 +275,10 @@ for (const file of wikiFiles) {
 /**
  * Build the satori JSX-like tree for a single OG image.
  */
-function template({ eyebrow, title, subtitle }) {
+// Satori uppercases without a locale (i -> I). Program eyebrows are Turkish, so uppercase them here (i -> İ).
+const isTurkishEyebrow = (slug) => slug.startsWith('programlar') || slug === 'claude-egitimi';
+
+function template({ slug, eyebrow, title, subtitle }) {
   return {
     type: 'div',
     props: {
@@ -326,7 +341,7 @@ function template({ eyebrow, title, subtitle }) {
                     textTransform: 'uppercase',
                     color: GOLD_LIGHT,
                   },
-                  children: eyebrow,
+                  children: isTurkishEyebrow(slug) ? eyebrow.toLocaleUpperCase('tr-TR') : eyebrow,
                 },
               },
               {

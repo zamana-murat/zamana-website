@@ -147,7 +147,7 @@ Bunlar **Tahmini tipik aralık**tır; büronuzun müşteri sayısına ve belge d
 
 ## Büronuz İçin Eğitim
 
-Ekipli büro için [kurumsal yapay zeka eğitimi](/programlar/kurumsal/), tek başına çalışan meslek mensubu için [bireysel program](/programlar/bireysel/) var. Eğitim iş eğitimidir: sizin gerçek iş akışlarınızla (anonimleştirilmiş) çalışırız. Meslek odalarının ve kurumların verdiği temel yapay zeka eğitimleri de başlangıç için faydalıdır; bizim farkımız, büronuzun kendi işi üzerinden ve günlük kullanım alışkanlığına kadar çalışmamız. Zamana abonelik satmaz; Claude planları doğrudan sağlayıcıdan alınır.
+2-5 kişilik bürolar için [Muhasebe Büroları programı](/programlar/muhasebe-burolari/), tek başına çalışan meslek mensubu için [bireysel program](/programlar/bireysel/), 6 ve üzeri çalışan için [kurumsal yapay zeka eğitimi](/programlar/kurumsal/) var. Eğitim iş eğitimidir: sizin gerçek iş akışlarınızla (anonimleştirilmiş) çalışırız. Meslek odalarının ve kurumların verdiği temel yapay zeka eğitimleri de başlangıç için faydalıdır; bizim farkımız, büronuzun kendi işi üzerinden ve günlük kullanım alışkanlığına kadar çalışmamız. Zamana abonelik satmaz; Claude planları doğrudan sağlayıcıdan alınır.
 
 ## İlgili Sayfalar
 

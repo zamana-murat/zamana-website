@@ -2,6 +2,7 @@
 import Layout from '../../layouts/Layout.astro';
 import ProgramSchema from '../../components/ProgramSchema.astro';
 import Price from '../../components/Price.astro';
+import UygulamaModulleri from '../../components/UygulamaModulleri.astro';
 import { LIST, nowText, priceHtml, priceText, campaign, campaignOn } from '../../data/pricing';
 ---
 
@@ -19,10 +20,10 @@ import { LIST, nowText, priceHtml, priceText, campaign, campaignOn } from '../..
     courseMode={['onsite', 'online']}
     audience="Avukatlar, hukuk büroları ve şirket hukuk müşavirlikleri"
     offers={[
-      { name: 'Tek avukat', price: 45000 },
-      { name: 'Büro paketi, 2 kişi', price: 65000 },
-      { name: 'Büro paketi, 3 kişi', price: 85000 },
-      { name: 'Büro paketi, 4 kişi', price: 105000 },
+      { name: 'Tek avukat', price: LIST.hukuk },
+      { name: 'Büro paketi, 2 kişi', price: LIST.firma },
+      { name: 'Büro paketi, 3 kişi', price: LIST.firma + LIST.ekKisi },
+      { name: 'Büro paketi, 4 kişi', price: LIST.firma + 2 * LIST.ekKisi },
     ]}
   />
 
@@ -35,7 +36,7 @@ import { LIST, nowText, priceHtml, priceText, campaign, campaignOn } from '../..
         Sözleşme incelemeden dilekçe taslağına, uydurma atıf riskinden müvekkil sırrına kadar büronuzun gerçek iş türleri üzerinden öğrenirsiniz.
       </p>
       <div class="hero-meta">
-        <div><strong><Price amount={LIST.hukuk} /> <em>+ KDV</em></strong><span>Tek avukat, büro paketi <Price amount={LIST.hukuk + LIST.ekKisi} />'den</span></div>
+        <div><strong><Price amount={LIST.hukuk} /> <em>+ KDV</em></strong><span>Tek avukat, 2 kişi <Price amount={LIST.firma} /></span></div>
         <div><strong>3 hafta</strong><span>Haftada 2 saat birebir ya da 3 saat grup</span></div>
         <div><strong>3 ay</strong><span>Sınırsız telefon desteği</span></div>
       </div>
@@ -91,12 +92,12 @@ import { LIST, nowText, priceHtml, priceText, campaign, campaignOn } from '../..
         </div>
         <div class="price-card price-card--accent">
           <p class="price-name">Büro Paketi (2-4 kişi)</p>
-          <p class="price-amount"><Price amount={LIST.hukuk} /> <em>+ her ek kişi <Price amount={LIST.ekKisi} /> + KDV</em></p>
+          <p class="price-amount"><Price amount={LIST.firma} /> <em>2 kişi, + KDV. Sonraki her kişi <Price amount={LIST.ekKisi} /></em></p>
           <table class="price-table">
             <tbody>
-              <tr><td>2 kişi</td><td><Price amount={LIST.hukuk + 1 * LIST.ekKisi} /> + KDV</td></tr>
-              <tr><td>3 kişi</td><td><Price amount={LIST.hukuk + 2 * LIST.ekKisi} /> + KDV</td></tr>
-              <tr><td>4 kişi</td><td><Price amount={LIST.hukuk + 3 * LIST.ekKisi} /> + KDV</td></tr>
+              <tr><td>2 kişi</td><td><Price amount={LIST.firma + 0 * LIST.ekKisi} /> + KDV</td></tr>
+              <tr><td>3 kişi</td><td><Price amount={LIST.firma + 1 * LIST.ekKisi} /> + KDV</td></tr>
+              <tr><td>4 kişi</td><td><Price amount={LIST.firma + 2 * LIST.ekKisi} /> + KDV</td></tr>
             </tbody>
           </table>
           <ul class="price-list">
@@ -203,6 +204,8 @@ import { LIST, nowText, priceHtml, priceText, campaign, campaignOn } from '../..
       </ol>
     </div>
   </section>
+
+  <UygulamaModulleri sahip="büronuzun" yazilimOrnek="dosya ve duruşma listesi, belge talep takibi, sözleşme kontrol aracı" sosyalMetin="Hesabınıza gelen mesajlardan randevu, adres ve evrak sorularına Claude cevap taslağı yazar. Hukuki soruları ve emin olmadığı mesajı size bırakır." siteMetin="Büronuzun sitesi baştan düzenlenir: sayfa yapısı, metinler, telefonda görünüm. İçerik, yönetmeliğin izin verdiği büro bilgileri ve faaliyet alanlarıyla sınırlıdır." reklamNotu="Türkiye Barolar Birliği Reklam Yasağı Yönetmeliği nedeniyle iş elde etmeye yönelik paylaşım, arama motorunda öne çıkarma ve müvekkil referansı çalışması yapmıyoruz. Yayından önce uygunluğu siz onaylarsınız." />
 
   <section class="section outcome">
     <div class="container container-narrow">

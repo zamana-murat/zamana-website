@@ -2,16 +2,18 @@
 
 > Türkiye'nin kurumsal Claude (Anthropic) eğitim ve danışmanlık programı. Şirketlere ve bireylere Claude'u iş süreçlerinde etkin kullanmayı öğretir. Kurucu: Murat Özsaygılı. Tüm içerik Türkçe.
 
-Zamana, API veya yazılım geliştirme değil, iş odaklı Claude kullanımını öğretir. Üç ana program sunar: yöneticiler için 3 saatlik Yönetici AI Hazırlık, 3 haftalık Bireysel Program ve en az 3 aylık Kurumsal Retainer (6 çalışan, aylık ödeme). Bunlara ek olarak altı uzman program vardır: AI Şampiyonu ve Eğitmen, İhracatçılar, Hukuk Büroları, Kamu Kurumları için Güvenli Kullanım, Akademisyenler, Yeni Mezun ve Kariyer. Ayrıca herkese açık, ücretsiz bir Türkçe Claude wiki'si yayınlar.
+Zamana iş odaklı Claude kullanımını öğretir, kod dersi vermez. Dört ana program sunar: yöneticiler için 3 saatlik Yönetici AI Hazırlık, tek kişilik 3 haftalık Bireysel Program, 2-5 kişilik firmalar için 3 haftalık Firma Dönüşümü ve en az 3 aylık Kurumsal Retainer (6 çalışan, aylık ödeme). Uzun programlarda sosyal medya hesapları, web sitesi ve küçük bir iş yazılımı katılımcıyla birlikte kurulur; kısa programlarda canlı gösterilir. Bunlara ek olarak yedi uzman program vardır: AI Şampiyonu ve Eğitmen, İhracatçılar, Hukuk Büroları, Muhasebe Büroları, Kamu Kurumları için Güvenli Kullanım, Akademisyenler, Yeni Mezun ve Kariyer. Ayrıca herkese açık, ücretsiz bir Türkçe Claude wiki'si yayınlar.
 
 ## Programlar
 - [Programlar](https://zamana.com.tr/programlar/): Tüm eğitim programlarına genel bakış
 - [Bireysel Program](https://zamana.com.tr/programlar/bireysel/): 3 hafta birebir, tek kişi
+- [Firma Dönüşümü](https://zamana.com.tr/programlar/firma-donusumu/): 2-5 kişilik firmalar için 3 hafta; sosyal medya, web sitesi ve küçük iş yazılımı birlikte kurulur
 - [Kurumsal Program](https://zamana.com.tr/programlar/kurumsal/): 6 çalışan, aylık ödeme, minimum 3 ay
 - [Yönetici AI Hazırlık](https://zamana.com.tr/programlar/ceo-brifing/): Yöneticiler için kısa oturum
 - [AI Şampiyonu ve Eğitmen Programı](https://zamana.com.tr/programlar/ai-sampiyonu/): Claude'u kurum içinde öğretecek iç eğitmen ve kendi eğitimlerini Claude ile tasarlayan eğitmenler
 - [İhracatçılar için Claude](https://zamana.com.tr/programlar/ihracatcilar/): Dış ticaret ekipleri için teklif, yazışma, pazar araştırması
 - [Hukuk Büroları için Claude](https://zamana.com.tr/programlar/hukuk-burolari/): Avukatlar ve hukuk büroları, sır saklama ve KVKK'ya uygun kullanım
+- [Muhasebe Büroları için Claude](https://zamana.com.tr/programlar/muhasebe-burolari/): Mali müşavirler ve muhasebe büroları; kontrol listesi, mevzuat özeti, mutabakat, meslek sırrı
 - [Kamu Kurumları için Güvenli Kullanım](https://zamana.com.tr/programlar/kamu-kurumlari/): Kamu kurumlarına yarım günlük güvenli kullanım semineri ve atölye
 - [Akademisyenler için Araştırma ve Yazım](https://zamana.com.tr/programlar/akademisyenler/): Literatür, proje başvurusu, akademik yazım ve kaynak doğrulama
 - [Yeni Mezun ve Kariyer Programı](https://zamana.com.tr/programlar/yeni-mezun/): Yeni mezunlar için 4 haftalık çevrim içi kohort

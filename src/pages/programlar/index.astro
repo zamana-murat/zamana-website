@@ -5,17 +5,17 @@ import { LIST, priceHtml, priceText, campaign, campaignOn } from '../../data/pri
 ---
 
 <Layout
-  title="Claude Eğitim Programları: 3 Ana, 6 Uzman Program | Zamana"
-  description="Kurumsal yapay zeka eğitimi ve bireysel Claude eğitimi: üç ana program (Yönetici, Bireysel, Kurumsal) ve altı uzman program. Fiyatlar TL + KDV."
+  title="Claude Eğitim Programları: 4 Ana, 7 Uzman Program | Zamana"
+  description="Kurumsal yapay zeka eğitimi ve bireysel Claude eğitimi: dört ana program (Bireysel, Firma Dönüşümü, Kurumsal, Yönetici) ve yedi uzman program. TL fiyatlar."
   ogImage="/og/programlar.png"
 >
 
   <section class="page-hero">
     <div class="container">
       <span class="eyebrow">Eğitim</span>
-      <h1>Üç ana yol, altı uzman program.</h1>
+      <h1>Dört ana yol, yedi uzman program.</h1>
       <p class="lead">
-        Bir yönetici misiniz, bir profesyonel mi, bir şirket mi? Aynı pedagojik temele sahip üç ana program ve belirli meslek ve kurumlar için tasarlanmış altı uzman program.
+        Bir yönetici misiniz, bir profesyonel mi, küçük bir firma mı, büyük bir ekip mi? Aynı pedagojik temele sahip dört ana program ve belirli meslek ve kurumlar için tasarlanmış yedi uzman program.
       </p>
       <p class="text-muted" style="margin-top: var(--s-3);">
         Eğitim seçerken neye bakılır? <a href="/yapay-zeka-egitimi/" style="text-decoration: underline;">Kurumsal yapay zeka eğitimi rehberi</a>
@@ -28,7 +28,7 @@ import { LIST, priceHtml, priceText, campaign, campaignOn } from '../../data/pri
 
   <section class="section">
     <div class="container">
-      <div class="grid grid-3" style="max-width: 1200px; margin: 0 auto;">
+      <div class="grid ana-grid">
         <ProgramCard
           title="Bireysel Program"
           badge="3 Hafta"
@@ -39,6 +39,7 @@ import { LIST, priceHtml, priceText, campaign, campaignOn } from '../../data/pri
             "3 hafta × 2 saat birebir eğitim",
             "Sıfırdan kurulum, kendi işinizle çalışma",
             "Kişisel prompt kütüphanesi (5-7 prompt)",
+            "Sosyal medya, web sitesi ve kendi yazılımınız birlikte kurulur",
             "İstanbul içi: yerinde yüz yüze",
             "İstanbul dışı: Zoom/Google Meet",
             "3 ay sınırsız telefon desteği",
@@ -46,6 +47,25 @@ import { LIST, priceHtml, priceText, campaign, campaignOn } from '../../data/pri
             "Gerek görülürse ücretsiz ek ders saati",
           ]}
           ctaHref="/programlar/bireysel/"
+          ctaText="Detayları Gör"
+        />
+        <ProgramCard
+          title="Firma Dönüşümü"
+          badge="2-5 Kişi"
+          price={LIST.firma}
+          duration="2 kişi · 3 hafta · 3 ay destek"
+          priceSubtext={`Her ek kişi +${priceHtml(LIST.ekKisi)} + KDV`}
+          audience="Küçük işletmeler: firma sahibi ve işi yürüten çalışanlar."
+          features={[
+            "3 hafta × 3 saat grup oturumu",
+            "Instagram ve Facebook: mesaj cevabı ve onaylı paylaşım",
+            "Web sitenizin baştan sona yenilenmesi",
+            "İhtiyacınız olan küçük bir yazılımın yapılması",
+            "Teklif, yazışma ve Excel işleri",
+            "Hepsi sizinle birlikte, kendi hesaplarınızda",
+            "3 ay sınırsız telefon desteği",
+          ]}
+          ctaHref="/programlar/firma-donusumu/"
           ctaText="Detayları Gör"
         />
         <ProgramCard
@@ -60,6 +80,7 @@ import { LIST, priceHtml, priceText, campaign, campaignOn } from '../../data/pri
             "Çalışan başı 6 saat eğitim",
             "Her çalışan için 2 hafta × 3 saat",
             "Departman bazlı müfredat (12 rol)",
+            "Sosyal medya, web sitesi ve kendi yazılımınız birlikte kurulur",
             "İstanbul içi: yerinde yüz yüze",
             "İstanbul dışı: yerinde ya da online (firma tercihi)",
             "Şirket içi 6 Claude şampiyonu",
@@ -83,6 +104,7 @@ import { LIST, priceHtml, priceText, campaign, campaignOn } from '../../data/pri
             "AI nedir, ne değildir",
             "Anonim vaka üzerinden çalışma",
             "Şirketinize özel use case haritası",
+            "Sosyal medya, web sitesi ve yazılım için canlı gösterim",
             "30/60/90 günlük yol haritası çıktısı",
             "Claude aboneliği zorunlu değil, tavsiye",
           ]}
@@ -104,7 +126,7 @@ import { LIST, priceHtml, priceText, campaign, campaignOn } from '../../data/pri
         <h2 class="section-title center" id="uzman-h">Mesleğinize ve kurumunuza göre</h2>
         <p class="text-muted">
           Ana programların yöntemi aynı, içerik belirli bir işe göre kurulu: örnekler, şablonlar ve riskler o mesleğin gerçek işlerinden.
-          Ekip seçeneği olan programlarda ek kişi başı fiyat kartta yazılı.
+          Ekip seçeneği olan programlarda ekip fiyatı kartta yazılı.
         </p>
       </div>
       <div class="grid grid-3 uzman-grid" style="max-width: 1200px; margin: 0 auto;">
@@ -120,6 +142,7 @@ import { LIST, priceHtml, priceText, campaign, campaignOn } from '../../data/pri
             "İlk iç eğitiminize Zamana eğitmeni katılır, geri bildirim verir",
             "Zamana eğitmen materyal seti, kurum içi lisans",
             "Zamana AI Şampiyonu sertifikası",
+            "Sosyal medya, web sitesi ve kendi yazılımınız birlikte kurulur",
             `Kurumsal Program müşterisine ek şampiyon ${priceText(LIST.sampiyonRetainer)}`,
           ]}
           ctaHref="/programlar/ai-sampiyonu/"
@@ -130,7 +153,7 @@ import { LIST, priceHtml, priceText, campaign, campaignOn } from '../../data/pri
           badge="Dış ticaret"
           price={LIST.ihracatci}
           duration="Tek kişi · 3 hafta · 3 ay destek"
-          priceSubtext={`Ekip (2-4 kişi): her ek kişi +${priceHtml(LIST.ekKisi)}`}
+          priceSubtext={`2 kişi ${priceHtml(LIST.firma)}, sonraki her kişi +${priceHtml(LIST.ekKisi)}`}
           audience="İhracat müdürleri, dış ticaret uzmanları ve ihracat ekipleri."
           features={[
             "Teklif, proforma ve yabancı dilde yazışma",
@@ -138,6 +161,7 @@ import { LIST, priceHtml, priceText, campaign, campaignOn } from '../../data/pri
             "Fuar hazırlığı ve takip",
             "Belge tutarlılık kontrolü, son söz uzmanda",
             "İhracata özel prompt ve skill seti",
+            "Sosyal medya, web sitesi ve kendi yazılımınız birlikte kurulur",
           ]}
           ctaHref="/programlar/ihracatcilar/"
           ctaText="Detayları Gör"
@@ -147,7 +171,7 @@ import { LIST, priceHtml, priceText, campaign, campaignOn } from '../../data/pri
           badge="Hukuk"
           price={LIST.hukuk}
           duration="Tek avukat · 3 hafta · 3 ay destek"
-          priceSubtext={`Büro paketi (2-4 kişi): her ek kişi +${priceHtml(LIST.ekKisi)}`}
+          priceSubtext={`2 kişi ${priceHtml(LIST.firma)}, sonraki her kişi +${priceHtml(LIST.ekKisi)}`}
           audience="Avukatlar, hukuk büroları ve şirket hukuk müşavirlikleri."
           features={[
             "Sözleşme inceleme ve karşılaştırma",
@@ -155,8 +179,26 @@ import { LIST, priceHtml, priceText, campaign, campaignOn } from '../../data/pri
             "Dilekçe ve mütalaa taslağını hızlandırma",
             "Sır saklama ve KVKK'ya uygun çalışma",
             "Büro paketinde yapay zeka kullanım politikası taslağı",
+            "Sosyal medya, web sitesi ve kendi yazılımınız birlikte kurulur",
           ]}
           ctaHref="/programlar/hukuk-burolari/"
+          ctaText="Detayları Gör"
+        />
+        <ProgramCard
+          title="Muhasebe Büroları için Claude"
+          badge="SMMM"
+          price={LIST.firma}
+          duration="2 kişi · 3 hafta · 3 ay destek"
+          priceSubtext={`Her ek kişi +${priceHtml(LIST.ekKisi)} + KDV`}
+          audience="Mali müşavirler, SMMM'ler ve muhasebe büroları."
+          features={[
+            "Beyanname öncesi kontrol listeleri",
+            "Resmi metinden mevzuat özeti",
+            "Mutabakat ve Excel",
+            "Meslek sırrı ve veri kuralı",
+            "Sosyal medya, web sitesi ve kendi yazılımınız birlikte kurulur",
+          ]}
+          ctaHref="/programlar/muhasebe-burolari/"
           ctaText="Detayları Gör"
         />
         <ProgramCard
@@ -171,6 +213,7 @@ import { LIST, priceHtml, priceText, campaign, campaignOn } from '../../data/pri
             "Kişisel veri ve KVKK",
             "Güvenli kullanım senaryoları",
             "Kurum içi kullanım yönergesi taslağı",
+            "Sosyal medya, web sitesi ve yazılım için canlı gösterim",
             "Claude aboneliği zorunlu değil",
           ]}
           ctaHref="/programlar/kamu-kurumlari/"
@@ -189,6 +232,7 @@ import { LIST, priceHtml, priceText, campaign, campaignOn } from '../../data/pri
             "İngilizce akademik yazım",
             "Kod yazmadan veri analizi",
             "Akademik dürüstlük ve yapay zeka beyanı",
+            "Sosyal medya, web sitesi ve kendi yazılımınız birlikte kurulur",
           ]}
           ctaHref="/programlar/akademisyenler/"
           ctaText="Detayları Gör"
@@ -205,6 +249,7 @@ import { LIST, priceHtml, priceText, campaign, campaignOn } from '../../data/pri
             "CV, ön yazı ve mülakat hazırlığı",
             "İş hayatında ilk 90 gün: e-posta, rapor, Excel",
             "Kendi alanınızda portföy projesi",
+            "Sosyal medya, web sitesi ve yazılım için canlı gösterim",
             "Program sonrası 1 ay yazılı destek",
           ]}
           ctaHref="/programlar/yeni-mezun/"
@@ -217,7 +262,7 @@ import { LIST, priceHtml, priceText, campaign, campaignOn } from '../../data/pri
   <section class="section">
     <div class="container container-narrow">
       <span class="eyebrow">Ortak Özellikler</span>
-      <h2 class="section-title">Bireysel ve Kurumsal Programlarda Ortak</h2>
+      <h2 class="section-title">Bireysel, Firma Dönüşümü ve Kurumsal Programlarda Ortak</h2>
       <p class="text-muted" style="margin-top: -0.5rem; margin-bottom: var(--s-3); font-size: 0.95rem;">
         Yönetici AI Hazırlık tek oturumluk anlama programı olduğu için bu listenin dışındadır. Uzman programlarda farklar (kamu seminerinde abonelik gerekmez ve Max önerisi yok, yeni mezun kohortunda telefon yerine yazılı destek) kendi sayfalarında yazıyor.
       </p>
@@ -233,6 +278,10 @@ import { LIST, priceHtml, priceText, campaign, campaignOn } from '../../data/pri
         <li>
           <strong>"The struggle is the learning" pedagojisi</strong>
           <span>Hazır cevap vermiyoruz; birlikte deniyor, hata yapıyor ve düzeltiyoruz.</span>
+        </li>
+        <li>
+          <strong>Üç uygulama birlikte kurulur</strong>
+          <span>Instagram ve Facebook hesaplarınız, web siteniz ve ihtiyacınız olan küçük bir yazılım. Kısa programlarda (Yönetici, kamu semineri, yeni mezun) canlı gösterilir, kurulum yapılmaz.</span>
         </li>
         <li>
           <strong>Türkçe içerik, Türk iş kültürü</strong>
@@ -252,6 +301,7 @@ import { LIST, priceHtml, priceText, campaign, campaignOn } from '../../data/pri
 </Layout>
 
 <style>
+  .ana-grid { grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); max-width: 1320px; margin: 0 auto; }
   /* Six cards: 3 + 3 on desktop instead of auto-fit 4 + 2. */
   @media (min-width: 900px) {
     .uzman-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
