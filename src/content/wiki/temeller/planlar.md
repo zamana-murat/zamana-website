@@ -9,7 +9,7 @@ tags:
   - pro
   - team
   - enterprise
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-21"
 ---
 
 Claude'un altı ana planı vardır: Free, Pro, Max, Ultra, Team ve Enterprise. Plan fiyatın yanında hangi özelliklerin kullanılabileceğini de belirler: hangi modellere erişildiğini, connector'ları, paylaşılan projeleri ve kurumsal uyum araçlarını.
@@ -30,8 +30,8 @@ Aşağıda her planın ne sunduğu ve kime uygun olduğu var. Limitlerin nasıl 
 Anthropic fiyatları USD ile gösterir. Türkiye'den ödeme yapan biri için pratik hesap şöyledir:
 
 1. **Liste fiyatı (USD, vergi hariç):** Pro $20, Max $100, Ultra $200.
-2. **KDV:** Türkiye faturalama adresiyle ödemede %20 KDV'nin eklendiği bildiriliyor (ikincil kaynaklara göre Pro için $20 yerine $24). Anthropic'in Türkiye'ye özel resmi bir KDV sayfası yok; ödeme ekranındaki toplam tutar esastır.
-3. **Kur:** Kartınızdan çekilen USD tutarı bankanız kendi kuruyla TL'ye çevirir. Örnek: 1 USD = 40 TL varsayımıyla Pro'nun KDV dahil karşılığı yaklaşık 960 TL olur. Kur değiştikçe bu rakam da değişir, güncel kuru kontrol edin.
+2. **KDV:** Zamana'nın kendi Anthropic faturasında KDV satırı yok; ikincil kaynaklar ise ödemede %20 KDV eklendiğini yazıyor (Pro için $20 yerine $24). Ödeme ekranındaki toplam tutar esastır. KDV eklenmese de şirket alımında KDV beyanı gerekir.
+3. **Kur:** Kartınızdan çekilen USD tutarı bankanız kendi kuruyla TL'ye çevirir. Örnek: 1 USD = 40 TL varsayımıyla Pro'nun karşılığı 800 TL, KDV eklenirse 960 TL olur. Kur değiştikçe bu rakam da değişir, güncel kuru kontrol edin.
 4. **Mobil uygulama mağazası:** App Store ve Google Play'de TL fiyat doğrudan gösterilir ve web fiyatından farklıdır (29 Kasım 2026 App Store kontrolüne göre Pro yaklaşık 999,99 TL/ay ya da 11.999,99 TL/yıl, Max 6.999,99 TL/ay, Ultra 12.999,99 TL/ay; Max ve Ultra rakamları ikincil kaynaktan, yaklaşık ve değişebilir). Fiyat farkı mağaza komisyonundan kaynaklanır; en şeffaf yol web'den almaktır.
 
 Şirket olarak alıyorsanız KDV mahsubu ve stopaj sorusu için [Fatura ve KDV](/wiki/temeller/fatura-ve-kdv/) sayfasına, kesin sonuç için mali müşavirinize bakın.

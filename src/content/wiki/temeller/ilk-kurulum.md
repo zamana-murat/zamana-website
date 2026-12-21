@@ -7,7 +7,7 @@ tags:
   - kurulum
   - baslangic
   - claude-desktop
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-21"
 ---
 
 Bu sayfa hiç Claude kullanmamış biri için. Her adımı tek tek anlatıyoruz; bilgisayar bilgisi gerekmez, "şuraya tıkla, bunu seç" düzeyinde ilerliyoruz.
@@ -159,7 +159,7 @@ Yukarıda seçtiğiniz plana göre **"Subscribe to Pro"** veya **"Subscribe to M
 - **Fatura adresi** (kurumsal kullanım için şirket adresi)
 - **Aylık otomatik yenileme**: varsayılan açık. İstediğiniz zaman iptal edebilirsiniz. (Pro'da yıllık ödeme seçeneği de var: $200 peşin, aylık $17 eşdeğeri. Max ve Ultra'da yalnızca aylık.)
 
-> **KDV ve döviz:** Anthropic ABD merkezli, fiyatlar USD ile gösterilir. Türk kartınızda tutar bankanızın kendi kuruyla TL'ye çevrilir. Türkiye faturalama adresiyle ödemede %20 KDV'nin eklendiği bildiriliyor (ikincil kaynaklara göre aylık Pro için karttan yaklaşık $24 çekilir); Anthropic'in Türkiye'ye özel resmi bir KDV sayfasını bulamadık, o yüzden ödeme ekranındaki toplam tutara bakın. Mobil uygulama mağazasından alırsanız TL fiyat web fiyatından farklı çıkar. TL karşılığı hesabı için [Claude Planları](/wiki/temeller/planlar/) sayfasına, kurumsal muhasebe için [Fatura ve KDV](/wiki/temeller/fatura-ve-kdv/) sayfasına bakın.
+> **KDV ve döviz:** Anthropic ABD merkezli, fiyatlar USD ile gösterilir. Türk kartınızda tutar bankanızın kendi kuruyla TL'ye çevrilir. Zamana'nın kendi Anthropic faturasında KDV satırı yok, ama ödemede %20 KDV eklendiğini yazan ikincil kaynaklar da var (aylık Pro için yaklaşık $24); ödeme ekranındaki toplam tutara bakın. Mobil uygulama mağazasından alırsanız TL fiyat web fiyatından farklı çıkar. TL karşılığı hesabı için [Claude Planları](/wiki/temeller/planlar/) sayfasına, kurumsal muhasebe için [Fatura ve KDV](/wiki/temeller/fatura-ve-kdv/) sayfasına bakın.
 
 ### 2.4 Ödeme Onayı
 

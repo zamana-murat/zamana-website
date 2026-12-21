@@ -95,7 +95,7 @@ Dikkat edilecekler: Claude Code ve Cowork ücretli planlarda, Free'de yok. Kulla
 ## Türkiye'den kullanım
 
 - Türkiye, Claude'un desteklendiği ülkeler listesinde. Claude Türkçe anlar ve yazar; kalitesi hakkında örneklerle [Türkçe Performansı](/wiki/temeller/turkce-performansi/) sayfasına bakın.
-- Ödeme ABD doları üzerinden. Türkiye faturalama adresiyle KDV eklendiği bildiriliyor, ancak Anthropic'in Türkiye'ye özel TL fiyat sayfasını doğrulayamadık. Mobil mağazalarda TL fiyat gösterilir ve web fiyatından farklı olabilir. Ayrıntı: [Fatura ve KDV](/wiki/temeller/fatura-ve-kdv/).
+- Ödeme ABD doları üzerinden. Anthropic'in Türkiye'ye özel bir TL fiyat sayfası yok; KDV eklenip eklenmediğini ödeme ekranında görürsünüz. Mobil mağazalarda TL fiyat gösterilir ve web fiyatından farklı olabilir. Ayrıntı: [Fatura ve KDV](/wiki/temeller/fatura-ve-kdv/).
 - Anthropic'in Türkiye'de ofisi veya resmi temsilcisi yok, satın alma doğrudan Anthropic'ten yapılır. Bkz. [Türkiye'de Claude](/wiki/temeller/turkiyede-claude/). Zamana, Anthropic'in Partner programının katılımcısıdır; temsilci veya bayi değildir ve abonelik satmaz.
 - Veri yurt dışında işlenir. Team, Enterprise ve API'de girdi ve çıktılar varsayılan olarak model eğitiminde kullanılmaz; Free, Pro, Max ve Ultra'da bu bir kullanıcı ayarıdır. KVKK açısından hangi planın uygun olduğunu şirket içi politikanıza göre değerlendirin: [Gizlilik ve KVKK](/wiki/temeller/gizlilik-kvkk/).
 

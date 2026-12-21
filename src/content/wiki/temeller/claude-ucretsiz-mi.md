@@ -9,7 +9,7 @@ tags:
   - indirim
   - ogrenci
   - planlar
-lastUpdated: "2026-11-26"
+lastUpdated: "2026-12-21"
 ---
 
 Claude kısmen ücretsizdir. Free plan, claude.ai'de web, masaüstü ve mobil uygulamada sohbet, web araması, dosya oluşturma ve temel özellikleri ücretsiz sunar. Karşılığında kullanım her 5 saatte ve her hafta sınırlıdır; sınırın sayısal değerini Anthropic yayımlamaz. Ücretli planlar için resmi bir ücretsiz deneme ya da kampanya duyurusu doğrulayamadık. Resmi bir bireysel öğrenci indirimi ya da indirim kodu da yok. Aboneliği ucuzlatmanın tek resmi bireysel yolu yıllık ödemeli Pro'dur: ayda 17 USD, yani 200 USD peşin; aylık ödemede 20 USD. Kâr amacı gütmeyen kuruluşlar, bilim insanları, girişimler ve eğitim kurumları için ayrı programlar var, ama Türkiye'den uygunluk çoğunda belirsiz. "Ucuz Claude hesabı" satan sitelerden uzak durun. Zamana abonelik satmaz, satın alma doğrudan Anthropic'tendir.
@@ -44,7 +44,7 @@ Resmi kaynaklarda **bireysel öğrenci indirimi, indirim kodu ya da kampanya yok
 | Ultra | 200 USD/ay | Yıllık seçenek yok |
 | Team Standard koltuk | 25 USD/koltuk/ay | 20 USD/koltuk/ay |
 
-Fiyatlar USD ve vergi hariçtir. Türkiye faturalama adresiyle %20 KDV eklendiği bildiriliyor; TL karşılığı için [Claude Planları](/wiki/temeller/planlar/) ve KDV muhasebesi için [Fatura ve KDV](/wiki/temeller/fatura-ve-kdv/) sayfalarına bakın. Yıllık Pro peşin ödemedir; yıl dolmadan vazgeçerseniz geri ödeme koşullarını Anthropic'in sayfasından kontrol edin. Hangi planın size yettiğini bulmak için [Plan Seçici](/wiki/temeller/plan-secici/) aracını kullanabilirsiniz.
+Fiyatlar USD ve vergi hariçtir. Ödemede KDV eklenip eklenmediğini ödeme ekranındaki toplamdan görürsünüz; TL karşılığı için [Claude Planları](/wiki/temeller/planlar/) ve KDV muhasebesi için [Fatura ve KDV](/wiki/temeller/fatura-ve-kdv/) sayfalarına bakın. Yıllık Pro peşin ödemedir; yıl dolmadan vazgeçerseniz geri ödeme koşullarını Anthropic'in sayfasından kontrol edin. Hangi planın size yettiğini bulmak için [Plan Seçici](/wiki/temeller/plan-secici/) aracını kullanabilirsiniz.
 
 ## Öğrenciler İçin Ücretsiz veya İndirimli Yol Var mı?
 

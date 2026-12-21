@@ -6,7 +6,7 @@ tags:
   - temeller
   - turkiye
   - satin-alma
-lastUpdated: "2026-11-26"
+lastUpdated: "2026-12-21"
 ---
 
 "Claude'un Türkiye temsilcisi kim?" sorusunun kısa cevabı: **yok**. Claude'u Türkiye'den yine de kullanabilirsiniz. Aşağıda şirket yöneticilerinin ve çalışanların sorduğu soruları sırayla yanıtlıyoruz: erişim, satın alma, fatura, KVKK, kamu kurumları ve destek.
@@ -37,7 +37,7 @@ Hayır. Anthropic'in Türkiye'de ofisi yok, Türkiye'de resmi temsilcisi ya da d
 
 Anthropic Türkiye'de yerleşik değil; yani fatura yurt dışından gelir. Pratikte bilmeniz gerekenler:
 
-- **KDV:** Yurt dışından alınan hizmette KDV'yi alıcı, sorumlu sıfatıyla beyan eder (2 No'lu KDV beyannamesi, oran %20) ve genelde aynı dönemde indirim konusu yapar; net yük çoğu zaman sıfıra yakındır. Web ödemesinde Türkiye faturalama adresiyle %20 KDV'nin ayrıca eklendiğini bildiren ikincil kaynaklar var, ama Anthropic'in Türkiye'ye özel bir KDV sayfası yok. İlk faturanıza bakın ve mali müşavirinizle teyit edin.
+- **KDV:** Yurt dışından alınan hizmette KDV'yi alıcı, sorumlu sıfatıyla beyan eder (2 No'lu KDV beyannamesi, oran %20) ve genelde aynı dönemde indirim konusu yapar; net yük çoğu zaman sıfıra yakındır. Zamana'nın kendi Anthropic faturasında KDV satırı yok; web ödemesinde %20 KDV eklendiğini yazan ikincil kaynaklar da var. İlk faturanıza bakın ve mali müşavirinizle teyit edin.
 - **Stopaj:** Standart abonelikte stopaj genelde çıkmaz, ancak bulut hizmetleri için farklı sonuçlar veren özelgeler var. Claude aboneliğine özel bir özelge bulamadık. Bu nedenle kesin hüküm değil, mali müşavir kontrolü gerekir.
 
 Tam çerçeve için [Fatura, KDV ve Türkiye'de Muhasebeleştirme](/wiki/temeller/fatura-ve-kdv/) sayfasına bakın. Bu sayfa vergi danışmanlığı değildir.
@@ -77,7 +77,7 @@ Claude'un kendisi Türkçe yazışmayı iyi yapar. Anthropic'in Türkçe müşte
 
 ### Şirket faturası alabilir miyim?
 
-Anthropic ödeme sonrası fatura düzenler ve hesap ayarlarından şirket bilgilerinizi ve (konuma göre sunulan) vergi numarası alanını girebilirsiniz. Faturanın Türkiye'deki muhasebe işlemesi için [Fatura ve KDV](/wiki/temeller/fatura-ve-kdv/) sayfasına, nihai kararı için mali müşavirinize başvurun.
+Anthropic ödeme sonrası fatura düzenler ve hesap ayarlarından şirket bilgilerinizi ve (konuma göre sunulan) vergi numaranızı girebilirsiniz. Kesilmiş fatura sonradan düzeltilmediği için bunları ilk ödemeden önce girin. Faturanın Türkiye'deki muhasebe işlemesi için [Fatura ve KDV](/wiki/temeller/fatura-ve-kdv/) sayfasına, nihai kararı için mali müşavirinize başvurun.
 
 ### Zamana Claude satıyor mu?
 

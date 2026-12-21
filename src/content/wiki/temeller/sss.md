@@ -6,7 +6,7 @@ tags:
   - temeller
   - sss
   - faq
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-21"
 ---
 
 Claude'u kullanmayı düşünenlerden en sık gelen sorular ve cevapları. Kendiniz için okuyabilir, şirket içinde Claude'u savunurken kaynak olarak kullanabilirsiniz.
@@ -80,7 +80,7 @@ Fiyat, kullanım yoğunluğuna göre kademelidir. Anthropic mesaj sayısı verme
 - **Team Premium:** Pro'nun 6,25 katı kullanım, Fable plana dahil.
 - **Enterprise:** Koltuk ücreti kullanımı içermez, kullanım ayrıca API fiyatıyla faturalanır, yani aylık tutar sabit değildir. RBAC, audit log, Compliance API. Zero Data Retention gerekiyorsa API için ayrıca talep edilir.
 
-Fiyatlar vergi hariçtir; Türkiye faturalama adresiyle web ödemesinde %20 KDV eklendiği bildirilir ([Fatura ve KDV](/wiki/temeller/fatura-ve-kdv/)). Yıllık ödemede Pro'da yaklaşık %15, Team'de %20 indirim vardır; Max ve Ultra yalnız aylık ödenir. Kota bitince **kullanım kredisi** (kullandıkça öde) açılabilir, ayrıntı [Kullanım Limitleri](/wiki/temeller/kullanim-limitleri/) sayfasında. Plan detayı: [Claude Planları](/wiki/temeller/planlar/).
+Fiyatlar vergi hariçtir; KDV'nin ödemede eklenip eklenmediğine faturanızdan bakın, şirket alımında KDV'yi siz beyan edersiniz ([Fatura ve KDV](/wiki/temeller/fatura-ve-kdv/)). Yıllık ödemede Pro'da yaklaşık %15, Team'de %20 indirim vardır; Max ve Ultra yalnız aylık ödenir. Kota bitince **kullanım kredisi** (kullandıkça öde) açılabilir, ayrıntı [Kullanım Limitleri](/wiki/temeller/kullanim-limitleri/) sayfasında. Plan detayı: [Claude Planları](/wiki/temeller/planlar/).
 
 ### 6 çalışan için toplam abonelik maliyeti nedir?
 

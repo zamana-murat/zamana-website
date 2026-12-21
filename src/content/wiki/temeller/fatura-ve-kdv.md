@@ -7,7 +7,7 @@ tags:
   - fatura
   - kdv
   - muhasebe
-lastUpdated: "2026-11-26"
+lastUpdated: "2026-12-21"
 ---
 
 **Claude aboneliği yurt dışından alınan dijital bir hizmettir.** Türkiye'de muhasebeleştirilmesi, KDV uygulanması ve gider olarak gösterilmesi için net bir prosedür var; bunu doğru bilmek de finans direktörünün ilk sorusudur.
@@ -33,12 +33,14 @@ Türk firma yurt dışından dijital hizmet aldığında, KDV'yi **kendi hesabı
 
 1. Anthropic'e ödeme yaparsınız (kredi kartı veya banka transferi)
 2. Anthropic size bir **invoice** (fatura) gönderir, ABD formatındadır. KDV'siz mi, KDV'li mi geldiğine her seferinde bakın (aşağıdaki nota bakın)
-3. Türk firma bu tutar üzerinden **%20 KDV hesaplar** ve 2 No'lu Beyanname ile beyan eder
+3. Türk firma bu tutar üzerinden **%20 KDV hesaplar** ve 2 No'lu Beyanname ile ertesi ayın 25'ine kadar beyan eder (son günü mali müşavirinizle teyit edin)
 4. Aynı KDV, eğer firma KDV mükellefiyse, **1 No'lu Beyannamede indirim** olarak gösterilebilir → net KDV yükü genelde sıfır
 
-**Sonuç:** Çoğu KDV mükellefi firma için **net KDV yükü yoktur**, sorumlu sıfatıyla ödediği KDV'yi indirim olarak alır. Ama beyan zorunluluğu var, atlamayın.
+**Sonuç:** Çoğu KDV mükellefi firma için **net KDV yükü yoktur**, sorumlu sıfatıyla ödediği KDV'yi indirim olarak alır. Ama beyan zorunluluğu var, atlamayın. Invoice'ta KDV satırı bulunmaması beyanı ortadan kaldırmaz.
 
-**Önemli not (doğrulanamayan nokta):** Web üzerinden ödemede Türkiye faturalama adresiyle %20 KDV'nin ödemeye eklendiği bildiriliyor (ikincil kaynaklara göre aylık Pro için karttan 24 dolar çekilir). Anthropic'in Türkiye'ye özel resmi bir KDV sayfasını bulamadık; Pro plan sayfası yalnızca "bölgeye göre vergi fiyata dahildir ya da ödemede eklenir" diyor. Invoice'ınızda KDV zaten görünüyorsa, 2 No'lu beyanın ve çifte KDV'nin nasıl ele alınacağını mali müşavirinizle **invoice'a bakarak** netleştirin. Yukarıdaki akış, KDV'nin invoice'a eklenmediği durumu varsayar. Türkiye'de yurt dışı dijital hizmet satıcılarının KDV kaydı kuralı esas olarak KDV mükellefi olmayan tüketicilere satışı kapsar; şirket olarak vergi numaranızı girdiğinizde Anthropic'in nasıl davrandığını resmi kaynakla teyit edemedik.
+**Invoice'ta KDV satırı var mı, bakın.** Zamana'nın kendi Anthropic faturasında KDV satırı yok; yani KDV'yi 2 No'lu Beyanname ile alıcı beyan eder ve yukarıdaki akış uygulanır. Bu tek bir örnektir: bazı ikincil kaynaklar Türkiye adresiyle ödemede %20 KDV eklendiğini yazıyor (aylık Pro için 24 dolar). Anthropic'in yardım sayfaları da verginin fatura adresine göre hesaplandığını söylüyor, Türkiye'yi ayrıca anmıyor.
+
+Sizin invoice'ınızda KDV görünüyorsa aynı vergiyi iki kez ödememek için 2 No'lu beyanı mali müşavirinizle **invoice'a bakarak** netleştirin.
 
 ## Stopaj (Tevkifat)
 
@@ -63,19 +65,20 @@ Stopaj, yurt dışına ödeme yaparken **sizin** kesip vergi dairesine yatırdı
 
 **Not:** Stopaj ve KDV iki ayrı konudur. Stopaj yapılsa da yapılmasa da KDV için 2 No'lu beyan ayrıca değerlendirilir. Bu bölüm genel bilgidir; kendi durumunuz için **mali müşavirinizle doğrulayın**.
 
-**Dijital Hizmet Vergisi (7194 sayılı Kanun) ile karıştırmayın:** o vergi hizmeti sunan şirketin vergisidir ve sizin stopaj ya da KDV yükümlülüğünüzü değiştirmez.
+**Dijital Hizmet Vergisi (7194 sayılı Kanun) ile karıştırmayın:** o vergi hizmeti sunan şirketin vergisidir. Oranının 2026'da %5'e, 1 Ocak 2027'de %2,5'e inmesi sizin stopaj ya da KDV yükümlülüğünüzü değiştirmez.
 
 ## Anthropic Faturası (Invoice) Nasıl Görünür?
 
-Anthropic her ödeme sonrası **e-posta ile invoice gönderir.** PDF formatında. İçeriği:
+Anthropic her ödemeden sonra invoice'ı fatura e-postanıza gönderir; e-postanın konusu "Your receipt from Anthropic"tır. Geçmiş invoice'lar **Settings → Billing** sayfasının **Invoices** bölümünde, "View" ile açılır. Muhasebeye iletmeden önce şunlara bakın:
 
-- Anthropic PBC, ABD adresi
-- Müşteri bilgileri (kullanıcı tarafından girilmişse şirket adı, vergi numarası, VAT/Tax ID)
-- Hizmet kalemi ve dönem
-- Tutar (USD; KDV'li mi KDV'siz mi geldiğine bakın)
-- Ödeme tarihi ve yöntemi
+- Fatura edilen ad ve adres şirketinizin mi? Varsayılan olarak ikisi de ödeme yönteminden (karttan) gelir
+- Vergi numaranız yazıyor mu?
+- Vergi satırı var mı, KDV eklenmiş mi?
+- Plan değişikliği ya da kullanım kredisi için ayrı bir belge kesilmiş mi? Kredi alımlarının makbuzu abonelik faturasından ayrıdır
 
-**Şirket bilgisini doğru girin.** Girdiğiniz şirket adı, adres ve vergi numarası invoice'a yansır ve muhasebenin işini kolaylaştırır. Nereye gireceğinizi aşağıdaki "Fatura İsteme" bölümü anlatır.
+**Kesilmiş invoice düzeltilmez ve yeniden kesilmez.** Bilgi değişikliği yalnız sonraki faturalara yansır. Bu yüzden şirket adını ve vergi numarasını ilk ödemeden önce girin.
+
+Aboneliği iPhone ya da Android uygulamasından aldıysanız faturayı Anthropic değil Apple ya da Google keser. Şirket alımında web üzerinden abone olmak belge tarafını kolaylaştırır.
 
 ## Gider Olarak Muhasebeleştirme
 
@@ -83,18 +86,17 @@ Claude aboneliği şirketin operasyonel gideri olarak kayda alınır. Genel kabu
 
 - **Hesap kategorisi:** "Yazılım giderleri", "Bilgi teknolojisi giderleri" veya "Dijital hizmet giderleri"
 - **Belgelendirme:** Anthropic invoice'ı + ödeme makbuzu (kredi kartı ekstresi veya transfer dekontu)
-- **TL'ye çeviri:** Ödeme tarihindeki TCMB döviz kuru üzerinden TL karşılığı kayda alınır. Kartınızdan fiilen çekilen TL tutar bankanın kendi kuruyla belirlenir; hangisinin esas alınacağını mali müşavirinizle netleştirin
+- **TL'ye çeviri:** KDV matrahında esas alınan kur, vergiyi doğuran olayın gerçekleştiği günün TCMB döviz alış kurudur (KDV Kanunu m.26); fatura daha önce kesildiyse fatura tarihine bakılır. Kartınızdan çekilen TL tutar bankanın kendi kuruyla oluşur ve farklı çıkar. Gider kaydında hangisinin kullanılacağını mali müşavirinizle netleştirin
 
 ## Fatura İsteme: Anthropic Hesap Ayarları
 
-Anthropic hesabınıza giriş yapın → **Settings → Billing**:
+Fatura bilgileri ayrı bir formda değil, ödeme yönteminin içinde durur. **Settings → Billing** sayfasında ödeme yönteminin yanındaki **Update** düğmesine basın:
 
-1. **Company name** → şirket ünvanınız
-2. **Tax ID / VAT** → Türkiye Vergi Numaranız
-3. **Billing address** → tam adres (il, ilçe, posta kodu, ülke)
-4. **Billing email** → muhasebe e-postası
+1. **Fatura adresi:** ödeme yönteminin adresidir ve vergi buna göre hesaplanır. Şirket kartı kullanıyorsanız kartın adresi şirket adresi olmalı
+2. **Şirket ünvanı:** "Use a different name on invoices" kutusunu işaretleyin, ünvanı "Bill to" alanına yazın
+3. **Tax ID / VAT:** alan, adresiniz uygunsa görünür. Çıkıyorsa vergi numaranızı girin; çıkmıyorsa Anthropic destek ekibine sorun
 
-Bu bilgiler bir kez girildikten sonra her ay otomatik olarak doğru bilgilerle invoice gelir. Geçmiş invoice'ları da Settings → Billing → Invoice History'den indirebilirsiniz.
+Faturada kart adresinden farklı, sabit bir adres istiyorsanız Anthropic destek ekibine yazmanız gerekir. ABD dışındaki müşterilerden bu adresi gösteren KDV mükellefiyet belgesi istenir. Satış ekibiyle yapılan Team ve Enterprise sözleşmelerinde adresi hesap yöneticiniz değiştirir.
 
 ## Bireysel Kullanım: Şahıs İse?
 

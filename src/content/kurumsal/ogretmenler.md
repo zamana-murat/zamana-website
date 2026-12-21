@@ -30,7 +30,7 @@ Sayfanın arkasındaki program **Claude for Teachers**. ABD'de doğrulanmış K-
 ## Türkiye'deki öğretmen için durum
 
 - **Ücretsiz program Türkiye'de geçerli değil.** Kaynak sayfa ve Anthropic'in yardım makalesi programı açıkça ABD'deki okul sistemlerinde çalışan, doğrulanmış öğretmenlerle sınırlıyor. MEB okullarında ya da Türkiye'deki özel okullarda çalışan öğretmenler bu programa giremiyor.
-- **Öğretmen kendi hesabıyla başlar.** Free plan denemek için yeter. Düzenli kullanımda Pro planı aylık 20 dolar, Türkiye fatura adresiyle ödemede KDV eklendiği bildiriliyor. Ayrıntı: [Planlar](/wiki/temeller/planlar/).
+- **Öğretmen kendi hesabıyla başlar.** Free plan denemek için yeter. Düzenli kullanımda Pro planı aylık 20 dolar, KDV eklenip eklenmediği ödeme ekranında görünür. Ayrıntı: [Planlar](/wiki/temeller/planlar/).
 - **Okul olarak almak isterseniz:** Team planı en az 2 koltukla, koltuk başına aylık 25 dolar (yıllık ödemede 20 dolar). Yönetim paneli, tek oturum açma (SSO) ve merkezi fatura gelir; girdiler varsayılan olarak model eğitiminde kullanılmaz.
 - **Sivil toplum indirimi:** Anthropic'in sivil toplum indirimi kaynakta devlet ve özel K-12 okullarını da kapsıyor. Ancak doğrulama ortağının Türkiye tanımı vakıf ve derneklerden söz ediyor; Türkiye'deki bir okulun bu indirime başvurabildiği doğrulanmadı. Okulunuz bir vakıf bünyesindeyse [Sivil toplum](/kurumsal/sivil-toplum/) sayfasındaki yolu deneyebilirsiniz.
 
