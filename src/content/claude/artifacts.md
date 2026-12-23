@@ -16,7 +16,7 @@ related:
   - { label: "Planlar (wiki)", href: "/wiki/temeller/planlar/" }
   - { label: "Takım ve Admin (wiki)", href: "/wiki/temeller/takim-ve-admin/" }
 order: 6
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-23"
 ---
 
 ## Nedir?
@@ -30,7 +30,7 @@ Bugün bu çatının altında beş temel başlangıç noktası var:
 - **Claude Docs:** Claude ve ekip arkadaşlarınızla birlikte yazdığınız canlı belgeler. Bağlı araçlarınızdan veri çekip belgeye etkileşimli grafik ve diyagram koyabilir.
 - **Claude Sheets** ve **Claude Whiteboards:** tablo ve beyaz tahta çalışma alanları. 17 Aralık 2026'da genel kullanıma açıldı, Free dahil tüm planlarda var (Free'de beyaz tahta paylaşımı yok).
 
-Bunlara iki özellik daha eklenir. **Claude Motion** kısa animasyonlar üretir ve MP4 olarak dışa aktarır; genel kullanımda, yalnız Team ve Enterprise'ta. **Claude Dashboards** (beta) doğal dille sorduğunuz sorudan veri panosu kurar, her grafiğin arkasındaki sorguyu gösterir ve bağlı kaynaktaki veri değiştikçe yenilenebilir (BI aracının yerine geçmez, hızlı sorular içindir).
+Bunlara iki özellik daha eklenir. **Claude Motion** kısa animasyonlar üretir ve MP4 olarak dışa aktarır; genel kullanımda, yalnız Team ve Enterprise'ta. **Claude Dashboards** (beta) doğal dille sorduğunuz sorudan veri panosu kurar, her grafiğin arkasındaki sorguyu gösterir ve bağlı kaynaktaki veri değiştikçe yenilenebilir (BI aracının yerine geçmez, hızlı sorular içindir). **Claude 3D Builds** (beta; Pro, Max ve Ultra) tarif ettiğiniz nesnenin 3 boyutlu modelini tasarlar; çıktı 3D baskı ya da CAD programında açılır, kullanım plan limitinizden düşer.
 
 Bunları ister ilgili başlangıç ekranından, ister herhangi bir sohbetin içinde "şunu hazırla" diyerek açabilirsiniz. Claude Code içinde çalışırken de aynı şekilde bir prototip çıkarıp sohbete geri taşıyabilirsiniz.
 

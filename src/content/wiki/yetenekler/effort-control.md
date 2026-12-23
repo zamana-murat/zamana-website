@@ -8,7 +8,7 @@ tags:
   - caba
   - opus
   - hiz
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-23"
 ---
 
 **Claude Effort, Claude'un bir göreve ne kadar "çaba" harcayacağını sizin belirlemenizi sağlayan ayardır.** [Modeller](/wiki/temeller/modeller/) sayfasındaki güncel model ailesinin çoğunda vardır; Haiku 4.5 (legacy) desteklemez; Haiku 5.5 dahil yeni modellerde vardır.
@@ -24,7 +24,7 @@ Basit mantığı: bazı işler derin düşünme ister (yavaş ama kaliteli), baz
 
 ## claude.ai'de Nerede?
 
-Mesaj gönder düğmesinin yanındaki **model adına** tıklayın. Açılan menüde üç ayar görürsünüz: **model**, **Effort** ve **Thinking** (bazı modellerde "Extended" yazar).
+Mesaj gönder düğmesinin yanındaki **model adına** tıklayın. Açılan menüde üç ayar görürsünüz: **model**, **Effort** ve **Thinking** (bazı modellerde "Extended" yazar). Güncel Opus 5.6 ve Sonnet 5.6'da Thinking anahtarı yoktur.
 
 Effort beş kademelidir:
 
@@ -36,7 +36,7 @@ Effort beş kademelidir:
 | Extra high (xhigh) | Uzun kodlama ve çok adımlı ajan işleri |
 | Max | En derin akıl yürütme |
 
-Effort seçimi Haiku 5.5, Sonnet 5.5, Opus 5.5, Fable 5.1, Opus 5, Sonnet 5, Fable 5, Opus 4.7, Opus 4.6 ve Sonnet 4.6'da vardır; Haiku 4.5 (legacy) listede yoktur. Menüde her modelin önerilen kademesi "Default" diye işaretlidir. Buradaki "Max" kademesi, Max aboneliğinden ayrı bir şeydir. Kendi menünüzde gördüğünüz kademelere bakın.
+Effort seçimi Fable 5.2, Opus 5.6, Sonnet 5.6, Haiku 5.5, Sonnet 5.5, Opus 5.5, Fable 5.1, Opus 5, Sonnet 5, Fable 5, Opus 4.8, Opus 4.7, Opus 4.6 ve Sonnet 4.6'da vardır; Haiku 4.5 (legacy) listede yoktur. Menüde her modelin önerilen kademesi "Default" diye işaretlidir. Buradaki "Max" kademesi, Max aboneliğinden ayrı bir şeydir. Kendi menünüzde gördüğünüz kademelere bakın.
 
 İki belirsizlik: claude.ai'deki **varsayılan kademe** Anthropic'in yardım sayfalarında belgelenmemiştir, yani "varsayılan şudur" diye yazamıyoruz. Seçicinin **Free planda** görünüp görünmediği de belgelenmemiştir; Pro, Max, Ultra, Team ve Enterprise'ta vardır.
 
@@ -47,9 +47,9 @@ Effort seçimi Haiku 5.5, Sonnet 5.5, Opus 5.5, Fable 5.1, Opus 5, Sonnet 5, Fab
 - **Effort:** Claude'un işe ne kadar emek vereceği.
 - **Thinking (extended thinking):** Claude'un cevap vermeden önce kendi içinde ayrıca akıl yürütme adımı atıp atmayacağı.
 
-İstediğiniz birleşimi seçersiniz. Örneğin hızlı bir çeviri için Low, bir yatırım sunumunun mantık denetimi için High ve Thinking açık.
+Anahtarı olan modellerde istediğiniz birleşimi seçersiniz. Örneğin hızlı bir çeviri için Low, bir yatırım sunumunun mantık denetimi için High ve Thinking açık.
 
-**Önemli ayrıntı:** Haiku 5.5, Sonnet 5.5, Opus 5.5 ve Opus 5'te claude.ai'de Thinking **kapatılamaz**. Anahtarı bulamıyorsanız hata değildir, o modelde zaten hep açıktır. Bu durumda tek kaldıracınız Effort'tur.
+**Önemli ayrıntı:** Fable 5.2, Opus 5.6, Sonnet 5.6 ve Haiku 5.5'te (eski Sonnet 5.5, Opus 5.5, Fable 5.1 ve Opus 5'te de) claude.ai'de Thinking **kapatılamaz**; 5.6 modellerinde anahtar da yoktur. Anahtarı bulamıyorsanız hata değildir, o modelde zaten hep açıktır. Bu durumda tek kaldıracınız Effort'tur.
 
 **Kurumsal kullanıcılar için:** Enterprise'ta yönetici bir modeli ya da Effort kademelerini role göre gizleyebilir. Menüde bir kademeyi göremiyorsanız önce yöneticinize sorun. Ayrıntı: [Takım ve Admin](/wiki/temeller/takim-ve-admin/).
 
@@ -107,15 +107,16 @@ Pro, Max, Ultra, Team ve Enterprise'ta vardır. Free için belgelenmemiş.
 
 > **Bu kutu yalnız teknik ekipleri ilgilendirir; iş kullanıcısı atlayabilir.**
 >
-> - **API:** `output_config.effort` parametresi (low, medium, high, xhigh, max). Metin, araç çağrıları ve thinking dahil **tüm** çıktı token'larını etkiler; katı bir bütçe değil, bir davranış sinyalidir. Parametreyi göndermemek varsayılanı kullanmakla aynıdır. Thinking ise ayrı bir `thinking` alanıdır.
+> - **API:** `output_config.effort` parametresi (low, medium, high, xhigh, max). Metin, araç çağrıları ve thinking dahil **tüm** çıktı token'larını etkiler; katı bir bütçe değil, bir davranış sinyalidir. Parametreyi göndermemek varsayılanı kullanmakla aynıdır. Thinking ise ayrı bir `thinking` alanıdır. Opus 5.6 ve Sonnet 5.6'da thinking'i kapatmak ya da `between_tools` göndermek hata verir; bu iki modelde structured outputs da yanıtın şemaya uyacağını artık garanti etmez.
 > - **Claude Code:** `/effort` komutuyla değişir. `/effort ultracode` her görev için bir iş akışı planlar, çabayı `xhigh` düzeyine çıkarır ve çok token harcar.
+> - **Claude Code varsayılan modeli:** Pro, Max, Ultra ve Team'de Opus 5.6, Enterprise'ta Opus 5.5.
 > - **Varsayılanlar (model bazında):**
 >
 > | Model | API varsayılanı | Claude Code varsayılanı |
 > |---|---|---|
-> | Fable 5.1 (eski sürüm) | high | high |
-> | Opus 5.5 | medium | medium |
-> | Sonnet 5.5 | high | medium |
+> | Fable 5.2 | high | belgelenmemiş |
+> | Opus 5.6 | medium | medium |
+> | Sonnet 5.6 | medium | medium |
 > | Haiku 5.5 | medium | belgelenmemiş |
 > | Haiku 4.5 (legacy) | desteklenmiyor | desteklenmiyor |
 

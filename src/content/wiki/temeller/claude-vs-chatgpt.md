@@ -7,7 +7,7 @@ tags:
   - claude
   - chatgpt
   - karsilastirma
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-23"
 ---
 
 "Claude mu ChatGPT mi?" sorusu en çok sorulan sorulardan biridir. Kısa ve dürüst cevap:
@@ -43,7 +43,7 @@ Pratikte fark şu: Claude, emin olmadığında size bunu söyler. "Bu konuda kes
 
 Claude'un güçlü olduğu alanlardan biri, ama fark eskisi kadar büyük değil.
 
-- Claude'un güncel modellerinde (Fable 5.2, Opus 5.5, Sonnet 5.5) bağlam penceresi (context window) tüm ücretli planlarda **1.000.000 token**'dır; plana göre fark yoktur. Bu, 150 sayfalık bir raporu tek oturumda okuyup tartışabilmek demektir.
+- Claude'un güncel modellerinde (Fable 5.2, Opus 5.6, Sonnet 5.6) bağlam penceresi (context window) sohbette ve Claude Code'da **1.000.000 token**'dır (Cowork'te Sonnet 5.6 500.000); plana göre fark yoktur. Bu, 150 sayfalık bir raporu tek oturumda okuyup tartışabilmek demektir.
 - OpenAI'nin güncel GPT-6 ailesi de API'de 1,05 milyon token bağlam sunuyor (Ekim 2026 itibarıyla). ChatGPT uygulamasında plana göre bağlam penceresini doğrulayamadık, güncel değer için OpenAI'nin sayfasına bakın. Pencere büyüklüğü artık belirleyici değil; asıl fark uzun belgede tutarlılık. Deneyimimizde Claude uzun belgelerde daha tutarlı özet çıkarıyor, ama bu sürümden sürüme değişir, kendi belgenizle deneyin.
 
 **Kimler için önemli:** Hukuk (uzun sözleşme analizi), finans (yıllık rapor incelemesi), operasyon (SOP arşivi), ihracat (uzun SPA dokümanları), üst yönetim (board paketleri).
@@ -54,7 +54,7 @@ Claude'un güçlü olduğu alanlardan biri, ama fark eskisi kadar büyük değil
 
 **ChatGPT**: *Code Interpreter* (Advanced Data Analysis) ile Python kodunu sandbox'ta çalıştırır. *GPTs* ile özelleştirilmiş mini-asistanlar yaratabilirsiniz. Dış servislere ChatGPT'nin kendi uygulama ve bağlayıcı katalogu üzerinden bağlanır.
 
-**Claude**: *Cowork* ile bilgisayarınızda izin verdiğiniz klasörlerdeki dosyalara erişir, kod çalıştırır, araç kullanır; 6 Ekim 2026'dan beri Pro, Max ve Ultra'da yeni Cowork görevleri bulutta da çalışır. *Skills* ile hazır uzmanlık paketleri devreye girer (PDF, Excel, PPTX, marketing, sales, hepsi hazır). *MCP* (Model Context Protocol) ile şirket içi araçlarınıza (Slack, Drive, CRM) bağlanır. *Computer Use* ile ekranı görür ve kontrol eder (beta, yalnızca Pro, Max ve Ultra planlarında; bu özelliği açtığınızda Claude klasör sınırının ötesinde ekranınızı da görebilir).
+**Claude**: *Cowork* ile bilgisayarınızda izin verdiğiniz klasörlerdeki dosyalara erişir, kod çalıştırır, araç kullanır; 6 Ekim 2026'dan beri Pro, Max ve Ultra'da yeni Cowork görevleri bulutta da çalışır. *Skills* ile hazır uzmanlık paketleri devreye girer (PDF, Excel, PPTX, marketing, sales, hepsi hazır). *MCP* (Model Context Protocol) ile şirket içi araçlarınıza (Slack, Drive, CRM) bağlanır. *Computer Use* ile ekranı görür ve kontrol eder (beta; Pro, Max ve Ultra'da, Team ve Enterprise'ta ise kuruluş sahibi açarsa; bu özelliği açtığınızda Claude klasör sınırının ötesinde ekranınızı da görebilir).
 
 **İş akışı açısından:** ChatGPT'nin araç entegrasyonu daha uygulama-odaklı, Claude'unki daha iş-akışı-odaklı. Bir satış yöneticisi için Cowork + Skills kombinasyonu "CRM'e bak, proposal'ı hazırla, Slack'te paylaş" zincirini kuran daha akıcı bir yapı sunar.
 
@@ -82,7 +82,7 @@ Claude'un güçlü olduğu alanlardan biri, ama fark eskisi kadar büyük değil
 
 Bireysel kullanıcı planları benzer:
 
-- **Claude Pro:** 20 USD/ay (Max ve Ultra kademeleri dahil tüm Claude fiyatları [Planlar](/wiki/temeller/planlar/) sayfasında); Sonnet 5.5 ve Opus 5.5 plana dahil, Fable Pro'da yalnızca ek kullanım kredisiyle (Max ve Ultra'da haftalık limitin en fazla %50'si plana dahil)
+- **Claude Pro:** 20 USD/ay (Max ve Ultra kademeleri dahil tüm Claude fiyatları [Planlar](/wiki/temeller/planlar/) sayfasında); Sonnet 5.6 ve Opus 5.6 plana dahil, Fable Pro'da yalnızca ek kullanım kredisiyle (Max ve Ultra'da haftalık limitin en fazla %50'si plana dahil)
 - **ChatGPT Plus:** 20 USD/ay, benzer kullanım. ChatGPT'de ayrıca Go (8 USD/ay) ve üç kademeli Pro (100, 200 ve 500 USD/ay) planları var
 
 Kurumsal tarafta Claude Team ve Enterprise fiyatları ile kullanım modeli [Planlar](/wiki/temeller/planlar/) sayfasında. ChatGPT Business kullanıcı başına 20 USD/ay (yıllık faturalı, en az 2 kullanıcı); Enterprise özel fiyatlıdır. Rakip fiyatları Ekim 2026 itibarıyla geçerlidir ve hızlı değişir, güncel fiyat için resmi sayfalara bakın.
@@ -250,6 +250,7 @@ Kasım 2026 itibarıyla başlıca gelişmeler:
 - 9 Kasım: **Fable 5.2** ve **Mythos 5.2** (Mythos doğrulama programlarıyla sınırlı). Ayrıntı: [haber](/haberler/2026-11-09-claude-fable-5-2-mythos-5-2/)
 - 23 Ekim: Enterprise'ta birleşik Cowork ve sohbet arayüzü genel kullanıma açıldı
 - 30 Ekim dolayı: Max 20x'in yeni adı **Ultra**, Max 5x'in yeni adı **Max**
+- 21 Aralık: **Opus 5.6** ve **Sonnet 5.6**
 - 5 Kasım: Enterprise için güvenlik merkezi ve ek erişim kontrolleri (kısmen beta)
 - Aralık: Claude Design her konuşmanın içine taşındı (ayrı claude.ai/design 14 Aralık'ta kapandı), eski Dispatch 11 Aralık'ta emekli oldu, Sheets, Whiteboards ve Motion 17 Aralık'ta genel kullanıma açıldı, Claude Tag Slack'te genel kullanımda, Apple Watch uygulaması geldi
 

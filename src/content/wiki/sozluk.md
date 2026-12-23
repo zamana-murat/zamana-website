@@ -6,7 +6,7 @@ tags:
   - sozluk
   - terimler
   - referans
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-23"
 ---
 
 Claude ekosistemindeki terimlerin sade Türkçe karşılıkları.
@@ -39,7 +39,7 @@ Anthropic'in modellerin yetenek seviyesini sınıflandırma sistemi (ASL-1 ile A
 Claude'u Gmail, Drive, Slack, Notion, CRM gibi üçüncü taraf servislere bağlayan entegrasyon; çoğu OAuth ile yetkilendirilir. Resmi dizinde 1.000'den fazla hazır connector bulunur, MCP ile özel connector da eklenebilir. Logo, Mikro, Paraşüt gibi Türk iş araçlarında resmi connector durumu farklıdır. Detay: [Connectors](/wiki/araclar/connectors/), [MCP Bağlantı Listesi](/wiki/mcp/baglanti-listesi/) ve [Türk İş Araçlarıyla Claude](/wiki/temeller/turk-is-araclari/).
 
 <a id="baglam-penceresi"></a>**Bağlam Penceresi (Context Window)**
-Claude'un bir sohbette aynı anda görebildiği ve akıl yürütebildiği toplam metin. Plana göre değil modele göre değişir: Fable 5.2 (API), Opus 5.5 ve Sonnet 5.5 için 1M token, Haiku 5.5 için 1M, legacy Haiku 4.5 için 200K. Uzun belgede sorunuzu belgeden sonra, en sona yazmak yanıtı iyileştirir. Detay: [Context ve Compaction](/wiki/yetenekler/context-compaction/) ve [Belgeyle Çalışma](/wiki/prompting/belgeyle-calisma/).
+Claude'un bir sohbette aynı anda görebildiği ve akıl yürütebildiği toplam metin. Plana göre değil modele göre değişir: Sohbette ve Claude Code'da Fable 5.2, Opus 5.6, Sonnet 5.6 ve Haiku 5.5 için 1M token (Cowork'te Sonnet 5.6 ve Haiku 5.5 500K), legacy Haiku 4.5 için 200K. Uzun belgede sorunuzu belgeden sonra, en sona yazmak yanıtı iyileştirir. Detay: [Context ve Compaction](/wiki/yetenekler/context-compaction/) ve [Belgeyle Çalışma](/wiki/prompting/belgeyle-calisma/).
 
 **Bash / Bash tool**
 Kabuk / komut satırı ortamı. Claude izole bir sanal makinede burada kod çalıştırabilir. Detay: [Cowork Modu](/wiki/araclar/cowork-modu/).
@@ -48,7 +48,7 @@ Kabuk / komut satırı ortamı. Claude izole bir sanal makinede burada kod çal�
 Best Alternative To a Negotiated Agreement: bir pazarlıkta anlaşmaya varılamazsa alacağınız en iyi alternatif. Satınalma ve ticarette sık geçer. Detay: [Satınalma](/wiki/departmanlar/satinalma/).
 
 **Bilgi Kesim Tarihi (Knowledge Cutoff)**
-Modelin eğitiminden sonraki olayları kendiliğinden bilmediği tarih. Fable 5.2, Opus 5.5 ve Sonnet 5.5 için güvenilir bilgi kesimi Haziran 2026 (Haiku 5.5 için de Haziran 2026), legacy Haiku 4.5 için Şubat 2025'tir. Güncel konuda Claude web'de arama yapar. Detay: [Modeller](/wiki/temeller/modeller/).
+Modelin eğitiminden sonraki olayları kendiliğinden bilmediği tarih. Güvenilir bilgi kesimi Opus 5.6 ve Sonnet 5.6 için Ekim 2026, Fable 5.2 ve Haiku 5.5 için Haziran 2026, legacy Haiku 4.5 için Şubat 2025'tir. Güncel konuda Claude web'de arama yapar. Detay: [Modeller](/wiki/temeller/modeller/).
 
 ## C
 
@@ -104,7 +104,7 @@ Aylık 100 USD bireysel plan (eski adı Max 5x), Pro'nun 5 katı limit. Yeni ba�
 Rapordan ya da veriden kısa video gibi oynayan animasyonlu anlatım üreten özellik (17 Aralık 2026'dan beri genel kullanımda). Video üretim modeli değil, kodla animasyon; MP4 indirilir. Yalnız Team ve Enterprise, kuruluşlarda varsayılan kapalı. Detay: [Claude Design](/wiki/yetenekler/claude-design/).
 
 **Claude Pro**
-Aylık 20 USD bireysel plan. Steady-state hafif kullanım için uygun. Sonnet 5.5 ve Cowork dahil. Kullanım limiti 5 saatlik pencere ve haftalık limitle işler. Detay: [Kullanım Limitleri](/wiki/temeller/kullanim-limitleri/) ve [Planlar](/wiki/temeller/planlar/).
+Aylık 20 USD bireysel plan. Steady-state hafif kullanım için uygun. Sonnet 5.6 ve Cowork dahil. Kullanım limiti 5 saatlik pencere ve haftalık limitle işler. Detay: [Kullanım Limitleri](/wiki/temeller/kullanim-limitleri/) ve [Planlar](/wiki/temeller/planlar/).
 
 **Claude Tag**
 Slack'te @Claude yazarak Claude'u ekip arkadaşı gibi etiketleme özelliği (23 Haziran 2026; Slack sürümü 8 Aralık 2026'dan beri genel kullanımda). Team ve Enterprise planlarında vardır. Microsoft Teams sürümü için hâlâ bekleme listesi var, yayında değil. Detay: [Slack ve Teams Entegrasyonu](/wiki/araclar/slack-teams-entegrasyon/).
@@ -122,7 +122,7 @@ Claude'un sohbet içinde Python ya da JavaScript kodu yazıp sandbox'ta çalış
 Yöneticilerin sohbet, dosya, proje ve etkinlik kayıtlarına programatik erişimle denetim ve uyum raporu çıkarmasını sağlayan arayüz. Yalnız Enterprise'ta vardır (Public Sector hariç), Team'de yoktur; yalnız Primary Owner açar. Detay: [Takım ve Admin](/wiki/temeller/takim-ve-admin/).
 
 **Computer Use**
-Claude'un herhangi bir yazılım GUI'si ile etkileşim kurma yeteneği: ekran görüntüleri ile görsel giriş, fare / klavye ile çıkış. Beta aşamasındadır (ilk çıkışta research preview idi), yalnızca Pro, Max ve Ultra'da, Claude Desktop'ta Cowork ve Claude Code içinde çalışır; Cowork'te Team ve Enterprise'ta yoktur; Claude Code içinde Team ve Enterprise'ta 4 Aralık 2026'dan beri kademeli beta. Detay: [Computer Use](/wiki/yetenekler/computer-use/).
+Claude'un herhangi bir yazılım GUI'si ile etkileşim kurma yeteneği: ekran görüntüleri ile görsel giriş, fare / klavye ile çıkış. Beta aşamasındadır (ilk çıkışta research preview idi), Claude Desktop'ta Cowork ve Claude Code içinde çalışır. Pro, Max ve Ultra'da vardır; Team ve Enterprise'ta da beta olarak sunulur, kuruluş sahibi (owner) açar. Detay: [Computer Use](/wiki/yetenekler/computer-use/).
 
 **Constitutional AI**
 Anthropic'in geliştirdiği AI eğitim yöntemi: modelin "anayasa"ya göre kendi çıktılarını eleştirip iyileştirmesi. Detay: [Anthropic ve Tarihçe](/wiki/temeller/anthropic-ve-tarihce/).
@@ -161,7 +161,7 @@ Claude'un bir işe ne kadar derin düşünüp ne kadar token harcayacağını ay
 Team ve Enterprise'ta iş arkadaşlarınızın paylaştığı artifact'leri bulduğunuz sayfa (beta, 9 Aralık 2026). Detay: [Sohbet Geçmişi ve Arama](/wiki/araclar/gecmis-ve-arama/#library-ve-explore).
 
 <a id="thinking"></a>**Extended Thinking / Thinking (Uzatılmış Düşünme)**
-Claude'un yanıtı yazmadan önce kendi içinde akıl yürütmesi. Model menüsünde Effort'tan ayrı bir ayardır: Effort ne kadar çaba harcanacağını, Thinking düşünmenin açık olup olmadığını belirler. Güncel modellerin çoğunda kapatılamaz. Detay: [Effort Control](/wiki/yetenekler/effort-control/).
+Claude'un yanıtı yazmadan önce kendi içinde akıl yürütmesi. Model menüsünde Effort'tan ayrı bir ayardır: Effort ne kadar çaba harcanacağını, Thinking düşünmenin açık olup olmadığını belirler. Güncel modellerde kapatılamaz; Opus 5.6 ve Sonnet 5.6'da anahtarı da yoktur. Detay: [Effort Control](/wiki/yetenekler/effort-control/).
 
 ## F
 

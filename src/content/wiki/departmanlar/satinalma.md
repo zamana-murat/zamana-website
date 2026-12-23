@@ -8,7 +8,7 @@ tags:
   - procurement
   - rfp
   - pazarlik
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-23"
 ---
 
 > Operasyondan farkı: Operasyon akışı yönetir, yani malı A'dan B'ye zamanında getirir. Satınalma ilişkileri ve şartları yönetir: kim tedarik eder, ne fiyata, hangi şartlarda. İkisi bazı yerlerde kesişir ama iş farklıdır. Operasyon çalışanı süreci yürütür; satınalma çalışanı kimin yürüteceğini ve neyin tutulacağını belirler.
@@ -117,7 +117,7 @@ Onaylı listeye tedarikçi eklerken veya listeden çıkarırken karar dokümante
 
 **Connector'lar:**
 1. **Microsoft 365 / Google Workspace**: RFP ve sözleşme belgeleri
-2. **ERP** (varsa): satınalma siparişi girişi. Logo, Mikro gibi yerel yazılımların resmi connector'ı yok; dışa aktarım ya da özel bağlantı yolu için [Türk İş Araçlarıyla Claude](/wiki/temeller/turk-is-araclari/) sayfasına bakın. Computer use (beta) Pro, Max ve Ultra'da var; Team ve Enterprise'ta yalnız Claude Code içinde
+2. **ERP** (varsa): satınalma siparişi girişi. Logo, Mikro gibi yerel yazılımların resmi connector'ı yok; dışa aktarım ya da özel bağlantı yolu için [Türk İş Araçlarıyla Claude](/wiki/temeller/turk-is-araclari/) sayfasına bakın. Computer use (beta) Pro, Max ve Ultra'da var; Team ve Enterprise'ta owner açınca kullanılır
 3. **DocuSign**: tedarikçi sözleşme imzaları
 
 ## İş Akışı Yeniden Tasarımı Adayları

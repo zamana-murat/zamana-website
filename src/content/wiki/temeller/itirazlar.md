@@ -5,7 +5,7 @@ description: "Claude'u kullanmaya başlarken yönetimden, IT'den, hukuktan, fina
 tags:
   - temeller
   - itirazlar
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-23"
 ---
 
 Claude'u profesyonel hayatınıza getirirken karşılaşılan tipik itirazlar ve dürüst cevapları. Şirket içinde bir karar oturumundan önce, ya da kendi kendinize "değer mi, riski ne, başarabilir miyim" diye sorarken bu sayfa kaynak olabilir.
@@ -101,7 +101,7 @@ Yaygın yanlış anlaşılma: "AI'ya verilen her şey eğitimde kullanılır." C
 Üç seviye entegrasyon var:
 
 1. **Hazır connector'lar**: Slack, Google Workspace, Microsoft 365, Salesforce, HubSpot ve resmi dizinde 1.000'den fazla connector. Tek tıkla, OAuth ile, IT müdahalesi minimum.
-2. **API'si olmayan eski sistemler**: [Computer Use](/wiki/yetenekler/computer-use/) ile Claude ekrandan kullanabilir (Logo, Netsis, eski ERP'ler için). Dikkat: Computer Use beta aşamasında ve yalnızca Pro, Max ve Ultra planlarında, masaüstü uygulamasında çalışıyor; Team ve Enterprise'ta yok. Kritik üretim süreçlerinde tek dayanak yapmayın.
+2. **API'si olmayan eski sistemler**: [Computer Use](/wiki/yetenekler/computer-use/) ile Claude ekrandan kullanabilir (Logo, Netsis, eski ERP'ler için). Dikkat: Computer Use beta aşamasında ve masaüstü uygulamasında çalışıyor; Pro, Max ve Ultra'da var, Team ve Enterprise'ta kuruluş sahibi (owner) açarsa kullanılıyor. Kritik üretim süreçlerinde tek dayanak yapmayın.
 3. **Özel şirket içi sistemler**: MCP protokolü açık standarttır, IT ekibiniz veya entegrasyon ortağınız özel connector yazabilir.
 
 Türkiye'deki orta ölçekli şirketlerin çoğu için birinci seviye yeterli. Bireysel kullanıcı için bir connector'ın OAuth bağlantısı yaklaşık 5 dakikalık iştir ([İlk 7 Gün](/wiki/temeller/ilk-7-gun/)); kurum genelinde hangi connector'ların açılacağı ise ayrıca bir politika kararıdır.
@@ -205,7 +205,7 @@ Claude Desktop standart bir uygulama, özel yetki istemez, arka planda izleme ya
 
 İki istisnayı bilin ve politikanıza yazın:
 
-- **Computer use** (beta, yalnızca Pro, Max ve Ultra planlarında, Team ve Enterprise'ta yok) kullanıcı tarafından açılırsa Claude ekranı görüp fare ve klavyeyi kullanabilir; bu durumda klasör sınırı tek başına yeterli bir güvence değildir
+- **Computer use** (beta; Team ve Enterprise'ta önce kuruluş sahibinin açması gerekir) kullanıcı tarafından açılırsa Claude ekranı görüp fare ve klavyeyi kullanabilir; bu durumda klasör sınırı tek başına yeterli bir güvence değildir
 - **6 Ekim 2026'dan itibaren Pro, Max ve Ultra'da yeni Cowork görevleri bulutta çalışır**, yani yalnızca bilgisayarınızda değil. Bulut oturumu bilgisayardaki dosyaya doğrudan erişmez (yerel klasör için masaüstü uygulaması açık ve bağlı olmalı), ama bağlı hesaplarla çalışır; hangi dosya ve bağlı hesapların kullanıldığını görev bazında kontrol edin
 
 Team ve Enterprise'ta hangi özelliklerin açık olacağına yönetici (owner) karar verir: [Takım ve Admin](/wiki/temeller/takim-ve-admin/), [Şirket İçi Politika](/wiki/temeller/sirket-ici-politika/).

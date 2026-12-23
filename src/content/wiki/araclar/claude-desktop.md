@@ -7,7 +7,7 @@ tags:
   - claude-desktop
   - kurulum
   - cowork
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-23"
 ---
 
 Claude Desktop, Claude'un Windows, macOS ve Linux için yerel uygulamasıdır. Bilgisayarınızdaki gerçek klasörlerle çalışan [Cowork](/wiki/araclar/cowork-modu/)'ün en eksiksiz ortamı olduğu için, iş kullanımında web arayüzünün yapamadığı işleri yapar.
@@ -25,7 +25,7 @@ Yerel dosyalarla çalışacaksanız başlangıç noktası Claude Desktop. Cowork
 - Bilgisayarınızda kod çalıştırma: Cowork'te güvenli sanal makinede Python / PowerShell / Bash
 - Oturumlar arası kalıcı workspace klasörü: her şey yerinde kalır, bir dahaki sefere aynı bağlamla başlar
 - Masaüstüne bağlı yetenekler: yerleşik tarayıcı (Pro, Max, Ultra ve Team; Enterprise'ta yönetici ayarıyla), computer use ve bulut görevlerinin bilgisayarınızdaki dosyalara ulaşması
-- Computer use (beta, ilk çıkışta research preview): Claude ekranınızı görüp fare ve klavyeyi kullanabilir. Yalnız Pro, Max ve Ultra'da, masaüstü uygulamasında (macOS 15+ veya Windows) Cowork ve Claude Code içinde çalışır. Web sohbetinde ve Cowork'te Team/Enterprise'ta yoktur; Claude Code içinde Team ve Enterprise'ta 4 Aralık 2026'dan beri kademeli olarak beta. Settings > Capabilities altındaki "Enable computer use" anahtarından açılır (orada yoksa Settings > System). Ayrıntı: [Computer Use](/wiki/yetenekler/computer-use/)
+- Computer use (beta, ilk çıkışta research preview): Claude ekranınızı görüp fare ve klavyeyi kullanabilir. Pro, Max ve Ultra'da; Team ve Enterprise'ta 21 Aralık 2026'dan beri beta, owner (kuruluş sahibi) açar. Masaüstü uygulamasında (macOS 15+ veya Windows) Cowork ve Claude Code içinde çalışır; web sohbetinde yoktur. Settings > Capabilities altındaki "Enable computer use" anahtarından açılır (orada yoksa Settings > System). Ayrıntı: [Computer Use](/wiki/yetenekler/computer-use/)
 
 [Skill](/wiki/sozluk/#skill)'ler, [connector](/wiki/sozluk/#connector)'lar, Projects ve kod çalıştırma/dosya oluşturma claude.ai'de de var; bunlar için masaüstü uygulaması şart değildir. Masaüstünün asıl farkı, bunların bilgisayarınızdaki gerçek klasörlerle birleşmesidir.
 

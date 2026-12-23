@@ -18,7 +18,7 @@ related:
   - { label: "Gizlilik ve KVKK (wiki)", href: "/wiki/temeller/gizlilik-kvkk/" }
   - { label: "Fatura, KDV ve stopaj (wiki)", href: "/wiki/temeller/fatura-ve-kdv/" }
 order: 0
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-23"
 ---
 
 ## Claude Enterprise nedir?
@@ -49,7 +49,7 @@ Anthropic'in sayfasına göre Enterprise'da tek koltuk şunları kapsar:
 - **Claude Security (beta):** Kod depolarını güvenlik açığına karşı tarayıp düzeltme önerisi hazırlayan ürün yalnız Enterprise'da; yönetici panelinden açılır. Ayrıntı [Claude Security](/claude/security/) sayfasında.
 - **Claude Science (beta):** Araştırma ekipleri için Claude'un içinde (web ve masaüstü) yer alan çalışma alanı; Enterprise'da yönetici etkinleştirir.
 
-İki not: Hafıza özelliği Team ve Enterprise'da varsayılan olarak kapalı gelir, açıp açmamak yöneticinin kararıdır. Claude'un bilgisayarı doğrudan kullanması (computer use) Cowork ve masaüstünde yalnız Pro, Max ve Ultra'da var. Claude Code içinde ise Team ve Enterprise'ta beta olarak kademeli açılıyor.
+İki not: Hafıza özelliği Team ve Enterprise'da varsayılan olarak kapalı gelir, açıp açmamak yöneticinin kararıdır. Claude'un bilgisayarı doğrudan kullanması (computer use) Team ve Enterprise'ta da beta; masaüstü uygulamasında ve Claude Code'da, kuruluş sahibi (owner) açınca çalışır.
 
 Yeni Projects (paralel iş parçacıkları) Team ve Enterprise'ta beta; Owner Organization settings > Projects'ten açar, eski projeler çalışmaya devam eder. Auto model yönlendirici (beta) uygun Enterprise kuruluşlarında yönetici açınca her yeni sohbet için modeli ve çaba düzeyini seçer.
 

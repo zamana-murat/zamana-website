@@ -14,7 +14,7 @@ related:
   - { label: "Planlar ve fiyatlar (wiki)", href: "/wiki/temeller/planlar/" }
   - { label: "Gizlilik ve KVKK (wiki)", href: "/wiki/temeller/gizlilik-kvkk/" }
 order: 20
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-23"
 ---
 
 ## Nedir?
@@ -53,7 +53,7 @@ Claude Code kod yazanlar için bir araç. Kod yazmıyorsanız Claude'un [genel s
 4. Projenize bir `CLAUDE.md` dosyası ekleyin; derleme komutlarınızı, kod standartlarınızı ve kurallarınızı Claude her oturumda buradan okur. Ayrıntı için [CLAUDE.md bölümü](/wiki/claude-md/nedir/).
 5. Claude Code değişiklik yapmadan veya komut çalıştırmadan önce izin ister. Bu izinleri gevşetmeden önce ekip içinde kuralları netleştirin.
 
-Kaynak sayfa şu yeni özellikleri duyuruyor: Projeler (masaüstünde birden çok oturumu gruplayıp denetleme), Pro, Max, Ultra ve Team'de varsayılan "auto mode" (riskli komutları yakalayarak daha uzun süre çalışma), kendi altyapınızda çalışan ortamlar (herkese açık beta) ve oturum bağlamından canlı artifact üretme. Kasım 2026 sayfasında ayrıca Team ve Enterprise için genel kullanımdaki **Code Review** (kod inceleme), Claude Code'un davranışını ve görünümünü özelleştiren **Mods** ve **Fast mode** yer alıyor; Fable 5.2 (milyon token başına 16 / 80 dolar) ve Opus 5.5 (8 / 40 dolar) için kullanılabiliyor, abonelikte yalnız usage credits ile açılıyor. Team ve Enterprise'ta computer use Claude Code içinde 4 Aralık'tan beri kademeli beta. **Claude Ship** (beta, yalnız Team ve Enterprise, GitHub üzerinden) `/ship` ile değişikliği iter, pull request açar ve inceler. Hepsini kullanmadan önce güncel dokümantasyona bakın, bu özellikler hızlı değişiyor.
+Kaynak sayfa şu yeni özellikleri duyuruyor: Projeler (masaüstünde birden çok oturumu gruplayıp denetleme), Pro, Max, Ultra ve Team'de varsayılan "auto mode" (riskli komutları yakalayarak daha uzun süre çalışma), kendi altyapınızda çalışan ortamlar (herkese açık beta) ve oturum bağlamından canlı artifact üretme. Kasım 2026 sayfasında ayrıca Team ve Enterprise için genel kullanımdaki **Code Review** (kod inceleme), Claude Code'un davranışını ve görünümünü özelleştiren **Mods** ve **Fast mode** yer alıyor; Fable 5.2 (milyon token başına 16 / 80 dolar) ve Opus 5.5 (8 / 40 dolar) için kullanılabiliyor, abonelikte yalnız usage credits ile açılıyor. Computer use, Team ve Enterprise'ta da beta; kuruluş sahibi (owner) açar. **Claude Ship** (beta, yalnız Team ve Enterprise, GitHub üzerinden) `/ship` ile değişikliği iter, pull request açar ve inceler. Hepsini kullanmadan önce güncel dokümantasyona bakın, bu özellikler hızlı değişiyor.
 
 ## Hangi planda, nelere dikkat?
 

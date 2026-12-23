@@ -6,7 +6,7 @@ tags:
   - temeller
   - anthropic
   - tarihce
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-23"
 ---
 
 Anthropic, Claude'u yapan şirkettir. Kurumsal bir aracı sözleşmeye bağlamadan önce arkasındaki şirketi tanımak doğaldır. Aşağıda şirketin kuruluşu, değerleri ve Claude'un model tarihçesi var.
@@ -102,10 +102,11 @@ Claude'un model tarihçesinde ana noktalar:
 | Ekim 2026 | **Claude Haiku 5.5** (7 Ekim) | En hızlı ve en ucuz model, 1M bağlam; aynı gün Max ve Team planlarına aylık API kredisi geldi |
 | Ekim 2026 (30 Ekim dolayı) | **Ultra planı** | Max 20x yeni adıyla Ultra, Max 5x yeni adıyla Max oldu; fiyatlar aynı |
 | Kasım 2026 | **Claude Fable 5.2** ve **Mythos 5.2** (9 Kasım) | Fable 5.2 en güçlü genel model ($8 / $40); Mythos 5.2 yalnızca doğrulama programlarındaki kuruluşlara |
+| Aralık 2026 | **Claude Opus 5.6** ve **Sonnet 5.6** (21 Aralık) | Güncel Opus ve Sonnet, 1M bağlam, API fiyatı 5.5 ile aynı; Sonnet 5.6 Free planın varsayılan modeli |
 
 Tabloda yalnızca dönüm noktaları var; 4.5 ve 4.6 sürümleri (Opus 4.5, Sonnet 4.5, Opus 4.6 dahil) arada çıktı, ayrıntıları ve tarihleri Anthropic'in model sayfasında bulabilirsiniz.
 
-Güncel dört model (Fable 5.2, Opus 5.5, Sonnet 5.5, Haiku 5.5) ve hangisini ne zaman seçeceğiniz için [Modeller](/wiki/temeller/modeller/) sayfasına, plan ve görev bazlı seçim için [Claude modelleri](/claude/modeller/) tanıtımına bakın.
+Güncel dört model (Fable 5.2, Opus 5.6, Sonnet 5.6, Haiku 5.5) ve hangisini ne zaman seçeceğiniz için [Modeller](/wiki/temeller/modeller/) sayfasına, plan ve görev bazlı seçim için [Claude modelleri](/claude/modeller/) tanıtımına bakın.
 
 ## "Claude" İsmi Nereden?
 

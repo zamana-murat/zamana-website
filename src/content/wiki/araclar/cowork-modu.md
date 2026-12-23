@@ -6,7 +6,7 @@ tags:
   - cowork
   - claude-desktop
   - arac
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-23"
 ---
 
 Cowork'ün ne olduğunu kısaca görmek isterseniz [Claude Cowork ürün tanıtımına](/claude/cowork/) bakın; burada nasıl kullanılacağını adım adım anlatıyoruz.
@@ -21,7 +21,7 @@ Cowork, Claude'u sohbet arayüzünden tam bir çalışma ortamına çeviren öze
 - **Web ve mobil:** beta; Pro, Max, Ultra ve Team planlarında, Enterprise'da yönetici açtıysa. Connector'lar, skill'ler, zamanlanmış görevler ve cihazlar arası devam var; yerel dosya erişimi ve tarayıcı kullanımı kısmidir (masaüstü uygulaması açık olmalı).
 - **Telefondan görev:** Pro, Max, Ultra ve Team'de otomatik açık, Enterprise'ta kurum isterse açılır; görev bulutta sürer. Eski Dispatch özelliği 11 Aralık 2026'da kapandı, bkz. [Claude Mobil](/wiki/araclar/claude-mobil/).
 - **Claude in Chrome'daki Cowork tabanlı yan panel:** Max, Ultra ve Team'de, Pro'ya kademeli yayılıyor; Enterprise'ta yönetici açtıysa.
-- **Computer use:** beta (ilk çıkışta research preview); yalnız Pro, Max ve Ultra'da, masaüstü uygulamasında Cowork ve Claude Code içinde. Cowork'te Team ve Enterprise'ta yok; Claude Code içinde ise 4 Aralık 2026'dan beri Team ve Enterprise'ta kademeli (beta). Ayrıntı: [Computer Use](/wiki/yetenekler/computer-use/).
+- **Computer use:** beta (ilk çıkışta research preview); Pro, Max ve Ultra'da; Team ve Enterprise'ta 21 Aralık 2026'dan beri beta, owner (kuruluş sahibi) açar. Masaüstü uygulamasında Cowork ve Claude Code içinde çalışır. Ayrıntı: [Computer Use](/wiki/yetenekler/computer-use/).
 - **Yerleşik tarayıcı (masaüstü, 26 Ağustos 2026):** Claude, sizin sekmelerinize ve şifrelerinize dokunmayan kendi tarayıcısıyla Cowork yan panelinde sitelerde gezip form doldurabiliyor. Pro, Max, Ultra ve Team'de; Enterprise'ta yönetici Organization settings'ten yönetir. Ayrıntı: [Cowork'e kendi tarayıcısı geldi](/haberler/2026-08-26-cowork-yerlesik-tarayici/).
 
 Free planda Cowork yoktur. Hafıza 25 Ağustos 2026'dan beri sohbet ve Cowork arasında ortaktır, bkz. [Memory](/wiki/yetenekler/memory/).

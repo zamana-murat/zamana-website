@@ -6,7 +6,7 @@ tags:
   - prompting
   - temel
   - prompt-anatomisi
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-23"
 ---
 
 Prompt yazmak, Claude'la çalışırken en kolay öğretilen ama en çok hata yapılan beceridir.
@@ -124,10 +124,10 @@ Uzun belgelerde bu sıranın nasıl işlediği [İleri Seviye Prompt Engineering
 
 ## Düşünme Derinliği: Prompt mu, Effort mu?
 
-Eskiden karmaşık işlerde "cevaptan önce adım adım düşün" yazmak ana kaldıraçtı. Güncel modellerde (Haiku 5.5, Sonnet 5.5, Opus 5.5) Thinking kapatılamıyor; Claude gerektiğinde zaten düşünüyor. Bu cümle zararsız ama artık asıl iş yapan şey değil. İki şey daha çok işe yarar:
+Eskiden karmaşık işlerde "cevaptan önce adım adım düşün" yazmak ana kaldıraçtı. Güncel modellerde (Haiku 5.5, Sonnet 5.6, Opus 5.6) Thinking kapatılamıyor; Claude gerektiğinde zaten düşünüyor. Bu cümle zararsız ama artık asıl iş yapan şey değil. İki şey daha çok işe yarar:
 
 - **Değerlendirme kriterlerini söyleyin.** "Karar vermeden önce şu üç ölçüte göre tart: maliyet, risk, süre." Claude'a neye bakacağını vermek, "daha çok düşün" demekten güçlüdür.
-- **Düşünme derinliğini Effort ile ayarlayın.** Pro ve üstü planlarda gönder düğmesinin yanındaki model adına tıklayınca model, Effort ve Thinking ayarları açılır. Effort beş kademedir (Low'dan Max'e): rutin işte düşük, zor karar ve analizde yüksek seçin. Yüksek effort limitinizi daha hızlı tüketir. Ayrıntı: [Effort Kontrolü](/wiki/yetenekler/effort-control/).
+- **Düşünme derinliğini Effort ile ayarlayın.** Pro ve üstü planlarda gönder düğmesinin yanındaki model adına tıklayınca model ve Effort ayarları (bazı modellerde Thinking de) açılır. Effort beş kademedir (Low'dan Max'e): rutin işte düşük, zor karar ve analizde yüksek seçin. Yüksek effort limitinizi daha hızlı tüketir. Ayrıntı: [Effort Kontrolü](/wiki/yetenekler/effort-control/).
 
 *"Akıl yürütmeni önce özetle, sonra tavsiyeni ver"* gibi cümleler hâlâ işe yarar, ama gerekçeyi görünür kılmak için: Claude'un neden o sonuca vardığını siz denetleyebilirsiniz. Zincirleme (adımlara bölme) ve eleştirmen teknikleri [İleri Seviye](/wiki/prompting/ileri-seviye/) sayfasında derinlemesine anlatılıyor.
 
@@ -136,7 +136,7 @@ Eskiden karmaşık işlerde "cevaptan önce adım adım düşün" yazmak ana kal
 > **Bu kutu yalnız teknik ekipleri ilgilendirir; iş kullanıcısı atlayabilir.**
 >
 > - API'de düşünme derinliği `output_config.effort` ile (low, medium, high, xhigh, max) ayarlanır; Thinking ise ayrı bir `thinking` alanıdır. İkisi ayrı ayarlardır.
-> - Opus 5.5'te `thinking` alanını `disabled` yapmak her effort kademesinde hata verir (400).
+> - Opus 5.6 ve Sonnet 5.6'da `thinking` alanını `disabled` ya da `between_tools` yapmak hata verir; Opus 5.5'te de `disabled` her effort kademesinde 400 döner.
 
 ## Claude'u Eleştirmen Yapın
 

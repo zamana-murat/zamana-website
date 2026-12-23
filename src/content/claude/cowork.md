@@ -16,7 +16,7 @@ related:
   - { label: "Computer use (wiki)", href: "/wiki/yetenekler/computer-use/" }
   - { label: "Kullanım limitleri (wiki)", href: "/wiki/temeller/kullanim-limitleri/" }
 order: 15
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-23"
 ---
 
 ## Nedir?
@@ -63,7 +63,7 @@ Desteklenen dosyalar: Word, PDF, metin, Markdown, HTML, JSON, CSV, TSV, Excel, P
 
 **Bulut ve yerel fark.** 6 Ekim 2026'dan beri Pro ve Max'te yeni görevler bulutta başlıyor. Bulut oturumu bilgisayarınızdaki dosyalara doğrudan erişmez: yerel klasör, yerel connector, Claude in Chrome ve bilgisayar kullanımı için masaüstü uygulaması açık ve bağlı olmalı. Bulutta kurulan zamanlanmış görev yerel klasör kullanamaz. Ayrıntı: [Cowork modu](/wiki/araclar/cowork-modu/).
 
-**Kontrol sizde.** Claude'un hangi klasör ve araçlara erişeceğini siz seçersiniz; bir şey silmeden önce onay ister. Ekranınızı kullanma (computer use) beta, yalnız Pro, Max ve Ultra'da ve her uygulama için ayrıca izin ister; Cowork'te Team ve Enterprise'da yok (Claude Code içinde bu planlarda beta olarak kademeli açılıyor). Claude önce connector'ları, sonra tarayıcıyı, en son ekranı dener.
+**Kontrol sizde.** Claude'un hangi klasör ve araçlara erişeceğini siz seçersiniz; bir şey silmeden önce onay ister. Ekranınızı kullanma (computer use) beta: Pro, Max ve Ultra'da var, Team ve Enterprise'ta kuruluş sahibi (owner) açar. Her uygulama için ayrıca izin ister. Claude önce connector'ları, sonra tarayıcıyı, en son ekranı dener.
 
 **Kurumlar için.** Yönetici Cowork'ü kuruluş genelinde kapatabilir, ekip ve rol bazında erişim verir, harcamayı yönetir, departman bazında araç izinleri koyar ve etkinliği OpenTelemetry ile güvenlik izleme sistemine (SIEM) aktarır. Cowork, Claude hesabı yerine Amazon Bedrock, Google Cloud'un Gemini Enterprise Agent Platform'u ya da Microsoft Foundry üzerinden de çalıştırılabilir. Enterprise'da Compliance API Cowork oturum içeriğini de kapsar.
 

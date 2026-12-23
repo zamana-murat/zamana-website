@@ -6,7 +6,7 @@ tags:
   - prompting
   - format
   - cikti
-lastUpdated: "2026-11-26"
+lastUpdated: "2026-12-23"
 ---
 
 Aynı içerik farklı formatta farklı işe yarar. Tabloya yapıştıracağınız veri madde listesi olarak gelirse 5 dakika daha kaybedersiniz. Aşağıda Claude'dan çıktıyı istediğiniz formatta almanın pratik tekniklerini bulacaksınız.
@@ -88,7 +88,7 @@ Sadece geçerli JSON döndür, başka yorum/açıklama yok.
 
 JSON şemasını net belirtin, Claude tahmin etmesin.
 
-> **Geliştiriciler için:** API'de JSON çıktısını metinle istemek yerine **structured outputs** kullanılabilir (genel kullanıma açık). `output_config.format` alanına `type: "json_schema"` ile bir şema verilir, araçlarda ise `strict: true` kullanılır; ikisi birlikte de kullanılabilir. Düşük [effort](/wiki/sozluk/#effort)'ta çok adımlı hesaplarda JSON'a ek olarak "Cevaptan önce problemi iyice düşün" satırı önerilir. İş kullanıcısı bu kutuyu atlayabilir.
+> **Geliştiriciler için:** API'de JSON çıktısını metinle istemek yerine **structured outputs** kullanılabilir (genel kullanıma açık). `output_config.format` alanına `type: "json_schema"` ile bir şema verilir, araçlarda ise `strict: true` kullanılır; ikisi birlikte de kullanılabilir. Düşük [effort](/wiki/sozluk/#effort)'ta çok adımlı hesaplarda JSON'a ek olarak "Cevaptan önce problemi iyice düşün" satırı önerilir. Opus 5.6 ve Sonnet 5.6'da structured outputs ve `strict: true` yanıtın şemaya uyacağını artık garanti etmez (`schema_enforcement_failed` durma nedeni dönebilir); çıktıyı kendi kodunuzda doğrulayın. İş kullanıcısı bu kutuyu atlayabilir.
 
 ## 4. Markdown
 

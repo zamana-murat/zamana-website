@@ -6,7 +6,7 @@ tags:
   - araclar
   - web-arama
   - guncel-bilgi
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-23"
 ---
 
 Claude, bir sorunun cevabı eğitim verisinde olmadığında ya da güncel veri gerektiğinde web'de arama yapar. Ne zaman arayacağına kendisi karar verir, sonuçları okur ve cevabını kaynaklarla birlikte sunar.
@@ -19,7 +19,7 @@ Claude şu durumlarda web aramaya başvurur:
 
 - Güncel veri gerektiren sorular: bugünkü kur, son haftaki haberler, yeni çıkan yönetmelik
 - Belirli bir şirket, kişi ya da ürün hakkında bilgi: "X firmasının 2026 ürün lansmanı"
-- Eğitim kesim tarihinden sonraki olaylar: modelin bilgi tabanı belli bir tarihte donmuştur, sonrasını bilmek için arama gerekir. Güncel modellerde (Fable 5.2, Opus 5.5, Sonnet 5.5, Haiku 5.5) güvenilir bilgi kesimi Haziran 2026'dır; eski Haiku 4.5'te Şubat 2025'tir
+- Eğitim kesim tarihinden sonraki olaylar: modelin bilgi tabanı belli bir tarihte donmuştur, sonrasını bilmek için arama gerekir. Güncel modellerde güvenilir bilgi kesimi Opus 5.6 ve Sonnet 5.6'da Ekim 2026, Fable 5.2 ve Haiku 5.5'te Haziran 2026'dır; eski Haiku 4.5'te Şubat 2025'tir
 - Doğrulama gerektiren iddialar: "X istatistiği doğru mu?" gibi sorular
 
 Tetiklemediği durumlar:

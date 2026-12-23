@@ -6,7 +6,7 @@ tags:
   - prompting
   - hatalar
   - troubleshooting
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-23"
 ---
 
 Claude'la başarısız olan insanlar çoğunlukla benzer hatalara düşüyor. Aşağıda bu on hata var; her biri için örnek, başarısızlığın nedeni ve düzeltme veriyoruz. Kendi promptunuzda birini yakaladığınızda çözümü hemen bulursunuz.
@@ -62,7 +62,7 @@ Claude ilk cevabı nadiren mükemmel verir. İlk çıktı çoğu zaman iyi bir t
 > *"TÜSİAD başkanı kim?"*
 
 **Neden başarısız olur:**
-Claude'un eğitim bilgisinin bir kesim tarihi vardır (Fable 5.2, Opus 5.5, Sonnet 5.5 ve Haiku 5.5 için Haziran 2026; legacy Haiku 4.5 için güvenilir bilgi Şubat 2025'e kadar. Modeller için bkz: [Modeller](/wiki/temeller/modeller/), sınırlar için [Sınırlamalar](/wiki/temeller/sinirlamalar/)). Sonrasında değişen bir isim ya da rakamı güncel sanıp **emin bir tonla** söyleyebilir. Buna "[halüsinasyon](/wiki/sozluk/#halusinasyon)" denir.
+Claude'un eğitim bilgisinin bir kesim tarihi vardır (Opus 5.6 ve Sonnet 5.6 için Ekim 2026, Fable 5.2 ve Haiku 5.5 için Haziran 2026; legacy Haiku 4.5 için güvenilir bilgi Şubat 2025'e kadar. Modeller için bkz: [Modeller](/wiki/temeller/modeller/), sınırlar için [Sınırlamalar](/wiki/temeller/sinirlamalar/)). Sonrasında değişen bir isim ya da rakamı güncel sanıp **emin bir tonla** söyleyebilir. Buna "[halüsinasyon](/wiki/sozluk/#halusinasyon)" denir.
 
 **Düzeltme:**
 Claude'u düşünme ortağı olarak görün, gerçek arama motoru olarak değil.
@@ -140,7 +140,7 @@ Bir tuzak daha: Claude'a "bu iyi mi?" diye sorarsanız bazen doğruyu değil, du
 > *"Şu üç tedarikçiden hangisiyle devam edelim?"* (kriter yok, karar yüksek riskli, düşük [effort](/wiki/sozluk/#effort) ile çalışılıyor)
 
 **Neden başarısız olur:**
-Güncel modellerde (Haiku 5.5, Sonnet 5.5, Opus 5.5) Thinking kapatılamaz; "adım adım düşün" demek eskisi kadar fark yaratmaz. Cevabın yüzeysel kalmasının iki yaygın nedeni var: Claude neye göre değerlendireceğini bilmiyor ya da Effort kademesi iş için fazla düşük.
+Güncel modellerde (Haiku 5.5, Sonnet 5.6, Opus 5.6) Thinking kapatılamaz; "adım adım düşün" demek eskisi kadar fark yaratmaz. Cevabın yüzeysel kalmasının iki yaygın nedeni var: Claude neye göre değerlendireceğini bilmiyor ya da Effort kademesi iş için fazla düşük.
 
 **Düzeltme:**
 Önce kriterleri verin, sonra gerekirse Effort'u yükseltin:

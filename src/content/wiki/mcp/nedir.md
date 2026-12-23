@@ -7,7 +7,7 @@ tags:
   - plugins
   - connector
   - standart
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-23"
 ---
 
 **MCP (Model Context Protocol), Claude'un dış servislere bağlanmasını sağlayan açık bir standarttır.**
@@ -70,7 +70,7 @@ Kendi sisteminizi bağlamak istiyorsanız karar akışı [Şirket Sistemini Clau
 
 Resmi dizinde 1.000'den fazla connector bulunur; [Claude Marketplace](/haberler/2026-09-23-claude-marketplace/) ise connector'ları ve eklentileri tek yerde toplar. Kurumsal değerlendirme için [Claude Marketplace (Kurumsal)](/kurumsal/marketplace/) sayfası var.
 
-API'si olmayan dahili programlar için [Computer Use](/wiki/yetenekler/computer-use/) bir alternatif olabilir. Pro, Max ve Ultra planlarında, masaüstü uygulamasında (Cowork ve Claude Code içinde) çalışır ve beta aşamasındadır; Team ve Enterprise'ta yalnız Claude Code içinde, kademeli olarak açılıyor.
+API'si olmayan dahili programlar için [Computer Use](/wiki/yetenekler/computer-use/) bir alternatif olabilir. Pro, Max ve Ultra planlarında, masaüstü uygulamasında (Cowork ve Claude Code içinde) çalışır ve beta aşamasındadır; Team ve Enterprise'ta da 21 Aralık 2026'dan beri beta, owner açar.
 
 ## MCP Açık Bir Standart: Ne Demek?
 

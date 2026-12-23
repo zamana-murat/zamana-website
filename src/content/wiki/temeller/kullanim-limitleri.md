@@ -8,7 +8,7 @@ tags:
   - limit
   - usage-credits
   - fable
-lastUpdated: "2026-11-26"
+lastUpdated: "2026-12-23"
 ---
 
 Claude'da "limit" sorusu en sık şikayet konusudur: "Dün çalışıyordu, bugün bekle diyor." Aşağıda limitin nasıl işlediğini, dolunca ne yapacağınızı ve hangi planın kime yettiğini sade bir dille anlatıyoruz. Plan fiyatları için [Planlar](/wiki/temeller/planlar/) sayfasına bakın.
@@ -51,7 +51,7 @@ claude.ai veya Claude Desktop'ta profil ikonu, **Settings**, **Usage** yolunu iz
 Önce bunun limit mi yoksa kesinti mi olduğunu ayırın: hata mesajı limitten söz etmiyorsa [Claude çöktü mü? sayfasından](/claude-coktu-mu/) anlık durumu kontrol edin. Limit ise sırayla düşünün:
 
 1. **Bekleyin.** Beş saatlik pencerede bu en ucuz ve çoğu zaman yeterli çözümdür. Beklerken Claude gerektirmeyen bir işe geçin.
-2. **Tüketimi azaltın.** Yeni bir konuya geçerken yeni sohbet açın (uzun geçmiş her mesajda yeniden işlenir). Günlük işte Sonnet 5.5 kullanın; Opus ve Fable'ı yalnız gerçekten gereken işlere ayırın. Model menüsündeki **Effort** ayarını rutin işte Low ya da Medium'a çekin; High, Extra high ve Max limiti daha hızlı bitirir. Research (derin araştırma) ayrı kotadan değil standart limitten yer ve onu hızlı tüketir. Çok büyük belgeleri bölüm bölüm yükleyin.
+2. **Tüketimi azaltın.** Yeni bir konuya geçerken yeni sohbet açın (uzun geçmiş her mesajda yeniden işlenir). Günlük işte Sonnet 5.6 kullanın; Opus ve Fable'ı yalnız gerçekten gereken işlere ayırın. Model menüsündeki **Effort** ayarını rutin işte Low ya da Medium'a çekin; High, Extra high ve Max limiti daha hızlı bitirir. Research (derin araştırma) ayrı kotadan değil standart limitten yer ve onu hızlı tüketir. Çok büyük belgeleri bölüm bölüm yükleyin.
 3. **Kullanım kredisi açın.** Beklemek istemiyorsanız kullandıkça öde seçeneğini açabilirsiniz (aşağıda).
 4. **Planı yükseltin.** Limite haftada birkaç kez takılıyorsanız sorun alışkanlık değil plandır. Pro'dan Max'e geçmek mantıklıdır.
 

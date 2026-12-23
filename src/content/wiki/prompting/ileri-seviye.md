@@ -8,7 +8,7 @@ tags:
   - xml-tags
   - few-shot
   - prompt-chaining
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-23"
 ---
 
 [Prompting temel ilkelerini](/wiki/prompting/temel-ilkeler/) oturtmuş bir çalışan, günlük iş çıktılarının büyük bölümünü zaten karşılar. İleri teknikler kalan farkı kapatır: karmaşık girdiyi düzenler, uzun işi parçalar, çıktıyı göndermeden önce sınar.
@@ -72,7 +72,7 @@ Claude'a iyi çıktının nasıl göründüğünü **tarif etmek** yerine **gös
 
 ## 3. Zincirleme Düşünme: Güncel Modellerde Ne Değişti?
 
-Eskiden karmaşık işlerde "adım adım düşün" demek ana kaldıraçtı. Güncel modellerde (Haiku 5.5, Sonnet 5.5, Opus 5.5) Thinking claude.ai'de **kapatılamıyor**; yani akıl yürütme zaten çalışıyor. Anthropic'in rehberi Thinking açıkken elle yazılmış adım planı yerine **genel talimatı** önerir: Claude'un akıl yürütmesi çoğu zaman sizin tarif edeceğiniz adımları aşıyor.
+Eskiden karmaşık işlerde "adım adım düşün" demek ana kaldıraçtı. Güncel modellerde (Haiku 5.5, Sonnet 5.6, Opus 5.6) Thinking claude.ai'de **kapatılamıyor**; yani akıl yürütme zaten çalışıyor. Anthropic'in rehberi Thinking açıkken elle yazılmış adım planı yerine **genel talimatı** önerir: Claude'un akıl yürütmesi çoğu zaman sizin tarif edeceğiniz adımları aşıyor.
 
 **Zayıf (adımları siz dayatıyorsunuz):**
 > *"Önce şunu hesapla, sonra bunu karşılaştır, sonra üçüncü adımda..."*
@@ -127,11 +127,11 @@ Basit görevlerde tersini söyleyin:
 
 > *"Doğrudan cevapla. Akıl yürütmeni açıklamana gerek yok."*
 
-Bu cümleler işten ne kadar özen beklediğinizi iletir. Düşünme derinliğinin asıl ayarı ise artık **Effort**'tur. claude.ai'de gönder düğmesinin yanındaki model adına tıklayınca model, Effort (Low'dan Max'e beş kademe) ve Thinking ayrı ayarlar olarak görünür. Rutin işte düşük, zor karar ve analizde yüksek Effort seçin; yüksek Effort kullanım limitinizi daha hızlı tüketir. Ayrıntı: [Effort Kontrolü](/wiki/yetenekler/effort-control/).
+Bu cümleler işten ne kadar özen beklediğinizi iletir. Düşünme derinliğinin asıl ayarı ise artık **Effort**'tur. claude.ai'de gönder düğmesinin yanındaki model adına tıklayınca model, Effort (Low'dan Max'e beş kademe) ve bazı modellerde Thinking ayrı ayarlar olarak görünür; Opus 5.6 ve Sonnet 5.6'da Thinking anahtarı yoktur. Rutin işte düşük, zor karar ve analizde yüksek Effort seçin; yüksek Effort kullanım limitinizi daha hızlı tüketir. Ayrıntı: [Effort Kontrolü](/wiki/yetenekler/effort-control/).
 
 Pratik sıra: önce **ne istediğinizi ve neyin doğru sayılacağını** netleştirin, sonra gerekirse Effort'u yükseltin.
 
-> **Geliştiriciler için:** API'de derinlik `output_config.effort` ile ayarlanır, Thinking ise ayrı bir `thinking` alanıdır. Opus 5.5'te `thinking` alanını `disabled` yapmak her kademede hata verir (400). 2026-10-21 API sürümü `temperature`, `top_p` ve `top_k` parametrelerini kaldırdı; çıktıyı tutarlı kılmak için artık bu ayarlara değil, net kısıta, örneğe ve yapılandırılmış çıktıya güvenin.
+> **Geliştiriciler için:** API'de derinlik `output_config.effort` ile ayarlanır, Thinking ise ayrı bir `thinking` alanıdır. Opus 5.6 ve Sonnet 5.6'da `thinking` alanını `disabled` ya da `between_tools` yapmak hata verir; Opus 5.5'te de `disabled` her kademede 400 döner. 2026-10-21 API sürümü `temperature`, `top_p` ve `top_k` parametrelerini kaldırdı; çıktıyı tutarlı kılmak için artık bu ayarlara değil, net kısıta, örneğe ve yapılandırılmış çıktıya güvenin. Opus 5.6 ve Sonnet 5.6'da yapılandırılmış çıktı şemayı garanti etmez, sonucu kendi kodunuzda doğrulayın.
 
 ## 8. "Bağlam Önce": İleri Seviye
 

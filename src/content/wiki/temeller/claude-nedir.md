@@ -6,7 +6,7 @@ tags:
   - temeller
   - claude
   - anthropic
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-23"
 ---
 
 Claude, Anthropic şirketinin geliştirdiği yapay zekâ asistanıdır. Yazdığınız isteği anlar ve karşılığında metin yazar, uzun belgeleri özetler, tablo ve analiz hazırlar, Excel ve sunum dosyası üretir. Türkçe dahil birçok dilde çalışır; Türkçe yazarsanız Türkçe yanıt verir. Kod bilmeniz gerekmez, ne istediğinizi günlük dille yazmanız yeterlidir. Claude'u yapan Anthropic, 2021'de kurulmuş, merkezi San Francisco'da olan bir yapay zekâ güvenliği şirketidir. Claude'u claude.ai adresinden tarayıcıda, Windows ve Mac masaüstü uygulamasından ya da iOS ve Android uygulamasından kullanırsınız. Ücretsiz bir Free planı vardır, ancak kullanım sınırı dardır; yoğun iş kullanımı için ücretli planlar gerekir ve en düşüğü Pro, ayda 20 USD'dir (vergi hariç). ChatGPT gibi Claude da büyük dil modeline dayanır; güçlü yanı uzun belgeler, dosyalarla çalışma ve iş kullanımına dönük tasarımıdır. Konuşmalarınızın model eğitiminde kullanılıp kullanılmayacağı plana ve ayarlarınıza bağlıdır; kişisel verilere dikkat edin. Yanılabileceğini unutmayın, önemli çıktıları kontrol edin.
@@ -145,7 +145,7 @@ Evet, Türkçe yazarsanız Türkçe yanıt verir ve resmi yazışma tonunu da ya
 
 ### Hangi Claude modelini kullanmalıyım?
 
-Günlük iş için Sonnet 5.5, zor işler için Opus 5.5. Ayrıntı: [Claude Modelleri](/wiki/temeller/modeller/).
+Günlük iş için Sonnet 5.6, zor işler için Opus 5.6. Ayrıntı: [Claude Modelleri](/wiki/temeller/modeller/).
 
 ## İlgili Sayfalar
 

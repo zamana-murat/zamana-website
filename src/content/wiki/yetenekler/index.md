@@ -5,7 +5,7 @@ description: "Claude'un iş yetenekleri: Skills, dosya işleme, Artifacts, görs
 tags:
   - yetenekler
   - giris
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-23"
 ---
 
 Claude yazı üretmenin yanında dosya okur, kod çalıştırır, araştırma yapar. Bu bölüm, bir iş profesyoneline **gerçek zaman kazandıran** on iki yeteneği üç grupta toplar: dört temel, üç ileri ve beş destekleyen yetenek.
@@ -80,7 +80,7 @@ Belirli durumlarda devreye giren yetenekler. Önce temel dördünü oturtun.
 
     ---
 
-    API'si olmayan eski sistemleri Claude ekrandan görerek kontrol etmeyi dener. Beta; Pro, Max ve Ultra'da masaüstü uygulamasında, ayrıca Claude Code içinde Team ve Enterprise'ta.
+    API'si olmayan eski sistemleri Claude ekrandan görerek kontrol etmeyi dener. Beta; Pro, Max ve Ultra'da masaüstü uygulamasında, Team ve Enterprise'ta owner açınca.
 
     [→ Computer Use](/wiki/yetenekler/computer-use/)
 

@@ -7,7 +7,7 @@ tags:
   - karsilastirma
   - gemini
   - google
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-23"
 ---
 
 Gemini, Google'ın amiral AI modelidir. Workspace'e (Gmail, Docs, Drive, Calendar) yerleşiktir ve ücretsiz denenebilir.
@@ -48,7 +48,7 @@ OpenAI tarafı için [Claude vs ChatGPT](/wiki/temeller/claude-vs-chatgpt/), Mic
 
 **Multimodal güç.** Video anlama, gerçek zamanlı görüntü işleme, sesli sohbette doğal akıcılık, Gemini bu konuda öne çıkıyor.
 
-**Bağlam penceresi.** Google AI Pro planı 1M token bağlam penceresi diyor. Claude'un güncel modelleri (Fable 5.2, Opus 5.5, Sonnet 5.5) de 1M token sunuyor, yani bu başlık artık belirleyici değil.
+**Bağlam penceresi.** Google AI Pro planı 1M token bağlam penceresi diyor. Claude'un güncel modelleri (Fable 5.2, Opus 5.6, Sonnet 5.6) de sohbette 1M token sunuyor (sohbet ve Cowork'ün birleşik olduğu hesapta Sonnet 5.6 500K), yani bu başlık artık belirleyici değil.
 
 **Ücretsiz katman.** Gemini'yi ücretsiz denemek kolay. Claude Free'nin günlük kota sayıları yayımlanmıyor, o yüzden iki tarafı da kendi işinizle deneyip kotaya takılıp takılmadığınıza bakın. Not: Claude Design, Slides ve Docs 8 Ekim 2026'dan beri Free planda da var; Cowork, Office ve Google Workspace eklentileri ise ücretli plan ister.
 

@@ -7,7 +7,7 @@ tags:
   - kurulum
   - baslangic
   - claude-desktop
-lastUpdated: "2026-12-21"
+lastUpdated: "2026-12-23"
 ---
 
 Bu sayfa hiç Claude kullanmamış biri için. Her adımı tek tek anlatıyoruz; bilgisayar bilgisi gerekmez, "şuraya tıkla, bunu seç" düzeyinde ilerliyoruz.
@@ -135,7 +135,7 @@ Plan listesinde **Max'e** tıklayın → "Subscribe to Max" / "Upgrade".
 
 **📖 Yavaş tempoda öğrenmeye başladıysanız → Pro ($20/ay)**
 
-Pro, Cowork dahil tüm temel özelliklere erişim verir. [Sonnet 5.5](/wiki/temeller/modeller/), plugin'ler, connector'lar ve [scheduled tasks](/wiki/araclar/scheduled-tasks/) Pro'da çalışır. Kendi tempoda öğrenen biri için ilk başta yeterlidir.
+Pro, Cowork dahil tüm temel özelliklere erişim verir. [Sonnet 5.6](/wiki/temeller/modeller/), plugin'ler, connector'lar ve [scheduled tasks](/wiki/araclar/scheduled-tasks/) Pro'da çalışır. Kendi tempoda öğrenen biri için ilk başta yeterlidir.
 
 Plan listesinde **Pro'ya** tıklayın → "Subscribe to Pro" / "Upgrade".
 

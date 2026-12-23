@@ -18,7 +18,7 @@ related:
   - { label: "Gizlilik ve KVKK (wiki)", href: "/wiki/temeller/gizlilik-kvkk/" }
   - { label: "İlk 7 gün planı (wiki)", href: "/wiki/temeller/ilk-7-gun/" }
 order: 10
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-23"
 ---
 
 ## Claude nedir?
@@ -36,8 +36,8 @@ Claude'u ABD merkezli yapay zeka şirketi Anthropic geliştirir. Şirketin geçm
 Aralık 2026 itibarıyla güncel model ailesi dört isimden oluşur:
 
 - **Fable 5.2:** en güçlü genel model, uzun süren ve çok adımlı işler için.
-- **Opus 5.5:** Fable 5.1 düzeyinde performans, daha düşük maliyet. Çoğu iş için iyi bir başlangıç.
-- **Sonnet 5.5:** hız ve zekâ dengesi, günlük kullanım modeli.
+- **Opus 5.6:** uzun süren kodlama ve bilgi işi için; Anthropic çoğu iş için başlangıç modeli olarak bunu öneriyor.
+- **Sonnet 5.6:** hız ve zekâ dengesi, günlük kullanım modeli, Free planın varsayılanı.
 - **Haiku 5.5:** en hızlı ve hafif model, basit ve yüksek hacimli işler için.
 
 Yeni modellerde bağlam penceresi 1 milyon token. Bu, çok uzun belgeleri ve yazışma geçmişini tek seferde işleyebilmesi demek. Hangi modelin ne zaman seçileceği için [Modeller bölümümüze](/claude/modeller/) ve [wiki'deki model sayfasına](/wiki/temeller/modeller/) bakın. Mythos 5.2 adlı bir model de var, ancak sınırlı erişimli: yalnızca doğrulama programlarından geçen kuruluşlara açık, genel kullanımda değil.
@@ -53,7 +53,7 @@ Claude'un yapabildikleri:
 - **Zamanlanmış görevler:** "Her pazartesi geçen haftanın rakamlarını çek, bir sunuma koy" gibi tekrarlanan işleri belirlediğiniz takvimde kendi başına çalıştırır.
 - **Hafıza ve Projects:** Geçmiş konuşmalardan bağlamı hatırlar, projelerinizi dosya ve talimatlarıyla bir arada tutar.
 - **Web araması, sesli konuşma ve tarayıcıda çalışma:** Güncel bilgiyi arar. Sesle de konuşabilirsiniz: sesli mod 50 dili destekliyor ve Türkçe listede (İngilizce dışı diller beta); dikte 60 dilde çalışıyor. Chrome eklentisiyle web sayfalarında işlem yapabilir. Web araması varsayılan olarak açıktır.
-- **Bilgisayar kullanımı:** Ekranınızı görüp kullanabilir. Bu özellik beta, yalnızca Pro, Max ve Ultra planlarında, masaüstü uygulamasında (macOS ve Windows); Cowork ve masaüstünde Team ve Enterprise'da yok; Claude Code içinde Team ve Enterprise'ta da beta olarak kademeli açılıyor.
+- **Bilgisayar kullanımı:** Ekranınızı görüp kullanabilir. Bu özellik beta; Pro, Max, Ultra, Team ve Enterprise planlarında, masaüstü uygulamasında (macOS ve Windows) ve Claude Code'da. Team ve Enterprise'ta kuruluş sahibi (owner) açar.
 
 ## Hangi uygulamalarda çalışır?
 

@@ -7,7 +7,7 @@ tags:
   - baslangic
   - checklist
   - onboarding
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-23"
 ---
 
 [İlk Kurulum](/wiki/temeller/ilk-kurulum/) tamam. Claude Desktop kurulu, abonelik aktif, Cowork çalışıyor. Şimdi asıl iş başlıyor: bilgiyi alışkanlığa çevirmek.
@@ -48,7 +48,7 @@ Bu hafta yapmanız gereken yazılı bir çıktı: müşteri e-postası, rapor ö
 > **Önce: Hangi modda, hangi modelle?**
 >
 > - **Mod: Cowork.** Claude Desktop sol üstte üç ikon gösterir: 💬 Chats, **Cowork** (ortadaki, küçük yatay çizgili liste ikonu) ve `</> Code`. **Ortadaki Cowork ikonuna tıklayın.** Sebep: workspace klasörünü bağladığınız yerel Cowork oturumu klasördeki CLAUDE.md dosyanızı okur, çıktıyı da workspace klasörüne kaydedebilirsiniz; Chats'te ikisi de yok. Hesabınızda birleşik arayüz açıldıysa ([Cowork ve sohbet tek Claude oldu](/haberler/2026-09-16-cowork-ve-sohbet-tek-claude-oldu/), yayılım kademeli) ayrı bir Cowork ikonu görmeyebilirsiniz; doğrudan yeni bir konuşma açıp görevi yazın.
-> - **Model: Sonnet**, model seçici gönder düğmesinin yanındaki model adındadır. **Sonnet 5.5** seçili olduğunu kontrol edin, değilse seçin. Bu hafta hep Sonnet kullanın, model seçimiyle uğraşmayın. Detay: [Modeller](/wiki/temeller/modeller/).
+> - **Model: Sonnet**, model seçici gönder düğmesinin yanındaki model adındadır. **Sonnet 5.6** seçili olduğunu kontrol edin, değilse seçin. Bu hafta hep Sonnet kullanın, model seçimiyle uğraşmayın. Detay: [Modeller](/wiki/temeller/modeller/).
 > - **İlk devretme refleksi:** Cowork bir işe başlamadan önce sık sık **ne yapacağına dair bir plan önerir**. Bu planı okuyun, doğruysa onaylayın. Devretmede asıl adım planı onaylamaktır. Detay: [Cowork → İlk Görevi Devretmek](/wiki/araclar/cowork-modu/).
 
 İyi kurulmuş bir prompt şu beş bileşeni birlikte taşır:

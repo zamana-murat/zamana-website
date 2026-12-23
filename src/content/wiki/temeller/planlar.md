@@ -9,7 +9,7 @@ tags:
   - pro
   - team
   - enterprise
-lastUpdated: "2026-12-21"
+lastUpdated: "2026-12-23"
 ---
 
 Claude'un altı ana planı vardır: Free, Pro, Max, Ultra, Team ve Enterprise. Plan fiyatın yanında hangi özelliklerin kullanılabileceğini de belirler: hangi modellere erişildiğini, connector'ları, paylaşılan projeleri ve kurumsal uyum araçlarını.
@@ -49,7 +49,7 @@ Ekip için alıyorsanız planı almak işin yarısıdır; ekibin onu nasıl kull
 
 Claude'u hiç kullanmamış bir kişi için giriş kapısıdır. Kayıttan verimli kullanıma kadar adımlar için [Claude'u ücretsiz kullanma rehberine](/claude-ucretsiz/) bakın.
 
-- Web, iOS, Android ve masaüstünden erişim; model seçicide Haiku ve Sonnet (Free'de hangi sürümün açık olduğu resmi olarak belirtilmez)
+- Web, iOS, Android ve masaüstünden erişim; model seçicide Haiku ve Sonnet (Free'de varsayılan model Sonnet 5.6'dır)
 - Web araması, belge analizi, görsel anlama, içerik üretimi
 - Connector'lar ve skills (özel connector en çok 1)
 - 5 adete kadar Project oluşturma
@@ -63,14 +63,15 @@ Steady-state kullanım için uygun plan: günde 1-3 saat aktif kullanım Pro'da 
 
 Pro planında neler vardır:
 
-- Claude Sonnet 5.5'e tam erişim (günlük iş için ana model)
-- Claude Opus 5.5 model seçicide açıktır, ağır işler için kullanılır ([Modeller](/wiki/temeller/modeller/))
+- Claude Sonnet 5.6'ya tam erişim (günlük iş için ana model)
+- Claude Opus 5.6 model seçicide açıktır, ağır işler için kullanılır ([Modeller](/wiki/temeller/modeller/))
 - Fable plana dahil değildir, yalnızca **kullanım kredisi** (usage credits) ile kullanılır
 - Free'ye göre çok daha yüksek limit (5 saatlik pencere + haftalık limit; Ultra'da doğrulanmış hesapta 5 saatlik pencere yok) ve yoğun saatlerde öncelikli erişim
 - Sınırsız Project + her projede RAG zenginleştirmeli bilgi tabanı
 - **Cowork'e tam erişim** (skills, plugins, connector'lar, scheduled tasks, workspace klasörü). Cowork ve sohbet 16 Eylül 2026'dan beri tek Claude'da birleşiyor, Pro, Max ve Ultra'da kademeli açılıyor ([haber](/haberler/2026-09-16-cowork-ve-sohbet-tek-claude-oldu/)). 6 Ekim 2026'dan itibaren yeni Cowork görevleri bulutta çalışır
 - Claude Design, Slides, Docs, Sheets ve Whiteboards (Free dahil tüm planlarda genel kullanımda) ve **Claude Dashboards** (bağlı veriden canlı pano, ücretli planlarda beta)
-- Computer use (**beta**, claude.ai ve Cowork'te yalnızca Pro, Max ve Ultra; Team ve Enterprise'ta yalnız Claude Code içinde, beta) ve telefondan Cowork'e görev atama (otomatik açık); eski Dispatch özelliği 11 Aralık 2026'da kapandı. Kullanmadan önce [telefondan görev](/wiki/araclar/claude-mobil/#telefondan-görev-mobil-cowork) ve [Cowork Modu](/wiki/araclar/cowork-modu/) sayfalarına bakın
+- Computer use (**beta**; Team ve Enterprise'ta da var, kuruluş sahibi açar) ve telefondan Cowork'e görev atama (otomatik açık); eski Dispatch özelliği 11 Aralık 2026'da kapandı. Kullanmadan önce [telefondan görev](/wiki/araclar/claude-mobil/#telefondan-görev-mobil-cowork) ve [Cowork Modu](/wiki/araclar/cowork-modu/) sayfalarına bakın
+- **Claude 3D Builds** (beta; Pro, Max ve Ultra): tarif ettiğiniz nesnenin 3B modelini tasarlar ve test eder
 - Claude Code (geliştirici aracı) **tüm ücretli planlarda** dahildir; kotası sohbetle ortaktır. Müfredatımızın kapsamı dışındadır, geliştirici ekipler içindir
 - Excel, PowerPoint ve Word içinde Claude (genel kullanıma açık), Outlook eklentisi de genel kullanımda
 - Google Dokümanlar, E-Tablolar ve Slaytlar içinde Claude (Google Workspace eklentisi, 6 Ekim 2026'dan beri genel beta; Free'de yok)
@@ -144,7 +145,7 @@ Daha sıkı kontrol, uyum ve güvenlik isteyen büyük kuruluşlar için. Enterp
 
 ## Modeller ve Planlar
 
-Zamana'nın çizgisi: **günlük iş için Sonnet 5.5** (Sonnet her planda vardır), ağır işler için Opus 5.5 (Pro ve üstünde), en güçlüsü için Fable 5.2 (önceki sürüm Fable 5.1 hâlâ seçilebilir, $10 / $50). Haiku en hızlı ve hafif modeldir, basit işler içindir; güncel sürümü Haiku 5.5'tir (API'de), Haiku 4.5 legacy kaldı.
+Zamana'nın çizgisi: **günlük iş için Sonnet 5.6** (Sonnet her planda vardır), ağır işler için Opus 5.6 (Pro ve üstünde), en güçlüsü için Fable 5.2 (önceki sürüm Fable 5.1 hâlâ seçilebilir, $10 / $50). Haiku en hızlı ve hafif modeldir, basit işler içindir; güncel sürümü Haiku 5.5'tir (API'de), Haiku 4.5 legacy kaldı.
 
 **Fable erişimi plana göre farklıdır:**
 
@@ -246,8 +247,8 @@ Tüm planların tüm özelliklerini tek tabloda görebilmek için:
 |---|---|---|---|---|---|
 | **Fiyat** | 0 | $20/ay | Max $100, Ultra $200/ay | $20-25/koltuk/ay (Premium $100-125) | $20/koltuk/ay + kullanım (API fiyatı) |
 | **Minimum kullanıcı** | 1 | 1 | 1 | 2 koltuk (en çok 150) | Self-serve 20 koltuk |
-| Sonnet 5.5 | Sonnet ✅ (sürüm belirtilmez) | ✅ | ✅ | ✅ | ✅ |
-| Opus 5.5 | ❌ | ✅ | ✅ | ✅ | ✅ |
+| Sonnet 5.6 | ✅ (varsayılan) | ✅ | ✅ | ✅ | ✅ |
+| Opus 5.6 | ❌ | ✅ | ✅ | ✅ | ✅ |
 | Fable | ❌ | Yalnız kullanım kredisiyle | ✅ plana dahil (haftalık limitin en çok %50'si) | Standard: kredi; Premium: plana dahil | API fiyatıyla faturalanır |
 | Haiku (güncel: 5.5, API; 4.5 legacy) | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Kullanım limiti | Çok sıkı | Baz | Max: Pro'nun 5 katı; Ultra: Pro'nun haftalık 10 katı | Standard: Pro'nun 1,25 katı; Premium: 6,25 katı (oturum başına) | Kullanım bazlı, API fiyatıyla |
@@ -263,7 +264,7 @@ Tüm planların tüm özelliklerini tek tabloda görebilmek için:
 | Research (derin araştırma) | ❌ | ✅ | ✅ | ✅ | ✅ |
 | Telefondan Cowork'e görev | ❌ | ✅ otomatik açık | ✅ otomatik açık | ✅ otomatik açık | Kurum isterse açılır |
 | Voice Mode (Türkçe dahil 50 dil; İngilizce dışı diller beta) | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Computer Use (beta; Team ve Enterprise'ta yalnız Claude Code'da) | ❌ | ✅ | ✅ | Claude Code | Claude Code |
+| Computer Use (beta; Team ve Enterprise'ta owner açar) | ❌ | ✅ | ✅ | ✅ | ✅ |
 | Excel, PowerPoint, Word, Outlook eklentileri | ❌ | ✅ | ✅ | ✅ | ✅ |
 | Google Docs, Sheets, Slides eklentisi (beta) | ❌ | ✅ | ✅ | ✅ | ✅ |
 | Claude Design / Slides / Docs | ✅ | ✅ | ✅ | ✅ | ✅ (15 Eki 2026'dan beri varsayılan açık, HIPAA etkin kuruluş hariç; owner kapatabilir) |
@@ -285,7 +286,7 @@ Tüm planların tüm özelliklerini tek tabloda görebilmek için:
 | HIPAA yapılandırması (BAA) | ❌ | ❌ | ❌ | ❌ | ✅ (14 Tem 2026'dan beri self-serve) |
 | Özel veri saklama politikası | ❌ | ❌ | ❌ | ❌ | ✅ müzakereli |
 
-**Not:** Cowork yalnız ücretli planlarda var. Sohbet ve Cowork'ün birleşik arayüzü Pro, Max ve Ultra'da kademeli açılıyor; Team ve Enterprise'ta yöneticinin "Chat and Cowork unified" ayarını açtığı kuruluşlarda görünür (Enterprise'ta 23 Ekim 2026'dan beri genel kullanımda). *Bağlam penceresi plana değil modele bağlıdır: yeni modellerde (Fable 5.2, Opus 5.5, Sonnet 5.5) 1M, Haiku 5.5'te 1M, legacy Haiku 4.5'te 200K'dır. Anthropic'in Team yardım sayfası hâlâ eski "200K" değerini gösterebilir.
+**Not:** Cowork yalnız ücretli planlarda var. Sohbet ve Cowork'ün birleşik arayüzü Pro, Max ve Ultra'da kademeli açılıyor; Team ve Enterprise'ta yöneticinin "Chat and Cowork unified" ayarını açtığı kuruluşlarda görünür (Enterprise'ta 23 Ekim 2026'dan beri genel kullanımda). *Bağlam penceresi plana değil modele bağlıdır: güncel modellerde (Fable 5.2, Opus 5.6, Sonnet 5.6, Haiku 5.5) sohbette ve Claude Code'da 1M (Cowork'te Sonnet 5.6 ve Haiku 5.5 500K), legacy Haiku 4.5'te 200K'dır. Anthropic'in Team yardım sayfası hâlâ eski "200K" değerini gösterebilir.
 
 ## Plan Seçici Karar Ağacı
 

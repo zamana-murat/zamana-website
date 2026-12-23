@@ -7,16 +7,18 @@ tags:
   - computer-use
   - otomasyon
   - erp
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-23"
 ---
 
 **Computer Use, Claude'a bilgisayar ekranında gözler ve eller veren özelliktir.** Yapılandırılmış bir API veya connector kullanmak yerine Claude ekran görüntüsü alır, ne gördüğünü analiz eder, bir eylem kararı verir ve uygular: tıklar, yazar, kaydırır, gezinir. Sonra yeni bir ekran görüntüsü alır ve devam eder.
 
-**Güncel kapsam:** Computer use Anthropic'in yardım sayfasında artık **beta** olarak geçer (ilk çıkışta research preview'du) ve yalnızca **Pro, Max ve Ultra** planlarında vardır; Cowork'te Team ve Enterprise'ta yoktur; Claude Code içinde ise 4 Aralık 2026'dan beri Team ve Enterprise'ta da kademeli olarak (beta) açılıyor. Yalnızca masaüstü uygulamasında (macOS 15 ve üstü, Windows) [Cowork](/wiki/araclar/cowork-modu/) ve Claude Code içinde çalışır; claude.ai web sohbetinde yoktur. İlk çıkış 23 Mart 2026'dır.
+**Güncel kapsam:** Computer use Anthropic'in yardım sayfasında artık **beta** olarak geçer (ilk çıkışta research preview'du) ve **Pro, Max ve Ultra** planlarında vardır. **Team ve Enterprise**'ta da 21 Aralık 2026'dan beri beta olarak, masaüstü uygulaması ve Claude Code'da kullanılabilir; önce owner'ın (kuruluş sahibi) açması gerekir. Yalnızca masaüstü uygulamasında (macOS 15 ve üstü, Windows) [Cowork](/wiki/araclar/cowork-modu/) ve Claude Code içinde çalışır; claude.ai web sohbetinde yoktur. İlk çıkış 23 Mart 2026'dır.
 
 ## Nasıl Açılır?
 
 Anthropic'in yardım sayfasına göre:
+
+Team ve Enterprise'ta önce owner'ın özelliği kuruluş için açması gerekir.
 
 1. Claude Desktop'ı güncel sürüme getirin
 2. **Settings > Capabilities** bölümüne girin (orada "Computer use" yoksa **Settings > System**, "This computer" başlığı altına bakın)

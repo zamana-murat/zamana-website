@@ -18,7 +18,7 @@ related:
   - { label: "Alt ajanlar (wiki)", href: "/wiki/yetenekler/agents-subagents/" }
   - { label: "Gizlilik ve KVKK (wiki)", href: "/wiki/temeller/gizlilik-kvkk/" }
 order: 20
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-23"
 ---
 
 ## Nedir?
@@ -48,8 +48,8 @@ Fiyatlar milyon token başına, ABD doları, vergi hariç:
 | Model | Girdi | Çıktı | Ne için |
 |---|---|---|---|
 | Fable 5.2 | 8 $ | 40 $ | En güçlü model, uzun soluklu ajan işleri |
-| Opus 5.5 | 4 $ | 20 $ | Çoğu iş için başlangıç önerisi, ajan ve kodlama |
-| Sonnet 5.5 | 2 $ | 10 $ | Hız ve zekâ dengesi, yüksek hacimli işler |
+| Opus 5.6 | 4 $ | 20 $ | Çoğu iş için başlangıç önerisi, ajan ve kodlama |
+| Sonnet 5.6 | 2 $ | 10 $ | Hız ve zekâ dengesi, yüksek hacimli işler |
 | Haiku 5.5 | 0,10 $'dan | 0,50 $'dan | En hızlı ve en ucuz, hafif işler |
 
 Maliyeti düşüren yollar: toplu işleme (batch) yüzde 50 tasarruf sağlar, istem önbelleği (prompt caching) uzun ve tekrar eden istemlerde Anthropic'e göre maliyeti yaklaşık yüzde 97'ye, gecikmeyi yaklaşık yüzde 60'a kadar düşürür. Fast mode Opus 5.5 ve Fable 5.2 için yaklaşık 2,5 kat hızlı, standart fiyatın 2 katı. "Advisor strategy" (beta) ile hızlı bir model, planını ya da işini değerlendirmesi için daha güçlü bir modele danışır. Anthropic'in sayfasına göre yalnız ABD'de işleme seçeneği 1,1 kat fiyatlanır. Modellerin ayrıntısı için [Claude modelleri](/claude/modeller/) sayfasına bakın.

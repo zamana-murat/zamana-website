@@ -6,7 +6,7 @@ tags:
   - temeller
   - sss
   - faq
-lastUpdated: "2026-12-21"
+lastUpdated: "2026-12-23"
 ---
 
 Claude'u kullanmayı düşünenlerden en sık gelen sorular ve cevapları. Kendiniz için okuyabilir, şirket içinde Claude'u savunurken kaynak olarak kullanabilirsiniz.
@@ -122,13 +122,13 @@ Bu gerçek bir risk. [4D Çerçevesi](/wiki/prompting/4d-cercevesi/) tam bunu he
 
 ### Hangi Claude modelini kullanmalıyım?
 
-**Kısa cevap: Sonnet 5.5. Günlük işte varsayılan tercih budur.**
+**Kısa cevap: Sonnet 5.6. Günlük işte varsayılan tercih budur.**
 
 Anthropic dört model sunar ve her birinin kendi kullanım senaryosu vardır:
 
 - **Haiku 5.5:** En hızlı ve hafif (güncel sürüm API'de Haiku 5.5, Haiku 4.5 legacy). Basit sınıflandırma, kısa yanıt, otomasyon arka planı için uygundur; derin akıl yürütme gerektiren işlerde yetersiz kalır.
-- **Sonnet 5.5:** Dengeli; hız ve yetkinlik arasındaki en iyi nokta. Kurumsal günlük işte genellikle doğru tercihtir: sözleşme analizi, rapor yazımı, Türkçe iş yazışması, kod inceleme, doküman özetleme, Cowork iş akışları.
-- **Opus 5.5:** Daha güçlü ve daha pahalı. Çok derin araştırma, karmaşık akıl yürütme, ileri kod üretimi ve ajan işleri gibi ağır işler için ayırın.
+- **Sonnet 5.6:** Dengeli; hız ve yetkinlik arasındaki en iyi nokta. Kurumsal günlük işte genellikle doğru tercihtir: sözleşme analizi, rapor yazımı, Türkçe iş yazışması, kod inceleme, doküman özetleme, Cowork iş akışları.
+- **Opus 5.6:** Daha güçlü ve daha pahalı. Çok derin araştırma, karmaşık akıl yürütme, ileri kod üretimi ve ajan işleri gibi ağır işler için ayırın.
 - **Fable 5.2:** En güçlü genel model; erişimi plana göre değişir. Max, Ultra ve Team Premium'da plana dahil (haftalık limitin en fazla yarısına kadar), Pro ve Team Standard'da yalnız kullanım kredisiyle, Free'de yok ([Kullanım Limitleri](/wiki/temeller/kullanim-limitleri/)).
 
 Model seçimine değil çıktı kalitesine (prompt, bağlam, CLAUDE.md) enerji harcayın; Sonnet doğru kurulduğunda çoğu işte yeter. [Modeller detay](/wiki/temeller/modeller/).
@@ -137,7 +137,7 @@ Model seçimine değil çıktı kalitesine (prompt, bağlam, CLAUDE.md) enerji h
 
 **Kısa cevap: Evet, profesyonel düzeyde. Resmi yazışma, teknik terminoloji, hukuk dili ve iş kültürü nüansları doğru yakalanır.**
 
-Güncel modeller (Sonnet 5.5, Opus 5.5, Fable 5.2) Türkçe çıktıda üst seviyededir. Test edilen kullanım alanları:
+Güncel Claude modelleri Türkçe çıktıda üst seviyededir. Test edilen kullanım alanları:
 
 - **Resmi yazışma:** KDV iadesi başvurusu, SGK yazışmaları, KVKK Kurumu bildirimi, vergi dairesi
 - **Hukuk dili:** Sözleşme maddesi taslağı, ihtarname, dilekçe
@@ -164,7 +164,7 @@ Model, statik bir "bilgi kesim tarihiyle" çalışır (güncel modellerde Hazira
 
 ### Claude bilgisayarımı kontrol edebilir mi?
 
-**Evet, [Computer Use](/wiki/yetenekler/computer-use/) özelliğiyle, ama sınırlı.** Bu özellik **beta** aşamasındadır, yalnızca Pro, Max ve Ultra planlarında, Claude Desktop uygulaması (macOS, Windows) içinde Cowork ve Claude Code ile çalışır; Team ve Enterprise'ta yoktur. Eylemler şeffaftır ve sizin kontrolünüzdedir. API'si olmayan eski sistemlerde (Logo, Netsis, eski ERP) otomasyon için denenebilir, ama üretimde ona güvenmeden önce test edin.
+**Evet, [Computer Use](/wiki/yetenekler/computer-use/) özelliğiyle, ama sınırlı.** Bu özellik **beta** aşamasındadır, Claude Desktop uygulaması (macOS, Windows) içinde Cowork ve Claude Code ile çalışır. Pro, Max ve Ultra planlarında vardır; Team ve Enterprise'ta kuruluş sahibi (owner) açarsa kullanılır. Eylemler şeffaftır ve sizin kontrolünüzdedir. API'si olmayan eski sistemlerde (Logo, Netsis, eski ERP) otomasyon için denenebilir, ama üretimde ona güvenmeden önce test edin.
 
 ### Telefondan Claude'a iş verebilir miyim?
 

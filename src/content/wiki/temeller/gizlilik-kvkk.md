@@ -8,7 +8,7 @@ tags:
   - kvkk
   - veri-guvenligi
   - dpa
-lastUpdated: "2026-11-26"
+lastUpdated: "2026-12-23"
 ---
 
 Her kurumsal Claude konuşmasının bir yerinde aynı soru çıkar: **"Verilerimize ne olur?"**
@@ -72,6 +72,7 @@ Ayrıntı: [Memory](/wiki/yetenekler/memory/) ve [Talimat ve Hafıza Yerleri](/w
 - Erişim katı dahili kontrollerle korunur
 - **Compliance API (yalnız Enterprise):** sohbet, dosya, proje ve etkinlik akışına programatik erişim verir; Cowork ve Claude Code (CLI, masaüstü) oturum içeriği ile Google Workspace eklentisi de kapsamdadır; Claude Docs etkinliği ise Compliance API'ye girmez. Team'de yoktur, Public Sector Enterprise hariçtir, yalnız Primary Owner açabilir. Denetim izi gerekiyorsa plan seçiminde bu fark belirleyicidir
 - **Zero Data Retention (API sözleşme düzenlemesi):** Anthropic istem ve yanıtları, yanıt döndükten sonra depolamaz. Bir plan değildir: satış ekibiyle talep edilir, kuruluş başına etkinleştirilir (başka bir organizasyona otomatik yayılmaz) ve tüm API özellikleri bu düzenlemeye uygun değildir. Enterprise planı otomatik olarak Zero Data Retention içermez
+- **Model bazlı saklama şartı (API, 21 Aralık 2026):** Opus 5.6'yı API'den kullanan kuruluş Zero Data Retention'a uygun değilse 30 günlük saklama zorunludur. Fable 5.2 için de model bazlı bir şart var. API'yi Zero Data Retention ile ya da AWS, Google Cloud gibi bir bulut platformu üzerinden kullanıyorsanız modeli değiştirmeden önce bu şartı kontrol edin. Tüketici planlarında (Free, Pro, Max, Ultra) bir değişiklik yok.
 
 ### Claude'un Yapmadığı Şeyler
 

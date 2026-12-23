@@ -15,7 +15,7 @@ related:
   - { label: "Effort Kontrolü (wiki)", href: "/wiki/yetenekler/effort-control/" }
   - { label: "Gizlilik ve KVKK (wiki)", href: "/wiki/temeller/gizlilik-kvkk/" }
 order: 60
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-23"
 ---
 
 ## Nedir?
@@ -26,8 +26,8 @@ Claude ile her sohbet ettiğinizde bir **model** konuşur. Anthropic bunları ai
 |---|---|---|---|
 | Mythos | 5.2 | 1M | En yetenekli, yalnız doğrulama programlarıyla |
 | Fable | 5.2 | 1M | En güçlü genel model, uzun ve zor işler |
-| Opus | 5.5 | 1M | Ağır iş ve ajanlar |
-| Sonnet | 5.5 | 1M | Hız ve zekâ dengesi, günlük model |
+| Opus | 5.6 | 1M | Ağır iş ve ajanlar |
+| Sonnet | 5.6 | 1M | Hız ve zekâ dengesi, günlük model |
 | Haiku | 5.5 | 1M | En hızlı, hafif işler |
 
 Bağlam penceresi, Claude'un bir konuşmada aynı anda "aklında tutabildiği" metin miktarıdır; sayı büyüdükçe uzun belgeler ve uzun yazışmalar tek konuşmaya sığar (1M, 1 milyon token demektir).
@@ -65,19 +65,19 @@ Fable 5.2, **genel kullanıma açık en güçlü modeldir.** Önceki sürüm Fab
 
 ## Opus
 
-Opus 5.5, çoğu işte Fable 5.1 düzeyinde çalışır ve Opus 5'e göre yaklaşık %40 daha ucuza gelir (Anthropic'in tipik iş yükü tahmini). Uzun süren ajan işleri, ileri kodlama, finansal analiz, yoğun belgeleri ve grafikleri okuma, bilgisayar kullanımı ve **hazır kullanılabilir tablo, sunum ve belge üretimi** onun güçlü olduğu yerlerdir. Anthropic, Opus 5.5'in yanıtlarının daha net olduğunu, önemli olandan başladığını ve yazım kurallarınıza uyduğunu söylüyor.
+Opus 5.6, 21 Aralık 2026'da Sonnet 5.6 ile birlikte çıktı. Uzun süren ajan işleri, kodlama ve bilgi işi için tasarlandı; Anthropic çoğu iş için başlangıç modeli olarak onu öneriyor. Cevap vermeden önce düşünme adımı hep açıktır, kapatılamaz.
 
-**Ne zaman:** Bir yönetim raporunun tamamını hazırlatıyorsanız, çok kaynaklı bir araştırmayı bitirmesini istiyorsanız, karmaşık bir sözleşme ya da finansal modeli didikleyecekseniz Opus'a geçin. Pro, Max, Ultra, Team ve Enterprise'ta kullanılabilir; Free'de yok. Plana göre varsayılan modelin hangisi olduğunu resmi kaynaktan doğrulayamadık; model seçiciden kendiniz seçin.
+**Ne zaman:** Bir yönetim raporunun tamamını hazırlatıyorsanız, çok kaynaklı bir araştırmayı bitirmesini istiyorsanız, karmaşık bir sözleşme ya da finansal modeli didikleyecekseniz Opus'a geçin. Pro, Max, Ultra, Team ve Enterprise'ta kullanılabilir; Free'de yok. claude.ai'de ücretli planlarda varsayılan modelin hangisi olduğunu resmi kaynaktan doğrulayamadık; model seçiciden kendiniz seçin. Claude Code'da varsayılan model Pro, Max, Ultra ve Team'de Opus 5.6, Enterprise'ta Opus 5.5'tir.
 
-Not: Anthropic, Opus 5.5'i hem kodlama hem bilgi işi için "günlük çalışma atı" olarak öneriyor. Zamana'nın çizgisi, günlük işte Sonnet ile başlayıp işin gerektirdiği yerde Opus'a çıkmaktır.
+Not: Zamana'nın çizgisi, günlük işte Sonnet ile başlayıp işin gerektirdiği yerde Opus'a çıkmaktır.
 
 <a id="sonnet"></a>
 
 ## Sonnet
 
-Sonnet 5.5, Opus'un daha hızlı ve daha ucuz tamamlayıcısıdır; **iyi tanımlanmış gündelik işler** için tasarlanmıştır: yazışma ve rapor taslakları, analiz, belge ve slayt hazırlama, sınırlı kapsamlı araştırma, inceleme. Anthropic'e göre Sonnet 5'ten %30 hızlıdır ve çoğu iş için %30'a kadar daha ucuzdur. Yazısı daha net ve doğrudandır, bu yüzden taslaklar daha az temizlik ister. Şablonu verirseniz o şablona uygun slaytlar kurar.
+Sonnet 5.6, hız ve zekâ dengesi kuran modeldir; **iyi tanımlanmış gündelik işlere** uygundur: yazışma ve rapor taslakları, analiz, belge ve slayt hazırlama, sınırlı kapsamlı araştırma, inceleme.
 
-Free dahil herkes claude.ai'de (web, iOS, Android) Sonnet ile sohbet edebilir; Free'de hangi Sonnet sürümünün sunulduğunu Anthropic'in fiyat sayfası belirtmiyor. Günlük işlerde başlangıç noktası budur. Sonuç zayıf ya da yüzeysel kalırsa aynı işi Opus ile deneyin.
+Free dahil herkes claude.ai'de (web, iOS, Android) Sonnet ile sohbet edebilir; Free planın varsayılan modeli Sonnet 5.6'dır. Günlük işlerde başlangıç noktası budur. Sonuç zayıf ya da yüzeysel kalırsa aynı işi Opus ile deneyin.
 
 <a id="haiku"></a>
 
@@ -89,7 +89,7 @@ Haiku 5.5, ailenin **en hızlı ve en hafif** modelidir (7 Ekim 2026'da çıktı
 
 ## Eski sürümler ve emeklilik
 
-Sonnet 4.6, bireysel planlarda claude.ai, Cowork ve Claude Code'dan kalktı; Team, Enterprise ve API'de duruyor. Sonnet 4.5 API'de emekli oldu. Opus 4.5 kullanımdan kaldırıldı ve API emekliliği 22 Ocak 2027'de. Opus 4.8'in hızlı modu kalktı; hızlı mod artık Opus 5.5 ve Fable 5.2'de, abonelikte yalnız usage credits ile. API'de eski bir model kimliği kullanan bir ekibiniz varsa bu tarihlere göre geçişi planlayın.
+21 Aralık 2026'da Opus 5.5 ve Sonnet 5.5, yerlerini 5.6 sürümlerine bıraktı; ikisi de API'de kullanılmaya devam ediyor ve claude.ai'nin effort listesinde yer alıyor. Sonnet 4.6, bireysel planlarda claude.ai, Cowork ve Claude Code'dan kalktı; Team, Enterprise ve API'de duruyor. Sonnet 4.5 API'de emekli oldu. Opus 4.5 kullanımdan kaldırıldı ve API emekliliği 22 Ocak 2027'de. Opus 4.8'in hızlı modu kalktı; hızlı mod artık Opus 5.5 ve Fable 5.2'de, abonelikte yalnız usage credits ile. API'de eski bir model kimliği kullanan bir ekibiniz varsa bu tarihlere göre geçişi planlayın.
 
 ## Hangi planda, nelere dikkat?
 
@@ -103,10 +103,10 @@ Sonnet 4.6, bireysel planlarda claude.ai, Cowork ve Claude Code'dan kalktı; Tea
 | Çok hızlı, basit ve yüksek hacimli işler | Haiku |
 | Siber güvenlik ya da biyoloji araştırması | Mythos (doğrulama programıyla) |
 
-**Plan.** Free'de Haiku ve Sonnet; Pro ve üstünde Opus ve Fable de model seçicide görünür. Fable için yukarıdaki kullanım kredisi kuralı geçerlidir. Bağlam penceresi plana göre değişmez: yeni modellerde (Fable 5.1, Opus 5.5, Sonnet 5.5, Haiku 5.5) 1M.
+**Plan.** Free'de Haiku ve Sonnet; Pro ve üstünde Opus ve Fable de model seçicide görünür. Fable için yukarıdaki kullanım kredisi kuralı geçerlidir. Bağlam penceresi plana göre değişmez: sohbette ve Claude Code'da Fable 5.2, Opus 5.6 ve Sonnet 5.6 1M. Cowork'te Sonnet 5.6 ve Haiku 5.5 500K'dır; sohbet ve Cowork'ün birleştiği hesaplarda Sonnet 5.6 sohbette de 500K'dır.
 
 **Limit.** Kullanım limitiniz planınıza bağlıdır; Fable gibi modeller için ayrıca kredi ya da haftalık pay kuralı vardır. Ayrıntı için [Kullanım Limitleri](/wiki/temeller/kullanim-limitleri/) sayfasına bakın.
 
-**API fiyatları** (geliştirici kullanımı, milyon token başına girdi / çıktı): Fable 5.2 $8 / $40 (hızlı mod $16 / $80), Mythos 5.2 $8 / $40 (yalnız doğrulama programlarında), Opus 5.5 $4 / $20, Sonnet 5.5 $2 / $10, Haiku 5.5 $0,10 / $0,50'den (100K token'a kadar istem). Abonelik (Pro, Max, Ultra) fiyatlarından ayrıdır. Ödeme USD ile yapılır; Türkiye'de Anthropic ofisi ya da temsilcisi yoktur ([Türkiye'de Claude](/wiki/temeller/turkiyede-claude/)).
+**API fiyatları** (geliştirici kullanımı, milyon token başına girdi / çıktı): Fable 5.2 $8 / $40 (hızlı mod $16 / $80), Mythos 5.2 $8 / $40 (yalnız doğrulama programlarında), Opus 5.6 $4 / $20, Sonnet 5.6 $2 / $10, Haiku 5.5 $0,10 / $0,50'den (100K token'a kadar istem). Abonelik (Pro, Max, Ultra) fiyatlarından ayrıdır. Ödeme USD ile yapılır; Türkiye'de Anthropic ofisi ya da temsilcisi yoktur ([Türkiye'de Claude](/wiki/temeller/turkiyede-claude/)).
 
 Hangi modelin hangi işte işinize yaradığını ekibinizle birlikte denemek isterseniz [Zamana programlarına](/programlar/) bakabilirsiniz.
